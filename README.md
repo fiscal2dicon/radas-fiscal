@@ -268,6 +268,7 @@ Todo dia útil, por volta das **7h30**, o robô monta o boletim com as atualiza�
 - **E-mail** para **fiscal@grupodicon.com.br**, com o assunto **"Boletim diário"**, a mensagem de abertura, os destaques, o botão "Abrir o boletim" e o **PDF** e o **Word** anexados. Quem está no grupo fiscal@ recebe.
 - **No painel:** botão **"Inteligência Fiscal"** (abre a edição do dia).
 - **Todas as edições:** página com o histórico e busca por assunto, legislação ou palavra-chave.
+- **Link fixo do boletim de hoje:** https://fiscal2dicon.github.io/radas-fiscal/boletins/hoje.html — sempre abre a edição mais recente. Use esse endereço no Teams (guia do canal), no SharePoint (botão ou link) e no Tab Rotate da TV.
 
 ### Passo 1 · Configurar o e-mail
 No repositório: **Settings → Secrets and variables → Actions → New repository secret**:

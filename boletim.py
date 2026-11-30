@@ -584,6 +584,22 @@ def registrar_no_indice(indice, b):
     ARQ_INDICE.write_text(json.dumps(indice, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+PAGINA_HOJE = r"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Boletim diário · Grupo Dicon</title>
+<meta http-equiv="cache-control" content="no-cache"><link rel="icon" href="../logo-icone.png">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#121854;color:#FCFCFC;font-family:Inter,Arial,sans-serif;text-align:center}
+a{color:#FCFCFC;background:#2737CF;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;margin-top:14px}
+p{color:#C9CFFF}</style></head><body><div><h1 style="font-size:22px">Boletim diário</h1>
+<p id="msg">Abrindo a edição mais recente…</p><a id="ir" href="index.html">Ver todas as edições</a></div>
+<script>
+fetch("indice.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  const ed=(d.edicoes||[]).map(x=>x.data).sort().pop();
+  if(ed){location.replace(ed+".html");}
+  else{document.getElementById("msg").textContent="Ainda não há boletim publicado.";}
+}).catch(()=>{document.getElementById("msg").textContent="Não consegui abrir a edição de hoje.";});
+</script></body></html>"""
+
+
 PAGINA_ARQUIVO = r"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boletins Fiscais · Grupo Dicon</title><link rel="icon" href="../logo-icone.png">
@@ -716,6 +732,7 @@ def gerar(refazer=False, sem_email=False):
     arq_json.write_text(json.dumps(b, ensure_ascii=False, indent=1), encoding="utf-8")
     registrar_no_indice(indice, b)
     (PASTA_BOLETINS / "index.html").write_text(PAGINA_ARQUIVO, encoding="utf-8")
+    (PASTA_BOLETINS / "hoje.html").write_text(PAGINA_HOJE, encoding="utf-8")   # link fixo: sempre a última edição
     log.info(f"{NOME_DOCUMENTO} de {hoje.strftime('%d/%m/%Y')}: {len(itens)} atualização(ões), "
              f"{len(fixados)} fixado(s), {len(b['calendario'])} data(s) no calendário.")
     if not sem_email:
