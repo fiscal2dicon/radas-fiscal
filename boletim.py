@@ -634,9 +634,8 @@ def _smtp_enviar(msg):
     if not rf.EMAIL_SENHA or "@" not in rf.EMAIL_REMETENTE or not rf.EMAIL_DESTINOS:
         log.info("E-mail não configurado (remetente, senha ou destinatários). Boletim gerado, mas não enviado.")
         return False
-    with smtplib.SMTP_SSL(rf.EMAIL_SERVIDOR, rf.EMAIL_PORTA, context=ssl.create_default_context(), timeout=60) as s:
-        s.login(rf.EMAIL_REMETENTE, rf.EMAIL_SENHA)
-        s.sendmail(rf.EMAIL_REMETENTE, rf.EMAIL_DESTINOS, msg.as_string())
+    destinos = rf.enviar_smtp(msg)
+    log.info(f"E-mail enviado para: {', '.join(destinos)}")
     return True
 
 
@@ -671,8 +670,7 @@ def enviar_email_boletim(b, arq_pdf, arq_docx):
             parte.add_header("Content-Disposition", "attachment",
                              filename=f"Boletim-Fiscal-{d.strftime('%d-%m-%Y')}{Path(arq).suffix}")
             msg.attach(parte)
-    if _smtp_enviar(msg):
-        log.info(f"Boletim enviado por e-mail para {len(rf.EMAIL_DESTINOS)} pessoa(s).")
+    _smtp_enviar(msg)
 
 
 def avisar_falha(erro_txt, hoje):

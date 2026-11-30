@@ -82,12 +82,33 @@ LIMITE_FONTE = 20             # notícias por fonte nacional
 EMAIL_ATIVO = False            # troque para True para enviar o boletim
 if os.getenv("DICON_EMAIL_ATIVO", "").lower() == "sim":
     EMAIL_ATIVO = True
-EMAIL_SERVIDOR = "smtp.gmail.com"
-EMAIL_PORTA = 465
-EMAIL_REMETENTE = os.getenv("DICON_EMAIL_USUARIO", "seu.email@gmail.com")
+EMAIL_REMETENTE = os.getenv("DICON_EMAIL_USUARIO", "seu.email@gmail.com").strip()
 EMAIL_SENHA = os.getenv("DICON_EMAIL_SENHA", "")
 EMAIL_DESTINOS = [e.strip() for e in os.getenv(
     "DICON_EMAIL_PARA", "equipe1@empresa.com.br, equipe2@empresa.com.br").split(",") if e.strip()]
+EMAIL_COPIA = [e.strip() for e in os.getenv("DICON_EMAIL_CC", "").split(",") if e.strip()]   # em cópia (CC)
+# Servidor de envio: Gmail/Google Workspace = smtp.gmail.com (porta 465);
+# Microsoft 365/Outlook = smtp.office365.com (porta 587). Pode ser trocado pelo segredo DICON_EMAIL_SERVIDOR.
+EMAIL_SERVIDOR = os.getenv("DICON_EMAIL_SERVIDOR", "").strip() or "smtp.gmail.com"
+EMAIL_PORTA = int(os.getenv("DICON_EMAIL_PORTA", "").strip() or (465 if "gmail" in EMAIL_SERVIDOR else 587))
+
+
+def enviar_smtp(msg):
+    """Envia a mensagem (Para + Cópia). Porta 465 = SSL; 587 = STARTTLS (Microsoft 365 e outros)."""
+    if EMAIL_COPIA and not msg.get("Cc"):
+        msg["Cc"] = ", ".join(EMAIL_COPIA)
+    destinos = list(dict.fromkeys(EMAIL_DESTINOS + EMAIL_COPIA))
+    contexto = ssl.create_default_context()
+    if EMAIL_PORTA == 465:
+        with smtplib.SMTP_SSL(EMAIL_SERVIDOR, EMAIL_PORTA, context=contexto, timeout=60) as s:
+            s.login(EMAIL_REMETENTE, EMAIL_SENHA)
+            s.sendmail(EMAIL_REMETENTE, destinos, msg.as_string())
+    else:
+        with smtplib.SMTP(EMAIL_SERVIDOR, EMAIL_PORTA, timeout=60) as s:
+            s.ehlo(); s.starttls(context=contexto); s.ehlo()
+            s.login(EMAIL_REMETENTE, EMAIL_SENHA)
+            s.sendmail(EMAIL_REMETENTE, destinos, msg.as_string())
+    return destinos
 LINK_DO_PAINEL = os.getenv("DICON_LINK_PAINEL", "")   # ex.: https://seuusuario.github.io/radar-dicon/
 
 # ---------- PUBLICAR NO SITE (opcional — ver README, "Opção B") ----------
@@ -1414,9 +1435,7 @@ def enviar_email(noticias):
     msg["Subject"], msg["From"], msg["To"] = assunto, EMAIL_REMETENTE, ", ".join(EMAIL_DESTINOS)
     msg.attach(MIMEText(corpo, "html", "utf-8"))
     try:
-        with smtplib.SMTP_SSL(EMAIL_SERVIDOR, EMAIL_PORTA, context=ssl.create_default_context(), timeout=30) as s:
-            s.login(EMAIL_REMETENTE, EMAIL_SENHA)
-            s.sendmail(EMAIL_REMETENTE, EMAIL_DESTINOS, msg.as_string())
+        enviar_smtp(msg)
         log.info(f"Boletim enviado por e-mail para {len(EMAIL_DESTINOS)} pessoa(s).")
     except Exception as e:  # noqa: BLE001
         log.info(f"Não consegui enviar o e-mail: {e}")
