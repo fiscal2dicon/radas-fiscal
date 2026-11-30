@@ -93,11 +93,12 @@ EMAIL_SERVIDOR = os.getenv("DICON_EMAIL_SERVIDOR", "").strip() or "smtp.gmail.co
 EMAIL_PORTA = int(os.getenv("DICON_EMAIL_PORTA", "").strip() or (465 if "gmail" in EMAIL_SERVIDOR else 587))
 
 
-def enviar_smtp(msg):
+def enviar_smtp(msg, destinos=None, copia=True):
     """Envia a mensagem (Para + Cópia). Porta 465 = SSL; 587 = STARTTLS (Microsoft 365 e outros)."""
-    if EMAIL_COPIA and not msg.get("Cc"):
-        msg["Cc"] = ", ".join(EMAIL_COPIA)
-    destinos = list(dict.fromkeys(EMAIL_DESTINOS + EMAIL_COPIA))
+    copia = EMAIL_COPIA if copia else []
+    if copia and not msg.get("Cc"):
+        msg["Cc"] = ", ".join(copia)
+    destinos = list(dict.fromkeys(list(destinos or EMAIL_DESTINOS) + copia))
     contexto = ssl.create_default_context()
     if EMAIL_PORTA == 465:
         with smtplib.SMTP_SSL(EMAIL_SERVIDOR, EMAIL_PORTA, context=contexto, timeout=60) as s:

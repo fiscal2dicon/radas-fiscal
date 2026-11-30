@@ -12,7 +12,7 @@ anterior e gera:
     boletins/AAAA-MM-DD.docx   versão editável (Word)
     boletins/indice.json       histórico usado na página "Todas as edições"
 
-e envia por e-mail (PDF + Word + botão e mensagem prontos para o grupo do WhatsApp).
+e envia por e-mail para a equipe (PDF + Word anexados).
 
 Uso:
     python boletim.py            gera o boletim de hoje (se ainda não existir)
@@ -58,7 +58,8 @@ NOME_DOCUMENTO = "Boletim Diário Fiscal e Contábil"
 DEPARTAMENTO = "Departamento Fiscal e Tributário"
 EMPRESA = "Grupo Dicon"
 
-MENSAGEM_WHATSAPP = (
+ASSUNTO_EMAIL = "Boletim diário"   # assunto do e-mail
+MENSAGEM_EMAIL = (                 # texto de abertura do e-mail
     "Bom dia, equipe!\n\n"
     "Segue nosso Boletim Diário Fiscal e Contábil, com as principais atualizações legislativas e tributárias.\n\n"
     "Peço que todos verifiquem os assuntos relacionados às suas rotinas e sinalizem eventuais situações que "
@@ -630,11 +631,11 @@ document.getElementById("q").oninput=render;
 # ║                              E-MAIL                              ║
 # ╚══════════════════════════════════════════════════════════════════╝
 
-def _smtp_enviar(msg):
+def _smtp_enviar(msg, destinos=None, copia=True):
     if not rf.EMAIL_SENHA or "@" not in rf.EMAIL_REMETENTE or not rf.EMAIL_DESTINOS:
         log.info("E-mail não configurado (remetente, senha ou destinatários). Boletim gerado, mas não enviado.")
         return False
-    destinos = rf.enviar_smtp(msg)
+    destinos = rf.enviar_smtp(msg, destinos, copia)
     log.info(f"E-mail enviado para: {', '.join(destinos)}")
     return True
 
@@ -643,7 +644,6 @@ def enviar_email_boletim(b, arq_pdf, arq_docx):
     d = date.fromisoformat(b["data"])
     base = link_site()
     link_ed = f"{base}boletins/{b['data']}.html" if base else ""
-    texto_wpp = MENSAGEM_WHATSAPP + (f"\n\n📄 Boletim completo: {link_ed}" if link_ed else "")
     dest = "".join(f"<li><b>[{NOME_IMP[b['itens'][i]['impacto']]}]</b> {e(b['itens'][i]['titulo'])}</li>"
                    for i in b["destaques"]) or "<li>Sem atualizações relevantes no período.</li>"
     corpo = f"""<div style="font-family:Arial,sans-serif;max-width:680px;margin:auto">
@@ -652,16 +652,14 @@ def enviar_email_boletim(b, arq_pdf, arq_docx):
 <div style="font-size:20px;font-weight:700;margin-top:4px">{NOME_DOCUMENTO}</div>
 <div style="font-size:13px;color:#C9CFFF;margin-top:4px">{data_extenso(d).capitalize()} · {len(b['itens'])} atualização(ões)</div></div>
 <div style="padding:16px 24px;border:1px solid #E6E9F6;border-top:0;border-radius:0 0 12px 12px">
+<p style="white-space:pre-wrap;color:#1B2050;font-size:14px;line-height:1.5">{e(MENSAGEM_EMAIL)}</p>
 <p style="font-weight:700;color:#121854;margin-bottom:4px">Destaques do dia</p><ul style="color:#1B2050;margin-top:0">{dest}</ul>
 <p style="margin:18px 0">
-{f'<a href="{link_ed}" style="background:#2737CF;color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700">Abrir o boletim</a>' if link_ed else ''}
-<a href="https://wa.me/?text={quote(texto_wpp)}" style="background:#1FAE5B;color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700;margin-left:6px">Enviar no WhatsApp</a></p>
-<p style="font-size:12px;color:#5B6290">PDF e Word em anexo. O botão "Enviar no WhatsApp" abre o WhatsApp (celular ou computador) com a mensagem e o link prontos: é só escolher o grupo do Departamento Fiscal. Para mandar o PDF, encaminhe o anexo junto.</p>
-<p style="font-size:12px;color:#5B6290;margin-bottom:4px"><b>Mensagem para o grupo (se preferir copiar e colar):</b></p>
-<pre style="white-space:pre-wrap;font-family:Arial,sans-serif;font-size:13px;background:#F3F5FC;padding:12px;border-radius:8px;color:#1B2050">{e(texto_wpp)}</pre>
+{f'<a href="{link_ed}" style="background:#2737CF;color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700">Abrir o boletim</a>' if link_ed else ''}</p>
+<p style="font-size:12px;color:#5B6290">O boletim completo vai em anexo (PDF e Word){' e no botão acima' if link_ed else ''}.</p>
 </div></div>"""
     msg = MIMEMultipart()
-    msg["Subject"] = f"{NOME_DOCUMENTO} — {d.strftime('%d/%m/%Y')}"
+    msg["Subject"] = ASSUNTO_EMAIL
     msg["From"], msg["To"] = rf.EMAIL_REMETENTE, ", ".join(rf.EMAIL_DESTINOS)
     msg.attach(MIMEText(corpo, "html", "utf-8"))
     for arq, tipo in ((arq_pdf, "pdf"), (arq_docx, "vnd.openxmlformats-officedocument.wordprocessingml.document")):
@@ -681,8 +679,8 @@ def avisar_falha(erro_txt, hoje):
 <p><b>Para gerar de novo:</b> no GitHub, abra <b>Actions → Radar Tributário diário → Run workflow</b>, escolha
 <b>boletim: refazer</b> e clique em <b>Run workflow</b>.</p></div>""", "html", "utf-8")
         msg["Subject"] = f"⚠️ Falha ao gerar o boletim de {hoje.strftime('%d/%m/%Y')}"
-        msg["From"], msg["To"] = rf.EMAIL_REMETENTE, ", ".join(rf.EMAIL_DESTINOS[:1] or [rf.EMAIL_REMETENTE])
-        _smtp_enviar(msg)
+        msg["From"], msg["To"] = rf.EMAIL_REMETENTE, rf.EMAIL_REMETENTE
+        _smtp_enviar(msg, [rf.EMAIL_REMETENTE], copia=False)   # aviso de falha só para quem envia, não para a equipe
     except Exception as ex:  # noqa: BLE001
         log.info(f"Também não consegui avisar a falha por e-mail: {ex}")
 

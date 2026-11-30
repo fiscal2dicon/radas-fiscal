@@ -265,7 +265,7 @@ Todo dia útil, por volta das **7h30**, o robô monta o boletim com as atualiza�
   - o que está fixado no topo não se repete na lista.
 
 **Como chega:**
-- **E-mail** com o **PDF** e o **Word** anexados, o botão **"Enviar no WhatsApp"** e a mensagem pronta para colar no grupo. O botão abre o WhatsApp (celular ou computador) com a mensagem e o link do boletim; é só escolher o grupo do Departamento Fiscal. Para mandar o PDF, encaminhe o anexo junto.
+- **E-mail** para **fiscal@grupodicon.com.br**, com o assunto **"Boletim diário"**, a mensagem de abertura, os destaques, o botão "Abrir o boletim" e o **PDF** e o **Word** anexados. Quem está no grupo fiscal@ recebe.
 - **No painel:** botão **"Inteligência Fiscal"** (abre a edição do dia).
 - **Todas as edições:** página com o histórico e busca por assunto, legislação ou palavra-chave.
 
@@ -317,7 +317,9 @@ No `boletim.py`, no quadro **"CONFIGURAÇÕES — PODE EDITAR AQUI"**:
 - `DIAS_ASSUNTO_REPETIDO`: por quantos dias um assunto já publicado não volta (padrão 10).
 - `IMPACTOS_NO_BOLETIM`: inclua `"baixo"` para trazer também as de baixo impacto.
 - `DESTAQUES`: quantas aparecem em "Destaques do dia".
-- `MENSAGEM_WHATSAPP`: o texto que vai para o grupo.
+- `ASSUNTO_EMAIL`: o assunto do e-mail (padrão "Boletim diário").
+- `MENSAGEM_EMAIL`: o texto de abertura do e-mail.
+- **Quem recebe:** no arquivo `.github/workflows/radar.yml`, linha `DICON_EMAIL_PARA` (hoje `fiscal@grupodicon.com.br`). Para mais de um endereço, separe por vírgula.
 
 ## 10. Se algo der errado
 

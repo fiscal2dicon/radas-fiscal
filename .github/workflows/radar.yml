@@ -57,8 +57,8 @@ jobs:
         env:
           DICON_EMAIL_USUARIO: ${{ secrets.DICON_EMAIL_USUARIO }}
           DICON_EMAIL_SENHA: ${{ secrets.DICON_EMAIL_SENHA }}
-          DICON_EMAIL_PARA: ${{ secrets.DICON_EMAIL_PARA }}
-          DICON_EMAIL_CC: ${{ secrets.DICON_EMAIL_CC }}
+          DICON_EMAIL_PARA: fiscal@grupodicon.com.br   # quem recebe o boletim (pode separar vários por vírgula)
+          DICON_EMAIL_CC: ""                           # sem cópia: o grupo fiscal@ já chega a todos
           DICON_EMAIL_SERVIDOR: ${{ secrets.DICON_EMAIL_SERVIDOR }}
           DICON_EMAIL_PORTA: ${{ secrets.DICON_EMAIL_PORTA }}
           DICON_LINK_PAINEL: ${{ secrets.DICON_LINK_PAINEL }}
