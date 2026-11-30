@@ -1,0 +1,41 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boletins Fiscais · Grupo Dicon</title><link rel="icon" href="../logo-icone.png">
+<style>
+:root{--blue:#2737CF;--fundo:#F3F5FC;--linha:#DDE1F2;--suave:#5B6290;--texto:#1B2050;--caixa:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--fundo:#070B2C;--linha:rgba(120,135,255,.25);--suave:#A9B1E6;--texto:#FCFCFC;--caixa:rgba(255,255,255,.04)}}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--fundo);color:var(--texto)}
+header{background:linear-gradient(120deg,#121854,#2737CF);color:#fff;padding:18px 24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header .logo{background:#fff;border-radius:10px;padding:5px 10px;height:46px;display:flex;align-items:center}header .logo img{height:36px}
+header h1{font-size:20px;margin:0}header small{display:block;color:#C9CFFF;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+header a{margin-left:auto;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:7px 12px;border-radius:8px;font-weight:700;font-size:13px}
+main{max-width:900px;margin:0 auto;padding:20px 16px 50px}
+.caixa{background:var(--caixa);border:1px solid var(--linha);border-radius:14px;padding:16px}
+input{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--linha);font-size:14px;background:transparent;color:var(--texto)}
+.ed{border-bottom:1px dashed var(--linha);padding:12px 0}.ed:last-child{border:0}
+.ed h3{margin:0 0 4px;font-size:16px}.ed h3 a{color:var(--blue);text-decoration:none}
+@media (prefers-color-scheme: dark){.ed h3 a{color:#8C97FF}}
+.ed ul{margin:6px 0 0 18px;padding:0;font-size:13px;color:var(--suave)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.tags span,.tags a{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;border:1px solid var(--linha);color:var(--suave);text-decoration:none}
+.alto{background:#D7263D;color:#fff!important;border:0!important}.vazio{color:var(--suave);font-size:13px}
+</style></head><body>
+<header><div class="logo"><img src="../logo.png" alt="Grupo Dicon"></div><div><small>Departamento Fiscal e Tributário</small><h1>Boletim Diário Fiscal e Contábil · edições</h1></div><a href="../index.html">◉ Voltar ao Radar</a></header>
+<main><section class="caixa"><input id="q" placeholder="Pesquisar por assunto, legislação ou palavra-chave (ex.: ST, Ajuste SINIEF, CBS, NCM)">
+<div id="lista" style="margin-top:8px"></div></section></main>
+<script>
+const semAc=s=>(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const br=iso=>iso.split("-").reverse().join("/");
+let ED=[];
+function render(){
+  const q=semAc(document.getElementById("q").value.trim());
+  ED.forEach(e=>{e.itens=(e.itens||[]).filter(i=>!i.relacionada);});
+  const l=ED.filter(e=>!q||(e.busca||"").includes(q)||semAc((e.itens||[]).map(i=>i.titulo).join(" ")).includes(q));
+  document.getElementById("lista").innerHTML=l.length?l.map(e=>`<div class="ed"><h3><a href="${e.data}.html">${br(e.data)}</a> · ${e.n_itens||0} atualização(ões)</h3>
+   <div class="tags">${e.n_alto?`<span class="alto">${e.n_alto} de alto impacto</span>`:""}<a href="${e.data}.pdf">PDF</a><a href="${e.data}.docx">Word</a></div>
+   <ul>${(e.itens||[]).slice(0,6).map(i=>`<li>${esc(i.titulo)}</li>`).join("")}</ul></div>`).join("")
+   :'<p class="vazio">Nenhuma edição encontrada.</p>';
+}
+fetch("indice.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{ED=j.edicoes||[];render();}).catch(()=>{document.getElementById("lista").innerHTML='<p class="vazio">Histórico indisponível.</p>';});
+document.getElementById("q").oninput=render;
+</script></body></html>

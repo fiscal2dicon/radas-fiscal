@@ -1,0 +1,201 @@
+{
+ "edicoes": [
+  {
+   "data": "2026-11-30",
+   "gerado_em": "2026-11-30T16:49-03:00",
+   "n_itens": 17,
+   "n_alto": 4,
+   "itens": [
+    {
+     "titulo": "TCU apresenta ao Senado proposta de alíquota de 11,3% para CBS, novo tributo — Senado Notícias",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Alíquota",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Transação tributária pode reduzir dívidas com ICMS em até 95%, e tem prazo de adesão até 18 de dezembro",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "Prazo",
+      "ICMS",
+      "Parcelamento/Transação"
+     ]
+    },
+    {
+     "titulo": "São Paulo exclui 149 produtos do ICMS-ST em 2027",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "Exclusão da ST",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "SIGAS: manuais entram em vigor em 1º de dezembro",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Sefaz-RN apreende cargas de R$ 4 milhões sem nota fiscal e aplica R$ 1,4 milhão em multas e impostos",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: pendências geram pedido de adiamento",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios conforme a LC nº 214/2025",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária — Receita Federal",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "TJPI derruba cobrança de ICMS sobre excedente de energia solar no Piauí",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "PI",
+     "tags": [
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Confaz exclui 13 empresas de regime especial de ICMS",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Áudio: Projeto estabelece piso salarial de engenharia, agronomia e geociências",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "NF-e/NFS-e",
+      "PIS/Cofins"
+     ]
+    },
+    {
+     "titulo": "SC avalia mais de 450 mil alunos e utiliza dados para repasse de ICMS aos municípios",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "SC",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "#Bahia: Sandro Régis critica mudança nas regras do ICMS para setor do cacau e alerta para risco de prejuízo no estado",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Ceará define índices de distribuição do ICMS aos municípios para 2027",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "CE",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: 86% dos documentos fiscais já destacam a CBS. O que isso significa para a indústria?",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Imposto Seletivo: Senado Verifica esclarece dúvidas sobre tributo que começa a ser cobrado em 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYV9NekFGVlA5MnV3WGptSU9qRms3WXg1aUtUOWV5WlhzLUFqUG9ybmhGTFZIZ1ZqYi1pUW9LSnZVdnFDaVFZbnhJSzJwWW5KLWJ6cVJkNmVDQi1JaTRmU1FtYjhwbHNWMXo2N3MtQzlBaU5zUkZ1c1h1QlRlZEJvTExnM2Q0YUNkQmtoS2djNTc0a1poQmk2NjZSU09qYU8zdTd6MWJnX25MZG5XZVZnN3diWUhwc1hPRzZxa3pKR1NVQkI3?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUjZsSWxyUlptQTVELWYxZXpyS3V6UkhfeU4wTndVNWIwT0FvOUo2NkNVTUlfQmhzMTZGaDZwSjNCc1NGd2loTFJWV3BFS3FvYWduZGNqWDlCbnEtOW1MdExYaE9YQlNpa0szSDVmN1BMSUlvRVFKamhlbEJEZ29ncnFweXVjVHJoaUNHUjFmX2hzckxBMVp0NGpwQ18yTDNvd2pYOTRaRVlTdm42SjFFQ08xWGpseVE1VFF6RTBMUTBvU0Z3bnlMY081VTJJWmJqS0FqcHRB?oc=5",
+    "https://www.contabeis.com.br/noticias/81291/sao-paulo-exclui-149-produtos-do-icms-st-em-2027/",
+    "https://www.contabeis.com.br/noticias/81282/sigas-manuais-entram-em-vigor-em-1o-de-dezembro/",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT05aRVN5cjF1SVJnSVpOamw4RS01RkhJajRBcTRfQUlKTUUwWHRqcjZ6M3l0MnBnOFhCc0dvTHpjSXA2d3l5aTdlMHlhQ002dDBIZmxObHdHemh5QmQyRFBrQXF5UE04SWlLVmpDbVdaaUdGT1VlelNUTFlpWE41a0Exd0dDNzhFZWhJN2dHNnlHLWd6TFZhTzhIa1U2WGFaLXFWUDdERGJCNkxsLUQ3V2lMMjNXRkpHbi1uNEJCY0Q0S2JfNFNaczFmVTg2Y19lZzdkeEFn?oc=5",
+    "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY05pTG84ZVJUbS1odE0xNld5eG9tNUwtUkpBMjhlN1djMWlwa2l0MmlkVkh1a1VPRDlkSGJ1OEY2REM2cVJoN0huTE45M2VqanBCMExNWUsxSy1ScEktWnVTbTJfclZqVjFkd3BEal9vVFBDQWtmdzNDSFRlNmJmN3Jnam4zUFQxc2dPSWFEUXZSZHByWGxqbXlGM0NMb1JhZ0RQaXl3?oc=5",
+    "https://news.google.com/rss/articles/CBMimwJBVV95cUxNbkFDUEJtWndubWpaYjl3RVVkZ2xQakRqRTJ0UmFtVjAzM3IwZ0o3enA5WXNJYW90NXV3d0RsZXhLY2NPVlVNTzU5cjJCZjU4TjZQa0ZUR0hMRFk1cktKdU1RZVdxYlhyVFdiRFdIaEpnQ1ZqOVBWRFpSTm1YdkNLaktJLVhnSzl0bmlsdE50TV9odlJuQlA4bXktd3B0akxiX3NjWHpMMmFDc2hYSXh4eG43MWxXN21SMlVvZ2FUVXotSm9Yal92bXd1R3B5SVRGRlEwMTNwTE5FSkdaTktiQmxvZkZaZnQ3NDkyOE1QbXBnSkpKZG5yQzhpZFVvRGxpamNMdk9qMnlRQ1dUTlU5ZlZvWkxwUU1kWHRj?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wYTFWczBUaXljanZheVA1NmNHZDJsUThWNXF2OVRXX19DWFB0S3hNZUhmaUpSb2JFRk9BZlgzeFpLSEVLRUJhSENHNWJFaDZtVVF0UmM5ZGdIZUZETmdoTWhuZ0YybEZIS3dWb2FB?oc=5",
+    "https://www.contabeis.com.br/noticias/81292/confaz-exclui-13-empresas-de-regime-especial-de-icms/",
+    "https://www12.senado.leg.br/noticias/audios/2026/11/projeto-estabelece-piso-salarial-de-engenharia-agronomia-e-geociencias",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0ZSRVlYRHpQZ1pHUW42WUZFN3FmdXEyYUxXUUNaSV9jYm9qb3RUNXIxcjA4ODdFMmg1c2pVVnUyVmUyMWc1eHNkSGszMmd4NWxkR2k4THVXOUY0cm9vSFFWNV9MZlRXdG5qcmZxZ3I2OVJPYjYtcE9FS1V1NjZvc0hrODE5RFJlTEpCUmxYeHBjS3RlbGxXMThxeVpSR2FmaEdlNkpTbFB3SzE0TEM1WDZ2d01Hd1R3OGhvVFZB0gHGAUFVX3lxTE94OUZ1SzZxSWRKRlBOdGpIVUFQQW15dGdKS0w1ZjhkZGdSRlFwaFFTV3k4WWFZT0N3MDc5UkJJQTZjcjZGY2xyZ2MtczlxSWM2OVJ6SG42WnpMNS1NLUd5MVpNRFBLU01aTTJHV0Q1cUctWm1aLVVfZnAyNzF0SVF5MVBudHBWd0FsekpIZEEteVJhN1doSHVEY0szbUotWjBhaEdENlJMRjh4QTREcDFsLWxmeEt6bkxPV2RIeDJyQ3F3eDdCUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUlBmT3ZFdTJNOGl0SHk4ZlYxQUNxUUMzZFMzQWNzWjMwLXJfLVFFLVA3c2JWV1ZIck5oRFE4NkFTbDdhY3dGeGViN09kSks4YzVjejRzeTBYdWtPMTRqd0Z1OVc1MVllUTluNkVrZExGdzJ5NTBVX3hIOXMxZEIweUlwbFpfMmFwZlI2YU1tOU9pd3lrRlpzdXFXZW92QWdndGUtMENGdEZBT1RueVdOeFZRR3hIYllOMmUybnlOUF9CRHZvZ0Q3UmxPamM3Nlh3MHd2eHR0S0UzWkxvR3kyWFNRa1JaX1N3YTRQNHhsa9IB9AFBVV95cUxQODhndDVrSWh6dUJXd1d0aERod3lBdG42MmFUNGRhQUJsMEtpYWthaHJNSmVtLTFDSE0wbkZwSG5IMzN2OXNDMDJFT3J1UDV4MUhJcllPYXNuY2hKSjlxY0dSV3EwNHppVTRkNUdJeE5Qd2RSaTNicWhRX1Q2ajA3NC1tV3lndHcxQUs5REp0cVU4d091dXd4YjRiU25ka0xKXzlKeFYyNFgzUVo3TXI1cVd4M0pWS0M3Y084RWZkZXVwMzZHUWlpd05rcm1RT3E2b0JtN0hhUUtrT1ZIZWktZ2lteWZ4NkZQVW5GRi1xaF9mTHlz?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONmktTTVHWlBDbUxFczM0eHkyU01IQ1ZTMVJpaDhxRU9oaXF2eDl5dFF4UzlYTUlTclo3dHBucXRIYjJoUk9weGkzNk5Pa1dXeG11eDNQczQ4SkZEb2kwWl9CYmdyRUFCdDg0Z3F6QmRKMWNaN3BpQXlRSlRoUi05T0lOZEZoQ29HYjNqN1U2cGRGY25rbEZ2RTNkMWJXVDRXVFMwcXZZSGJJak0?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNTVUaXZTM05MdW51aEJsSmk4TU9DSVpPT3RYRXNNS2hFWWo2Wmo4aWhsbFpweklWVXc5WEQ3S1ZOSFJaY0E0V3ZWMUFXeXVDN0ZSWi1jQm95UjNtX1J1NzJxNkpSUjNpcW8ta1N4aEYwUF95MTZ0c21FRnU3TWR1dWZBWXF5RElUTV9pTGcyZzFqQWcyempWTWtvNy1qVTFDbXZ5RG1JMjlaZXNpSGdXeEg1b214V3IzQVFyZ2dRcEhXQnQzUWMtOA?oc=5",
+    "https://news.google.com/rss/articles/CBMiswJBVV95cUxNcU9CNDVFRFJELXNrdXl6bXc1eTNpZFltSGxkYUhJbFo5ekc0TVU4QXdjYnkxQTRMRXJ3ZzNmTU5FNTRSdzlONFpOYlFiV3lIQ1J4c2pLRC16c0VVdWN5d3Z5OHBmT2tNSFRZRTl1TERDbUdhUS0xYXdKNlZjMjRSaElkUE5Rd0VoOHZTeno4Ym5nY2ExUFFGa0RURExoWUxOaHZlRVp2d2JLMUI4cVFad0JnakV4WnBlU216UFEzT0k0WEF6SE9nSHZyMU9TU1MtMmFGWXBiS1ZEWlJPQkJDdzI3N2hJeTZsX1V2R1JscG9qWVFhNjZFdm5LamExQ0Z4YnhzYUdWa29FWHk5VldycUJHdVRwSGdKbVdPa2pWOFZOaU90dVFkemFiMGc5QWRtNENV?oc=5",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM0VvWTcyTUhCTzFTMl8xVlBHQWdEenNDdVBZRmpDcXE2V0dBRGFiVU4xUmVfMnctU0wtRDliMFhaNzk1cGROMTk5S0RNd1Z3Q0N1VlpKWmtqOGdOVm5PdU9PVlpUdFZiWkNOdWQ5TVNRRVJ2bWpLdkhyaVMwLVNtQWI4cjB4dDlMMlJBUXdYVDExdGYtMnhBNFZOU3N3T0NTZE93QXl0bldFOHBqcUhwdG13emY1MXdlYzIzNWlwUmk0MnZhSFlOeWQxelVzRWR4dlRmNEw5ZnBVeUJLbl9hWVRmZXlOcVpoWWlidDNR?oc=5"
+   ],
+   "busca": "tcu apresenta ao senado proposta de aliquota de 11,3% para cbs, novo tributo — senado noticias  aliquota cbs transacao tributaria pode reduzir dividas com icms em ate 95%, e tem prazo de adesao ate 18 de dezembro  prazo icms parcelamento/transacao sao paulo exclui 149 produtos do icms-st em 2027 a partir de abril de 2027, sao paulo retirara 149 produtos do icms - st , incluindo bebidas energeticas e itens das industrias eletronica e alimenticia. leia mais em https://www.contabeis.com.br/noticias/81291/sao-paulo-exclui-149-produtos-do-icms-st-em-2027/ exclusao da st icms sigas: manuais entram em vigor em 1º de dezembro ato cotepe/ icms nº 128/2026 aprova manual de instrucao e leiaute dos arquivos que serao importados para o sigas. leia mais em https://www.contabeis.com.br/noticias/81282/sigas-manuais-entram-em-vigor-em-1o-de-dezembro/ nova regra icms sefaz-rn apreende cargas de r$ 4 milhoes sem nota fiscal e aplica r$ 1,4 milhao em multas e impostos  nf-e/nfs-e reforma tributaria: pendencias geram pedido de adiamento cnc, cna e cnt acionaram o stf para adiar a cobranca da cbs e do ibs ; receita mantem previsao de inicio em janeiro. leia mais em https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/ ibs cbs reforma tributaria receita federal e cgibs esclarecem emissao de documento fiscal por condominios conforme a lc nº 214/2025  ibs nf-e/nfs-e comite gestor do simples nacional publica novas regras para o simples nacional e para a transicao da reforma tributaria — receita federal  reforma tributaria simples nacional tjpi derruba cobranca de icms sobre excedente de energia solar no piaui  icms obrigacao acessoria confaz exclui 13 empresas de regime especial de icms ato cotepe/ icms nº 126/2026 atualiza cadastro de prestadoras de telecomunicacoes e revoga 13 registros, com efeitos em janeiro de 2027. leia mais em https://www.contabeis.com.br/noticias/81292/confaz-exclui-13-empresas-de-regime-especial-de-icms/ nova regra icms audio: projeto estabelece piso salarial de engenharia, agronomia e geociencias um projeto em analise no senado define em r$ 13,7 mil o piso salarial de profissionais vinculados e sujeitos ao registro no sistema confea/crea. esse conselho e responsavel pela fiscalizacao e aperfeicoamento do exercicio e atividade das areas de engenharia… nf-e/nfs-e pis/cofins sc avalia mais de 450 mil alunos e utiliza dados para repasse de icms aos municipios  icms #bahia: sandro regis critica mudanca nas regras do icms para setor do cacau e alerta para risco de prejuizo no estado  icms condominios: veja quando sera exigida nota fiscal com ibs e cbs  ibs cbs nf-e/nfs-e ceara define indices de distribuicao do icms aos municipios para 2027  icms reforma tributaria: 86% dos documentos fiscais ja destacam a cbs. o que isso significa para a industria?  cbs reforma tributaria nf-e/nfs-e imposto seletivo: senado verifica esclarece duvidas sobre tributo que comeca a ser cobrado em 2027  imposto seletivo"
+  }
+ ]
+}
