@@ -20,6 +20,8 @@ O Radar tem duas partes:
 | `destaques.json` | Atos fixados pela equipe por arquivo (alternativa ao botão 📌 Fixar do painel). |
 | `logo.png` e `logo-icone.png` | Sua logo (topo do painel e ícone da aba). |
 | `radar_fiscal.py` | O robô que busca as notícias. |
+| `boletim.py` | Gera o **Boletim Diário Fiscal e Contábil** (PDF, Word, página no site e e-mail). Sem custo. |
+| `boletins/` | Criada pelo robô: cada edição do boletim e o histórico. |
 | `requirements.txt` | Lista de componentes que o robô precisa. |
 | `instalar.bat` | Instala os componentes (só uma vez). |
 | `executar_radar.bat` | Busca as notícias **agora** e abre o painel. |
@@ -243,11 +245,81 @@ Na Opção A, faça a alteração direto no GitHub: abra o arquivo `radar_fiscal
 
 **Horário na Opção A:** fica no arquivo `.github/workflows/radar.yml`, na linha `cron: "0 11 * * *"`. O GitHub usa o horário de Londres: **11 = 8h de Brasília**. Para 7h, use `0 10 * * *`.
 
-**Resumos ainda mais simples (opcional):** se você tiver uma chave da API do Claude (console.anthropic.com), crie o segredo/variável `ANTHROPIC_API_KEY`. O robô passa a reescrever os resumos das notícias de alto e médio impacto em linguagem bem simples. Sem a chave, ele usa o resumo da própria fonte. Há um custo por uso na API, limitado a 40 resumos por dia na configuração padrão.
 
 ---
 
-## 9. Se algo der errado
+## 9. Boletim Diário Fiscal e Contábil (sem custo)
+
+Todo dia útil, por volta das **7h30**, o robô monta o boletim com as atualizações relevantes desde a edição anterior (na segunda-feira, desde sexta) e manda por e-mail. Não usa nenhum serviço pago.
+
+**O que vem no boletim:**
+- **Destaques do dia:** as atualizações de alto impacto.
+- **Fixados pela equipe e atos que entram em vigor em breve** (os mesmos do topo do painel), com a contagem de dias.
+- **Atualizações do período**, separadas em Reforma Tributária, Estadual, Federal, Municipal e Internacional. Cada uma traz impacto, fonte (e quantos veículos noticiaram), resumo, "Por que importa", vigência quando houver e o link para a fonte.
+- **Calendário de vigências e prazos.**
+- Só entram notícias de **alto e médio impacto** (até 25 por dia, as mais importantes primeiro).
+- **Nada se repete:**
+  - os destaques aparecem uma vez só (não voltam em "Demais atualizações");
+  - quando vários veículos noticiam o mesmo fato no mesmo período, vira **um item só**, com as outras notícias listadas em "Também sobre o tema";
+  - um assunto que já saiu num boletim não volta nos 10 dias seguintes só porque outro veículo noticiou (mesmo ato, mesmos números ou texto muito parecido). Atos com número diferente (ex.: Portaria SRE 52 × SRE 53) nunca são tratados como repetição;
+  - o que está fixado no topo não se repete na lista.
+
+**Como chega:**
+- **E-mail** com o **PDF** e o **Word** anexados, o botão **"Enviar no WhatsApp"** e a mensagem pronta para colar no grupo. O botão abre o WhatsApp (celular ou computador) com a mensagem e o link do boletim; é só escolher o grupo do Departamento Fiscal. Para mandar o PDF, encaminhe o anexo junto.
+- **No painel:** botão **"Inteligência Fiscal"** (abre a edição do dia).
+- **Todas as edições:** página com o histórico e busca por assunto, legislação ou palavra-chave.
+
+### Passo 1 · Configurar o e-mail
+No repositório: **Settings → Secrets and variables → Actions → New repository secret**:
+
+| Nome do segredo | O que colocar |
+|---|---|
+| `DICON_EMAIL_USUARIO` | o e-mail que envia (ex.: radar.dicon@gmail.com) |
+| `DICON_EMAIL_SENHA` | a **senha de app** de 16 letras do Gmail (veja o Passo A6) |
+| `DICON_EMAIL_PARA` | quem recebe, separado por vírgula (ex.: você e a supervisão fiscal) |
+| `DICON_LINK_PAINEL` | (opcional) `https://fiscal2dicon.github.io/radas-fiscal/` |
+
+### Passo 2 · Testar agora
+1. **Actions → Radar Tributário diário → Run workflow**.
+2. Em **"Gerar o Boletim Diário Fiscal e Contábil?"** escolha **sim** e clique em **Run workflow**.
+3. Em poucos minutos chega o e-mail e o botão "Inteligência Fiscal" passa a abrir a edição.
+4. Para gerar de novo no mesmo dia, escolha **refazer**. Sem o "refazer", o boletim nunca é enviado duas vezes no mesmo dia.
+
+### Passo 3 · Garantir o horário das 7h30 (recomendado)
+O agendamento do próprio GitHub costuma atrasar (às vezes horas) ou pular execuções. Para o boletim sair na hora certa, use um "despertador" gratuito que manda o GitHub rodar:
+
+**3.1 · Criar uma chave de acesso no GitHub (só para disparar o robô)**
+1. Clique na sua foto (canto superior direito) → **Settings** → no fim do menu, **Developer settings** → **Personal access tokens → Fine-grained tokens → Generate new token**.
+2. Nome: `Despertador Radar`. Validade: 1 ano. **Repository access:** *Only select repositories* → `radas-fiscal`.
+3. **Permissions → Repository permissions → Actions:** *Read and write*.
+4. **Generate token** e copie o código (começa com `github_pat_`).
+
+**3.2 · Configurar o despertador no cron-job.org (gratuito)**
+1. Crie uma conta em **cron-job.org** e clique em **Create cronjob**.
+2. **URL:** `https://api.github.com/repos/fiscal2dicon/radas-fiscal/actions/workflows/radar.yml/dispatches`
+3. **Execution schedule:** *Custom* → **segunda a sexta**, às **07:05**, fuso **America/Sao_Paulo**.
+4. Na aba **Advanced**:
+   - **Request method:** `POST`
+   - **Headers:** `Authorization` = `Bearer github_pat_...` (o código do 3.1) · `Accept` = `application/vnd.github+json`
+   - **Request body:** `{"ref":"main","inputs":{"boletim":"sim"}}`
+5. Salve e clique em **Test run**: deve aparecer uma execução nova em **Actions** em poucos segundos (resposta 204 = deu certo).
+
+O agendamento do GitHub continua como reserva; se os dois rodarem no mesmo dia, o boletim não sai em dobro.
+
+### Se o boletim falhar
+- Chega um e-mail **"⚠️ Falha ao gerar o boletim"** com o motivo (o GitHub também avisa a conta dona por e-mail).
+- Para gerar de novo: **Actions → Run workflow → boletim: refazer**.
+- O motivo também fica no arquivo `boletins/ultima_falha.txt`. A causa mais comum é a senha de app do e-mail.
+
+### Ajustes do boletim
+No `boletim.py`, no quadro **"CONFIGURAÇÕES — PODE EDITAR AQUI"**:
+- `MAX_ITENS`: quantas atualizações no máximo por boletim (padrão 25).
+- `DIAS_ASSUNTO_REPETIDO`: por quantos dias um assunto já publicado não volta (padrão 10).
+- `IMPACTOS_NO_BOLETIM`: inclua `"baixo"` para trazer também as de baixo impacto.
+- `DESTAQUES`: quantas aparecem em "Destaques do dia".
+- `MENSAGEM_WHATSAPP`: o texto que vai para o grupo.
+
+## 10. Se algo der errado
 
 | O que aconteceu | O que fazer |
 |---|---|

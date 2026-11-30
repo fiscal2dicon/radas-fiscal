@@ -191,15 +191,18 @@ TAGS = {
                        "fim da substituicao", "deixa de ser substituicao", "deixam de estar sujeitos",
                        "revoga a substituicao", "saida da st", "exclusao da st", "excluidos do regime de st",
                        "excluir da substituicao"],
-    "Substituição Tributária": ["substituicao tributaria", "icms-st", "icms st", "icms/st"],
+    "Substituição Tributária": ["substituicao tributaria", "icms-st", "icms st", "icms/st", "cobranca antecipada de icms",
+                                "cobranca antecipada do icms"],
     "ICMS": ["icms", "difal"],
-    "IPI": [" ipi", "ipi ", "tipi"],
+    "IPI": [" ipi ", " ipi,", " ipi.", " ipi;", " ipi:", "(ipi", " ipi)", "ipi-", " tipi ", " tipi,", " tipi.",
+            "tabela tipi"],
     "IBS": [" ibs", "ibs ", "imposto sobre bens e servicos"],
     "CBS": [" cbs", "cbs ", "contribuicao sobre bens e servicos"],
     "Imposto Seletivo": ["imposto seletivo", "imposto do pecado"],
     "Reforma Tributária": ["reforma tributaria", "comite gestor", "lc 214", "lei complementar 214", "split payment",
                            "plp 108", "ec 132", "emenda constitucional 132", "cashback"],
-    "NCM": ["ncm", "nomenclatura comum do mercosul", "tipi", "classificacao fiscal"],
+    "NCM": [" ncm ", " ncm,", " ncm.", " ncm;", " ncm:", "(ncm", " ncm)", " ncms", "ncm/", "nomenclatura comum do mercosul",
+            " tipi ", " tipi,", " tipi.", "tabela tipi", "classificacao fiscal"],
     "Prazo": ["prazo", "prorroga", "prorrogacao", "adiad", "data limite", "ate o dia", "postergad"],
     "Vencimento": ["vencimento", "data de pagamento", "data de recolhimento"],
     "Obrigação acessória": ["obrigacao acessoria", "obrigacoes acessorias", "sped", "efd ", "efd-", "ecd", "ecf",
@@ -518,11 +521,22 @@ def _data_num(d, m, a):
 
 
 def coletar_legislacao_sp():
-    try:
-        r = SESSAO.get(LEGIS_SP_API, timeout=TIMEOUT, headers={"Accept": "application/json;odata=nometadata"})
-        itens = r.json().get("value", []) if r.status_code == 200 else []
-    except Exception as e:  # noqa: BLE001
-        log.info(f"   ! portal de legislação SP indisponível ({type(e).__name__})")
+    itens, vistos = [], set()
+    # 1ª leitura: tudo o que é mais recente; 2ª: só portarias/decretos/resoluções etc. (sem as Respostas à
+    # Consulta, que saem em grande quantidade e empurravam as portarias para fora da lista)
+    filtro_sem_rc = "&$filter=Tipo%20ne%20%27Respostas%20de%20Consultas%27"
+    for url in (LEGIS_SP_API, LEGIS_SP_API + filtro_sem_rc):
+        try:
+            r = SESSAO.get(url, timeout=TIMEOUT, headers={"Accept": "application/json;odata=nometadata"})
+            lote = r.json().get("value", []) if r.status_code == 200 else []
+        except Exception as e:  # noqa: BLE001
+            log.info(f"   ! portal de legislação SP indisponível ({type(e).__name__})")
+            lote = []
+        for it in lote:
+            if it.get("FileLeafRef") and it["FileLeafRef"] not in vistos:
+                vistos.add(it["FileLeafRef"])
+                itens.append(it)
+    if not itens:
         return []
     limite = datetime.now(timezone.utc) - timedelta(days=max(DIAS_LEGISLACAO, DIAS_PARA_TRAS))
     achadas, lidas_vig = [], [0]
@@ -981,8 +995,9 @@ CAPITAIS = {"rio branco": "AC", "maceio": "AL", "macapa": "AP", "manaus": "AM", 
 # SP: exclusões da ST saem como "revoga anexos/itens da Portaria CAT 68/19" (lista de mercadorias sujeitas à ST)
 RE_EXCLUSAO_CAT68 = re.compile(r"\b(revog|exclu|retir)\w*\b[^.]{0,200}\b(cat\s*n?[º°o.]*\s*68|anexos? [ivxl]+ da portaria cat)"
                                r"|\b(cat\s*n?[º°o.]*\s*68)\b[^.]{0,200}\b(revog|exclu|retir)\w*")
-RE_EXCLUSAO_ST = re.compile(r"\b(exclu\w*|retir\w*|revog\w*|deixa\w* de|fim d[aoe]|saida d\w*|remov\w*|tira\w*)\b"
-                            r"[^.]{0,80}\b(substituicao tributaria|icms[- /]?st|regime de st|da st)\b")
+RE_EXCLUSAO_ST = re.compile(r"\b(exclu\w*|retir\w*|revog\w*|deixa\w* de|fim d[aoe]|saida d\w*|saem|sai d\w*|sair[aã]o|"
+                            r"remov\w*|tira\w*|livr\w*)\b"
+                            r"[^.]{0,80}\b(substituicao tributaria|icms[- /]?st|regime de st|da st|cobranca antecipada)\b")
 TIPO_OFICIAL = {"Órgão federal", "Legislativo", "SEFAZ estadual", "CONFAZ"}
 
 
@@ -990,8 +1005,19 @@ def detectar_uf(texto):
     for nome, uf in sorted({**CAPITAIS, **NOMES_UF}.items(), key=lambda x: -len(x[0])):
         if re.search(rf"\b{re.escape(nome)}\b", texto):
             return uf
-    m = re.search(r"sefaz[\s\-/]?(" + "|".join(SEFAZ.keys()).lower() + r")\b", texto)
-    return m.group(1).upper() if m else ""
+    m = re.search(r"(sefaz|fazenda|icms|governo d[eo]|estado d[eo])[\s\-/]{0,2}(" + "|".join(SEFAZ.keys()).lower()
+                  + r")\b", texto)
+    if m:
+        return m.group(2).upper()
+    # siglas sem ambiguidade com palavras comuns: "SP tira...", "em MG", "de SP"
+    m = re.search(r"(^|\s|\()(sp|rj|mg|rs|sc|pr|ba|go|mt|ms|df|rn|pb|pe)(\s|,|:|\)|$)", texto)
+    return m.group(2).upper() if m else ""
+
+
+RE_CONTEXTO_TRIBUTARIO = re.compile(
+    r"tribut|imposto|\bicms|\biss\b|\bibs\b|\bcbs\b|\bpis\b|cofins|\bipi\b|irpj|csll|fisc|\bsped|\befd|nf-?e\b|nfc-?e|"
+    r"nfs-?e|ct-?e\b|mdf-?e|nota fiscal|documento fiscal|receita federal|sefaz|\bdeclarac|escritura|contribuinte|"
+    r"simples nacional|\bdctf|reinf|\bncm\b|ajuste sinief|convenio icms|aliquota|substituicao tributaria|\bdarf\b|guia")
 
 
 def eventos_de(texto):
@@ -1023,6 +1049,9 @@ def classificar(n):
         tags.append(n["_tag_busca"])
     if "Exclusão da ST" in tags and "Substituição Tributária" in tags:
         tags.remove("Substituição Tributária")
+    # "obrigatório", "prazo", "vencimento" só contam quando o assunto é tributário (evita leis de trânsito etc.)
+    if not RE_CONTEXTO_TRIBUTARIO.search(texto):
+        tags = [t for t in tags if t not in ("Nova obrigação", "Prazo", "Vencimento", "Obrigação acessória")]
     for fraco in ("Agro", "IRPJ/CSLL"):
         if fraco in tags and len(tags) > 2:
             tags.remove(fraco)

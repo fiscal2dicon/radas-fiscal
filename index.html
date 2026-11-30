@@ -140,7 +140,8 @@ aside h3:first-child{margin-top:0}
 .uf.on b{color:#FCFCFC}
 
 .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px}
-.card{padding:16px 18px 14px;display:flex;flex-direction:column;gap:10px;border-left:4px solid var(--imp);transition:.18s;animation:entra .35s ease both}
+.grade > *{min-width:0}
+.card{min-width:0;overflow-wrap:anywhere;padding:16px 18px 14px;display:flex;flex-direction:column;gap:10px;border-left:4px solid var(--imp);transition:.18s;animation:entra .35s ease both}
 .card:hover{transform:translateY(-2px);border-color:var(--line-strong);border-left-color:var(--imp);box-shadow:0 14px 40px rgba(7,11,44,.45)}
 @keyframes entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .card[data-imp="alto"]{--imp:var(--alto)}
@@ -288,6 +289,7 @@ footer .depto{letter-spacing:.12em;text-transform:uppercase;font-size:11px}
   .trilha::before,.trilha .prog{display:none}
 }
 @media (max-width:560px){
+  .rot-int{display:none}
   .logo-pill{height:40px;padding:5px 10px}
   .sep{display:none}
   .topo-in{padding:12px 16px}
@@ -335,6 +337,10 @@ footer .depto{letter-spacing:.12em;text-transform:uppercase;font-size:11px}
       <button class="btn btn-ghost" id="btnTema" title="Alternar tema claro/escuro" aria-label="Alternar tema">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       </button>
+      <a class="btn btn-ghost" id="btnInteligencia" href="boletins/index.html" title="Boletim Diário de Inteligência Fiscal e Contábil (análise, PDF e Word)" style="text-decoration:none">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg>
+        <span class="rot-int">Inteligência Fiscal</span>
+      </a>
       <button class="btn btn-prim" id="btnBoletim">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
         Boletim do dia
@@ -11919,6 +11925,12 @@ $("#ano").textContent=new Date().getFullYear();
 setTimeout(()=>location.reload(),30*60*1000);
 if(DADOS.meta&&DADOS.meta.demo) $("#avisoDemo").classList.remove("oculto");
 if(EDIT){ $("#editBar").classList.add("on"); $("#btnAvisoNovo").href=urlAvisoNovo(); }
+/* link direto para a edição mais recente do Boletim de Inteligência */
+try{ fetch("boletins/indice.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{
+  const ult=j&&j.edicoes&&j.edicoes[0]; if(!ult) return;
+  const a=$("#btnInteligencia"); a.href="boletins/"+ult.data+".html";
+  a.title="Boletim de Inteligência de "+ult.data.split("-").reverse().join("/")+" (clique para abrir)";
+}).catch(()=>{}); }catch(e){}
 
 /* ================= FILTRAGEM ================= */
 function naSecao(n,sec){
