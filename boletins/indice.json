@@ -1,6 +1,297 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-02",
+   "gerado_em": "2026-12-02T04:55-03:00",
+   "n_itens": 25,
+   "n_alto": 6,
+   "itens": [
+    {
+     "titulo": "BC define prazo para envio de estatísticas fiscais",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Prazo"
+     ]
+    },
+    {
+     "titulo": "Após cobrança de Tiago Correia, Governo da Bahia prorroga prazo para novas regras do ICMS do cacau",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "São Paulo promove nova exclusão de mercadorias do regime de substituição tributária",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "SP",
+     "tags": [
+      "Exclusão da ST"
+     ]
+    },
+    {
+     "titulo": "RC 33864/2026: ICMS – Regime especial de tributação para o fornecimento de alimentação – Padaria e confeitaria – Decreto nº 51.597/2007. I. O contribuinte do ICMS…",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "Resposta à Consulta",
+      "NF-e/NFS-e",
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Goiás sanciona lei que adia cobrança de ICMS para equipamentos de armazenamento de energia",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "Nova regra",
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "NF-e modelo 55 passa a ser obrigatória para não contribuintes do ICMS",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova obrigação",
+      "NF-e/NFS-e",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Contrato de longo prazo e reforma tributária: o que prever para atravessar a transição até 2033",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "Prazo"
+     ]
+    },
+    {
+     "titulo": "CGIBS define regras para créditos suplementares no orçamento",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "IBS"
+     ]
+    },
+    {
+     "titulo": "NF-e ABI: nova versão chega à produção em dezembro",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "RC 33789/2026: ICMS – Fornecimento de alimentação – Redução de base de cálculo prevista no artigo 17 do Anexo II do RICMS/2000 – Término da vigência – Regime…",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "Resposta à Consulta",
+      "ICMS",
+      "Legislação estadual",
+      "Benefício fiscal",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Lei de Goiás autoriza governador a conceder diferimento de ICMS na compra de sistemas de baterias de energia",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "ICMS",
+      "Obrigação acessória",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Bahia prorroga diferimento do ICMS até 31 de janeiro e dá fôlego ao comércio de cacau",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "Prazo",
+      "ICMS",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Nota Fiscal Mineira vai sortear R$ 1 milhão; prazo para participar termina neste domingo",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Prazo",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: Imposto Seletivo entra em vigor em 2027 e exige revisão de preços, contratos e sistemas fiscais",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Da bebida láctea ao gelado comestível: por que a classificação fiscal será decisiva na Reforma Tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "NCM",
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Governo da Bahia libera R$ 322 mi para saúde, presídios e metrô e prorroga benefício fiscal",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "Prazo",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Tecnologia cria camada de confiança para a Reforma Tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Goiás investe em tecnologia para modernizar fiscalização tributária do agronegócio – Secretaria da Economia",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "Obrigação acessória",
+      "Agro"
+     ]
+    },
+    {
+     "titulo": "São Paulo anuncia mudanças no ICMS para alimentos, eletrônicos e bebidas a partir de abril de 2027",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "NCM",
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Alíquota da CBS 2027: estudo da IFI mostra que exceções pesam 4,3 pontos, e Senado decide até 15 de dezembro",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Bahia oferece desconto de até 95% em multas de dívidas de ICMS",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Calendário tributário de dezembro de 2026: Receita Federal antecipa vencimentos e exige novas declarações",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Vencimento"
+     ]
+    },
+    {
+     "titulo": "Fatura de água muda para nota fiscal em cumprimento às mudanças nacionais da reforma tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "AGORA É LEI: CRIADO NO RJ O PROGRAMA DE REGULARIZAÇÃO DE DÍVIDAS DE ICMS",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RJ",
+     "tags": [
+      "ICMS"
+     ]
+    }
+   ],
+   "links": [
+    "https://www.contabeis.com.br/noticias/81361/bc-define-prazo-para-envio-de-estatisticas-fiscais/",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVUtN0dhTkNycDFIeVhEbWc4RVpSY3JFVm1URmZ0bDdGTGYtTnNvMTBva3cxLWU3dUdMM1AtSzRBQjZoand1alY3WjFVMUFCd1RycXhGWGlXV3BnUTdWYXZiMWVkYlNNcC15ZklYM1BjVS1OeURNUWRpTEp2UDhENC1NZTZ3RUxnRWx3c2NzU1pOaHR1NUgzT3ZVRTk5TUJsdWg2Z1V6TVB2WFdKM1BsNWdlV0RZLXg0X2xSTEo1Ymd6Y3pCb0NGeWl6U01GVS1M?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc1p1WnVLLUpNOEtidlRTZUpERlBiM1ZSNm45U3JvenBURjZMbDFBTTlnY1J3bTd6SmljbmtPZGNqc0xuR2FSV1Y5dXBUV3QxemZJYk1DQ2FJc0ZGUklkR0pxQ2RDWndFcjNxVlhSa0lsZzd6UTZ6dkZVZXhObjlRclRKbnM0R0dsRHZWUDNqdUh5VUtmZ1Z5VTlRZDExX1pVQ3ozeXdsQ2JSUzRDZnZhUkZBNktFcmc?oc=5",
+    "https://legislacao.fazenda.sp.gov.br/Paginas/RC33864_2026.aspx",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVE84WW41TzNLbW5EX1BidDBnanMtdVpkeWpVM2ZHVWdMel9Cb0F6RUpWQXdMMHF1WXpBQnByTUF2Zzd4dDdkeE1GYVpyTk8tMUJWTkUxRW9LMlVqLVNNS2JhYXZPN1FoalhJcDFOaGdQd2dqZVlBd1hjREtFSjZfZlhsN2hYZ3VfWV9mSWNUcWczTWJaUXQ2WGdwRzJaMUxGaWswYTZKRDZlRGJLT3RMQUdrakFYdEZTMDlER2dqaWdVUnFKb1JJTXJKWllBRmhI?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVluR3hpb0YwNThldjZWZThLbjVpaF9ndllTVFB0SlcxNzNkZVZjN3hTenNvZ0lHaHZJX3ZJWHJZdG91QnYyUlRST2pqMjNWbndqUXd2am8xZEYzZnVONkhqRXpZbndZWGNYb2dwb2JVWnRtMllEdC12aElUa25XQ0FFYzdUTkc3Z1RsSzZYYVp0anRlTW1lZ2lJUE04aHZ4dExuS0w1NXZaVjdU?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxORUFHZzVHUENBektyQVhOR0xmZGJGczE2RkN3Zy1VdFhNNVlNWGQyS2RaODQ3bGhxdlJZLVFIM21QcEVPTlJoMXJLX2VBNUJ2a2dGeGV6Sjcwd284Q0hhRDA1a2RmZDUzWl9hcmRMZ2xFNXRuLUpLZVJIQ2MxcWxOR3llckY1R2RxQzMwZ2ZFVHVpcjJiazNDQzZ6ckRLQWN2aXMzcjUtaFFiZUhvdS15dF9zUFQ1WTlvZjczYUxjZzZpVnlKS1QxeTRlU20?oc=5",
+    "https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
+    "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/",
+    "https://legislacao.fazenda.sp.gov.br/Paginas/RC33789_2026.aspx",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXpXaDRGTmpZOVBaVF91MTFWb2VId1FRazZET21saTZ3QmJqdHFHWHJ0S2xDUXNlZGFTZ1JMM0Y0SjliVnQ4RG0xNEVWWnI0aWktcGYza0Q5b2FoeWFtVl9uVXlmaUV3Y1VSUjdndG8xSml6alIyZVNvZVlxeml4QVNNNjdaM09XcV9kTGlMNEtmV2NJYnlNYV9zTHBEWHVsdlBCMDNQUFo3UUVPYlZuSmZPNA?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeDM5OUo3VHJ6MEVNdHEzck9GTEM4TmRhV3FudDBDMkVrNWZXQlVZSWNreGtsRkcxVUpSSmlYODJBaUthTWRSZXM1aDZfYWZhX1lsRG16RmhOaWVjSXczaXFsNVJ6TlpCTUk5QmR4cjZEaFJBemRCUU15Y1Nrdk95WU5tRGNOekFKUFFlQVF4bVRTUzBRWmZYY1YxT2E0MjRGTlBpM2UyOGZQNkFvV3ZFYWVmOW1fNVVCSy03dndZXzA0Z29JWGVxZUQxNXBjTjN0bmI5MThyd3BfcVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWs4cjZpb25IWnhkdVJ6aDYxUmZMOVFsSzdtRGhobGszYl9QMjVtSzNPcTY4ZldPMk9iMnVHa0xsUFl1QnlhdkFzOTVCbUktODgtT29zaE9rUUxzdUxFQk1hbWFSYmV2dVpoVGtxZmo4c2liUEdralE3bm9pUjFCbFUwMVQ3LWZESlRaQ2xCUDBmTG8ydWZYVkhsWTNTLUNCa0htc3VwV2Nyb21LME5iR0JMUkRWSXJmY2Y1cE8tWE85UUE?oc=5",
+    "https://news.google.com/rss/articles/CBMikgJBVV95cUxOTkJfQ1l5bkZrN3JvLWlvRW42d0dkVUppS2M0SXNWMUlRTHNmX0NyWmpnU0FqQXNqWFY1R0NhLXQ5SXdxaW1VRjlLamo3YzRDYmh2Q3k5eFdsOXlnazUtOE1HaGhqa0dkaWduTFN2cmprMml4bTVXNlQwQUsyVFFHRW5sMVVfSDlEOUVJczRRR0t3R0ZZNW5SVkdFSjNzcHR6OVBLQkVKRXFFYlZ5cnBFWnJOazFVNTRjWlZsVXBvNi10RjJWcXd6Z09uVEpJclJ1T0VtX2lfODk5RlpjU29yclMyZW1TTXQ4OXNuRlhTOWVlUXlEanNuWjBVZ09Db0lPMlNfeldqNHFZRzBiWmpwektB?oc=5",
+    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWHZ5eFRqMU1nVzlvX0luOWIzN3lqUDFyMVJWOGgzWHpyUGg1djZnbm5NQlhnOV9NN2hvbDU0eldIc2V3cHB4aXdadC16TWQ1VVFNVkpYUkJVSmtKRkdNM0ItV3ZRMG4wNUxXc2ZvdlVKS2NwN1ZQVGQ1dThuTm5ueFJ5WEM0a19MVzk4cndNY3BDN0NmUFByRFE1eU1TdHk4OUFPN2x5WS1jMUxYODBTWGYzWmtSWktzdk9DR05kd2RrSUl5MWFWeVBGNmRfbmFoWHdwSk9ySGMxdG1DaVBzLXVwUl9tUFc4NmN2V1F6UlF0eDBZLVllYWRJU0o?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLW0tbkJqN3ZYVG1zTkZHRnpCaVlZelN6bEN5RlFzcTJSNmtrb09idEdhb1g3R3lvQWRZVXFfTHh5cXFybVEwNFBKRmltNm4wR3hzNDhNVUxCcVB1VlBxMExwOXpGYVd0dnFHajBwelhBQ0JEZFRxU2w0WXNIenpxQ3VEZ0FwQVdFeUhMNFpSeFhFdVRBNDhiOW5DUk0yX2ZqS01TdjlORVozckdETUNWLW5BTVItVE1uNzJraS1rVURaZmtYYS13NWNhYXVMTWhGLTlnTUN3SkdSRDE1cjJCcg?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaDhJOHd3bW5EdXRzQkhIWFNiLXBYZEtyeUpRamZKV1R5TFNReFllaWlfNFpOZXphY3dZZkt1RURfbGV1VTZXOFg0c0dDWGZZbW9aWXBybFVHa0ZUWFQ1UUJBNHQ3ME1FOEt6UWJGejZMbllIQm1ETk9VcUdiMVFwUTdB?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTUpRUVgtS1JwTjNmX1l6TnNlZFNTS2RvTzZNZmZQOVY4UzM1cFFLa0x1OEFHM08xbGZKSjNXNDl2aS1tMVRQWUQtb212MkdnSThkNFJqc0tsbllHWjdwSHNiMDVNaHlFNUI4cFJCUHAxYjRhQ1Fnald2OVdlaWQyQXc5SVBhbElvaFc5QmpELVViNjRwOEVnV3luQkFJQW9nWlhwMUp1aWpOd1h0WTAtWlE4WQ?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT3FpdmIwWmwyWTZfdkRXQnprQVVvb3FNTTlMU0V0VjJNUnk5VDF2NnVPbTFST2Z4M2t2ZHFTRFgwVmJLbTFUOWpDQlJTV0x5QmZxSW53Z2JlLWdJQVVRNEdlX0JvZ2hYMlJuZllHWm02ZjU2WEw4WVpiVEpCSTVMRTlIYk5kcEFQT1ctN1FuZXp6OXZ5cldydnpaQkhfdXh1cW91eWxXMGdIbDYxZlNwZW5CSmtsV1hrMFBfYkRwdUozNElu?oc=5",
+    "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nUDV2Z1pJQkJHU1FsRjIxX0VkUnJlMmlEdmJ4RHl2bGxGV1pQZWs3bzZXWnQ1OGJjNEZrR3lYaXpJZi1tZkRJMmRQSkVNVVJmOVgyclA5N1BlaHV4RVFJMkxQLWdMMXoxU3V2Mi1KRFY?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUtoeG54QWJ3THV3OXZDOGJJc2p2dkV0dDI0NlpOLVNHSkJ3b3k0cnZENUVnRG9oZjF6YmV0ZnVRWUJyb3VGaFdEMHF1NWlQdDBpbTJIWEc2cjByT2RHeEh0MUpVbXZhSHJWTm9nQlNpWnFWYkZLSHgyOUNxUVc0ODhnS0JBbmFtYmxwVXNpamJoU0NTLWIwZUh0SVp1cFpmQkw0?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DY3BWdWVLNHVRY213S3NDMnVDRHFDUG9sUHdRcUZCOENtLW12Z3l4Mk5ua21jaTgtNTUycWtuUlJuN3d3REhHczg2dENGLXlRMndUVm5Fd29BZ3pOMFdzWjRJYVJDd0xkSGN5T0k0SzI?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM0licU5IbnV3UmJod3ZISXg1QlFIWjBORnhMNGt6MzlEX3h4MDQzSXFheFNRMUJ1UElTemFjQy1IWW4zWUlSMmxzb0hlaFVlQkVmTHFnZGU3Y2VlanVoZEpuOS1SWjF4VHlrWWc0Mi12amJlMlRtUUNxeUk4bU9MZ1VNZXFQSFRKWEw4TWhXWVctam5xekdPMXpuVjV2c1lta1dFYnFUSTNXYU9pSHBEcWJ5S0VmSnFzUmdzUXJSZFJkaUY1ZUtWVWh1Wk8?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Mb3BRZmRYR3MwOHNqM0p5YXNWUjByVlRESkxsRmlSdldZc25uQkVDeE10Z042WkprYzBHRjVrZEEzRmhEdnBMOFZvMGRMdGZSS1ZfVmpXaDRNTk11REwtaVZB?oc=5"
+   ],
+   "busca": "bc define prazo para envio de estatisticas fiscais resolucao bcb nº 611/2026 estabelece remessa mensal ate o dia 18 e dispensa instituicoes sem saldo nas rubricas contabeis. leia mais em https://www.contabeis.com.br/noticias/81361/bc-define-prazo-para-envio-de-estatisticas-fiscais/ nova regra prazo apos cobranca de tiago correia, governo da bahia prorroga prazo para novas regras do icms do cacau  prazo icms sao paulo promove nova exclusao de mercadorias do regime de substituicao tributaria  exclusao da st rc 33864/2026: icms – regime especial de tributacao para o fornecimento de alimentacao – padaria e confeitaria – decreto nº 51.597/2007. i. o contribuinte do icms… icms – regime especial de tributacao para o fornecimento de alimentacao – padaria e confeitaria – decreto nº 51.597/2007. i. o contribuinte do icms que exercer atividade economica de fornecimento de alimentacao, tal como a de bar, restaurante, lanchonete, pastelaria, casa de cha, de suco, de doces e salgados, cafeteria ou sorveteria, bem como as empresas… resposta a consulta nf-e/nfs-e icms legislacao estadual goias sanciona lei que adia cobranca de icms para equipamentos de armazenamento de energia  nova regra icms obrigacao acessoria nf-e modelo 55 passa a ser obrigatoria para nao contribuintes do icms  nova obrigacao nf-e/nfs-e icms contrato de longo prazo e reforma tributaria: o que prever para atravessar a transicao ate 2033  reforma tributaria prazo cgibs define regras para creditos suplementares no orcamento resolucao 22/2026 do cgibs define competencias, controles e publicidade para alteracoes orcamentarias e abertura de creditos suplementares. leia mais em https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/ nova regra ibs nf-e abi: nova versao chega a producao em dezembro nota tecnica 2026.001 preve implantacao da nf-e abi em producao em 14 de dezembro e atualiza eventos, qr code, danfe -abi e regras de validacao. leia mais em https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/ nova regra nf-e/nfs-e rc 33789/2026: icms – fornecimento de alimentacao – reducao de base de calculo prevista no artigo 17 do anexo ii do ricms/2000 – termino da vigencia – regime… icms – fornecimento de alimentacao – reducao de base de calculo prevista no artigo 17 do anexo ii do ricms/2000 – termino da vigencia – regime especial de tributacao previsto no decreto nº 51.597/2007 – simples nacional. i. o beneficio previsto no artigo 17 do anexo ii do ricms/2000 vigorou ate 30 de abril de 2024. ii. o contribuinte do icms que exercer… resposta a consulta icms legislacao estadual beneficio fiscal simples nacional lei de goias autoriza governador a conceder diferimento de icms na compra de sistemas de baterias de energia  icms obrigacao acessoria beneficio fiscal bahia prorroga diferimento do icms ate 31 de janeiro e da folego ao comercio de cacau  prazo icms beneficio fiscal nota fiscal mineira vai sortear r$ 1 milhao; prazo para participar termina neste domingo  prazo nf-e/nfs-e reforma tributaria: imposto seletivo entra em vigor em 2027 e exige revisao de precos, contratos e sistemas fiscais  imposto seletivo reforma tributaria da bebida lactea ao gelado comestivel: por que a classificacao fiscal sera decisiva na reforma tributaria  ncm reforma tributaria nf-e/nfs-e governo da bahia libera r$ 322 mi para saude, presidios e metro e prorroga beneficio fiscal  prazo beneficio fiscal tecnologia cria camada de confianca para a reforma tributaria  reforma tributaria obrigacao acessoria goias investe em tecnologia para modernizar fiscalizacao tributaria do agronegocio – secretaria da economia  obrigacao acessoria agro sao paulo anuncia mudancas no icms para alimentos, eletronicos e bebidas a partir de abril de 2027  icms classificacao tributaria de alimentos muda com cbs e ibs? entenda o caso da casquinha caso do mcdonald’s mostra como composicao, ncm e enquadramento legal podem alterar a carga tributaria e por que os cadastros fiscais precisam ser revistos para cbs e ibs . leia mais em… ncm ibs cbs aliquota da cbs 2027: estudo da ifi mostra que excecoes pesam 4,3 pontos, e senado decide ate 15 de dezembro  cbs bahia oferece desconto de ate 95% em multas de dividas de icms  icms calendario tributario de dezembro de 2026: receita federal antecipa vencimentos e exige novas declaracoes  vencimento fatura de agua muda para nota fiscal em cumprimento as mudancas nacionais da reforma tributaria  reforma tributaria nf-e/nfs-e agora e lei: criado no rj o programa de regularizacao de dividas de icms  icms"
+  },
+  {
    "data": "2026-11-30",
    "gerado_em": "2026-11-30T16:49-03:00",
    "n_itens": 17,
