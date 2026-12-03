@@ -1,6 +1,248 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-03",
+   "gerado_em": "2026-12-03T09:34-03:00",
+   "n_itens": 21,
+   "n_alto": 3,
+   "itens": [
+    {
+     "titulo": "Congresso instala comissão para analisar regras do Imposto Seletivo para 2027",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Alíquota",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "SP altera credenciamento para emissão da DC-e",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "Nova regra",
+      "NF-e/NFS-e",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária — Receita Federal",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Rafael Fonteles e Emílio Júnior anunciam redução gradativa da alíquota do ICMS no Piauí a partir de 2028",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "PI",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "NOTA TÉCNICA – MALHA FISCAL 139 “NF-e SAÍDA NÃO REGISTRADA - EFD ZERADA”",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "NF-e/NFS-e",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Presidência da República altera regulamento da CBS e muda regras de pagamento antecipado, fidelidade e serviços financeiros",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Renegociação de dívidas de ICMS no RJ: descontos de 95%",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RJ",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Sindicato das indústrias de bebidas critica projeto que prorroga adicional do ICMS em Minas Gerais",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Alagoas e São Paulo acabam com a substituição tributária em materiais de construção a partir de fevereiro",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "SP",
+     "tags": [
+      "Substituição Tributária"
+     ]
+    },
+    {
+     "titulo": "Sefaz-SP repassa R$ 2,2 bilhões em ICMS aos municípios",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "SP",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "IBS e CBS: proteção contra multas terá regras em 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Auditor fiscal ‘furava fila’ do ICMS em SP para 650 lojas de grandes redes, aponta delação",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Holdings imobiliárias: cuidados com o redutor de IBS e CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Receita abre consulta sobre produtos com IPI em 2027",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "AM",
+     "tags": [
+      "IPI"
+     ]
+    },
+    {
+     "titulo": "Indústrias de máquinas agrícolas terão novas regras para receber incentivos de ICMS em Goiás",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Comissão mista da MP do Imposto Seletivo é instalada",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Receita e Comitê Gestor livram empresas de multas por erros no IBS e na CBS em 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Rio de Janeiro institui programa de regularização do ICMS com redução de até 95% de juros e multas",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RJ",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Reforma tributária: governo ajusta regras da CBS e do IBS para diminuir inseguraça jurídica",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Simples: regulamento esclarece restrição à saída do regime regular",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "IBS e CBS: regras para substituir documento fiscal com erro",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    }
+   ],
+   "links": [
+    "https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027",
+    "https://www.contabeis.com.br/noticias/81392/sp-altera-credenciamento-para-emissao-da-dc-e/",
+    "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZlV5TzNqS2JXbzZvS0tHVHloMVhkMW00S1ZXQlo4a2NKa1dkeGl3UUlvVDB1SGRrY0c5RVhXaGhtMkhnYTFPZkFzelF5SFNxemRRWERJWlFYdmwzbE5adkNFQU11anE4b1dBWV9ldlJqZ3h4bmEzWm03X3JPRldSTEV5bmlkQ1lpeWxNZGxRWVJXS3RnMHk4WTlwY1d4X1doS1hXN0w4QVktQzAxbzUwNWtxRmtmQVNsS1hpblZ2OE1tTkJNaDFjUmhURENZY1VJbFhEOU16Vm5taVVjVXB2OG12NXpRUV9EbFlVbmhJM0x2RmkwU1h5WDJLMUFkODMwNVVha2hLM3ZjYW5KblYwWTZXMEFYZWxsX1EzclhIRk9nalBRT2I1WXFB?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzlBQjlLanB0UmtwT2haMTN3WGc5ZDNXdExLOVVmdkxGOV9aLWdRdjRZVGpwYm5xVVRqaEJpQ2lUTnZ1RGlHYnU0THZRX01hQV9NeUczemtZODh4MmNRSWNudjJPMVhtckptRXpreV9sUTNMTE1SbnVUTXhfQ0lHVTNaenQ4eFYyQWlyQktrc2FkREdRem1HQW9sMzI0UWJkdUsxM3VIanN5R2Q3QnA5dFNjZlQ4OUVTRlE?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGxDTi1lVEdEQkhUWnNNblFTQ1czR1RnQ29VRm1kZUJkLXlXYnpOdUVKX00xM0dFQmh0ams2X1J2VHFjYng4eWZNUGctSk83M0gtS0JGeFRtcW51SHByRmRRVGNFbnFOb1NWaHpaeVh5dFNzSURnQ2sxZWNUeTRwSTAwajZuSlRCRkExZWFkeXFwdVlBalM4?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa21FOGRHUV84Y3A1ZzVhSjZEd2h2SVhlcU9weWZCX3NNRHNSeUdWMEtHSWx5MC1zMHh3SkRsREs3M2ZwZHNsUUZhNGNFcGltS3NOY1ZmSnJEYUo3NExtaWg1Y0ZpcFpGUC1Pd2NJVUNzM2pGVFJUdTZlRnAtYWhXUVZVX1JjdVVBV0haNVlENzlaaVBRelROc0NXWExxNmhrR1Fr?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EN3FPLWwtNFZKZWF4SlFmcTFna0JUeF9mQnpfaVZoMVJaUW9JQk1PTzQ2QS11N3MzbWVnU2d5OWgteG12RjUyVjNJQVc0Vmg1WFlrak9xVTNvbmlqdlE5ZHliZWpiNDc1a0VxcmFCQ242Rjd4aDZhUkVvSUkxMkE?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdF9Lb3MybWJYNTdHdGdGb0hlekJpV3hWQkdORC11TzNPTjZpdTlrbnlURDVRVmNOTGVoX25IYUxkeVpfSkVsMldZOXd1RjJKZlMyYTdDRGVKR3QwbHdQS2lxVkpWa1dLakEtR2VuNEluS3VrRGlWVUd2S3JTS2l3a0JlT2ZreVFVNUpaaVE0emlqOHZaaGRkZVcwZnVWT3k1N0E0RVlRMnZBS3hzNjhJZXJIaVY1aHpSOEV6dDZGVDVVc3E0X29WX3NaSlQ2eVI5WDd6dUtKU2V4dzRV?oc=5",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONzU5dE9kNDVUejBuaTZZTTRUbFY4d3lwdjFNTDhzMm05R0xGdVJJbnRCTE5Od2J6d3hOUm9MUlF2VXlBYmh4MnF3d0U4V0FRa3RwR256LVBaWHl2a3ptM0plVTcta05vVU5IbnZQSWZmTUJUbVNTNy1BOVotY2EzWG1mOXJQOUJiSWJZY0Qza09SaVFOaTZUdGhvQ1JFS2hPV1NLWm5zOTNxci1qSEhudy1hQ1FUYm80MUhpcGY1SGZ3cUdCY0xZWGNpdl9BZWV6TDdtNGJTSWtORG9lWkZvSzZpSmdfUmJOQXc?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBsd3JfSE1Sa0IydTYyN2dzeG9oWWk0bUJGX0xaWkRxZHoyWTVPS2xua1hIX1ZFb21kMVJ6UWVHd2JZWFVPZTg1TE5jX210SjNkVThXcFd1MmFpSkdWTVo2WTVFeVV5Nm5GNFgxTWRpRmljdw?oc=5",
+    "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2FoZHhkeUF5S3JqNkkwenB3Q2Jxcm5BQXc2aEttNC1HdUp2RlRIeTNKbFR4OEpmUDNXbEJvNWlzdXdwaDJjQmRGRnpncnMtOVVNNzh3TGhhVGJfT0dZZVR1RmNLbW1JUDY3QkVpVGJFOFlPT1oyNFFQVDBodmU3ZHZaZ1B3TjZCZFhYek54N3pYWWhrTnZoQlV5QzV5U05KTVpzdkFULUtqWkRSTVlvRHpoQkxSZ19sX3l5OERrc3JoSi1NQzNFWmFydXZzLU44M0dpeGE2QmxYeVRlYVBV0gHkAUFVX3lxTE4wYmJjXzBnSHdhX3M4cEx4TkVnT2pBOThoSlc0V1BtLVZfZWFZMjdNekVUUkVhd2hLSTRTamwySDNKOUFYSFAwNzNfbjlmcjlRNXBrMWpqNVEwRDFReGJPUG93M0VOaGVHQmhqSVhjYzR5SU15VWJyeFRpQ3M3SHRMRHpTSlU0REtwV2ZJX3JtQ2QxaGJLYzZfQnNNVDJTR2NlejlNcDFOc210WHdMMHlnN2RlS0NqUlYxRnJjSTRRRzVsWXRELWhzNE81djNobm41OG82ZF9qUFFWM3l0YjUyNjBrUw?oc=5",
+    "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
+    "https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdGFIbUd3aUdqTU1LZ19Uc3hLZDBzOXBxbzEzMGlueG9hOFVVUkpBSGIzeU1fMXBEbzNtTnF4clM2ZUkzWUdnM2Y2b0FneXhHcVF5THYyQy1EWVNxenVNZF9HSHlxZ01QREgxMF9pQUxWQWN3NWMzWF9vNDRZWUFJSUIzMlZPck4zLWE3aThJTW9VcVo4VGhuQnc4X3cxNnlmQ3d5b3BESVM5UzVnbEpLV01weU1URkRlVU9MMXhqdV8xeUVPMkZHRmNISndqMWsxX1ZR?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDlyR1ZTWVNCQzNaejNaWTViWkxhdWRPTnlORDEyNnFsMUhSaVloMkdkWk9iSGpZc2thTHd1cjFYYU1TbE12UzItNHdFcXAzRGJwbHB5VTd4UlJTUkw1TzZEeUdpYWhFcUx4TVZFWWJhdkdLVTZCRlhKQm9rOVpNNGppa1k2bXVCNFlfdXU3VFNSOGp4V1RscjJTdk5hT2pTcE54VzJzWHNXY1hOUjh6QXhtd25KMTByWFBTRHkyTDJ6VGRUaUVJUmlfNE1DQ0VLYmp4UXZZUi1RYzlha3c?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGpPWkRiRVAyRUFsVGZvRjdvck9Xb3VWVTl6eUlSN2pXMWhMNV83Zko5bDJTdUFYV19iaXkwVXdSRzduNDdJQV9mR2d6NzE4akxJUmgtNElTTWZYZTl6bkVGUll2NDVzTGdmSjktdzBwLTZsTkVaLWZKNFB3WUlHdjNkb0ZTZjJIRHFXSHdDUFQ4MUt4RXRYMV9XZmVQakJxMUl5dFcxRnpsbWtEenRTNjlPdDZpYm5vakFyR1JNVk81d1E?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNjAzR1oxYlZfbXc4TGVIVVlJZEVmZmczdHZUVG1JNncweFhCcnZMX3Q0Ulc3UU1od25CRUhsaXhaRlFoZ21tUHpCYXlUQ2FsVFJNYXVNZFBnTThZcFpjYnVxa0tpMGt5YkpCZ1hpeGV1U3BZSkxsb25CbUxrR2lFRVM4N2pnY1VNcjlHQzVnNFdHdkJ3UGhYc1NoSzZGMmJWNUVNeWt4ekdBLXV1WFRzOE44d0xFeWZaZmJ5N3VB?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSktKNldacmQxdGQ3U0VpcFpLVlIyWEl3RnMzMzV0bERvekFlS0lsc1d5LVdQaVpZRnJvcmZ0SmdoTFJVdWJuWjl1UWZ1eHc4RVZocm9DMlNEWThMdDVGajV5U3BCTG5nTjVhVGNpYUJDdWoySkJjMW5UTlBaeXd2cE5KWQ?oc=5",
+    "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/",
+    "https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/"
+   ],
+   "busca": "congresso instala comissao para analisar regras do imposto seletivo para 2027 medida provisoria define aliquotas para o primeiro ano de cobranca; relator e o deputado reginaldo lopes aliquota imposto seletivo sp altera credenciamento para emissao da dc-e portaria sre 55/2026 determina que o credenciamento de emissores da dc-e siga os criterios tecnicos do manual do contribuinte. leia mais em https://www.contabeis.com.br/noticias/81392/sp-altera-credenciamento-para-emissao-da-dc-e/ nova regra nf-e/nfs-e legislacao estadual mf e cgibs aperfeicoam regulamento da cbs e do ibs para ampliar seguranca juridica e facilitar implementacao da reforma tributaria — receita federal  nova regra ibs cbs reforma tributaria rafael fonteles e emilio junior anunciam reducao gradativa da aliquota do icms no piaui a partir de 2028  icms nota tecnica – malha fiscal 139 “nf-e saida nao registrada - efd zerada”  nf-e/nfs-e obrigacao acessoria presidencia da republica altera regulamento da cbs e muda regras de pagamento antecipado, fidelidade e servicos financeiros  nova regra cbs renegociacao de dividas de icms no rj: descontos de 95%  icms sindicato das industrias de bebidas critica projeto que prorroga adicional do icms em minas gerais  prazo icms alagoas e sao paulo acabam com a substituicao tributaria em materiais de construcao a partir de fevereiro  substituicao tributaria sefaz-sp repassa r$ 2,2 bilhoes em icms aos municipios  icms ibs e cbs: protecao contra multas tera regras em 2027 pnct de 2027 define condicoes para afastar penalidades por divergencias de interpretacao nas obrigacoes acessorias de ibs e cbs . leia mais em https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/ ibs cbs obrigacao acessoria auditor fiscal ‘furava fila’ do icms em sp para 650 lojas de grandes redes, aponta delacao  icms holdings imobiliarias: cuidados com o redutor de ibs e cbs veja como vendas, desmembramentos e devolucoes de capital afetam o planejamento das holdings imobiliarias na reforma tributaria . leia mais em https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/ ibs cbs reforma tributaria receita abre consulta sobre produtos com ipi em 2027 consulta publica da receita federal recebe sugestoes ate 9 de dezembro sobre produtos da zona franca de manaus que poderao manter o ipi. leia mais em https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/ ipi industrias de maquinas agricolas terao novas regras para receber incentivos de icms em goias  icms comissao mista da mp do imposto seletivo e instalada  imposto seletivo receita e comite gestor livram empresas de multas por erros no ibs e na cbs em 2027  ibs cbs reforma tributaria rio de janeiro institui programa de regularizacao do icms com reducao de ate 95% de juros e multas  icms reforma tributaria: governo ajusta regras da cbs e do ibs para diminuir inseguraca juridica  ibs cbs reforma tributaria simples: regulamento esclarece restricao a saida do regime regular regras do ibs e da cbs esclarecem que receber ressarcimento de creditos pode impedir empresas do simples nacional de voltar ao recolhimento pelo das. leia mais em… ibs cbs simples nacional ibs e cbs: regras para substituir documento fiscal com erro regulamentos do ibs e da cbs definem efeitos da substituicao de documentos com erro. hipoteses de uso dependem de ato conjunto da receita e do cgibs. leia mais em… ibs cbs nf-e/nfs-e"
+  },
+  {
    "data": "2026-12-02",
    "gerado_em": "2026-12-02T04:55-03:00",
    "n_itens": 25,

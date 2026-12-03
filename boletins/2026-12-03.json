@@ -1,0 +1,688 @@
+{
+ "data": "2026-12-03",
+ "gerado_em": "2026-12-03T09:34-03:00",
+ "janela_inicio": "2026-12-02T02:55:00-03:00",
+ "itens": [
+  {
+   "titulo": "Congresso instala comissão para analisar regras do Imposto Seletivo para 2027",
+   "resumo": "Medida provisória define alíquotas para o primeiro ano de cobrança; relator é o deputado Reginaldo Lopes",
+   "link": "https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027",
+   "fonte": "Câmara dos Deputados",
+   "tipo_fonte": "Legislativo",
+   "data": "2026-12-03T09:00:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Alíquota",
+    "Imposto Seletivo"
+   ],
+   "porque": "Define quanto será cobrado do novo tributo. Afeta preço, margem e a simulação de carga dos clientes.",
+   "pontos": 9,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [
+    {
+     "fonte": "Senado Federal",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOEx0TExsdmdRT1JXUWFEWlp5Sy1uTDRwcTJVV0FLRWl5R0tzSU45MzdWbEY0dUc0d2hxNG9vN3lDWnFfOEowN1g1LUhJeHhUZ2JtX3pRN0p2X1Y4blVrbzhtbkVGVmdDdnRGdjlQSnYtUHhESlh0RXhvelY5VjJSN2xkRHNPZHFhOWkxYWlyaFdRU1ZMNmJsOUkxN0VIU2hfWC03alpKaVF3YmlkYmFES0FtMTE4eC1pRjNCbWhlcDRyZw?oc=5"
+    },
+    {
+     "fonte": "O GLOBO",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMXpfTVY2a0k2YTA0X1FrdmRfOEpTVVhWUnhONGVfS05hYV93SFV6WjFhVDVvajE0STFrNmNvNGVlV0NEb0R0bXVVdE54b1V2aDdCVS1QNGR5ZzZzYTBKaG00RjBrYjRfb2ZjNWxiY3ZMczhzU0s2QXdxeF9xV3JxZVNGSG9VSTRyb09GV0EtWnpKRlpHSTlHVG5UOHl3OFZrSFcteUR3RmtwWHMta1N2NEVUdnlmc0g5SHBmOFRKQURRVm5OQWUtZVJxb1dPTzZZbktESUhwV0hweWl4VENLSnhhcmtrTHJYNzhtM9IB-wFBVV95cUxOU1NxQ1ZxeV9ibkJndG5WZzl6S0xUUU9pRHpkTG84YmRKNGxfRDB1UExqZFFhNkZVWlVrckhaVk9fUmtDNy05Y21icnNmcjVwcnBJX25BY0s4bDdUM0VMZHJIRk1pRXU1dER1NWdfU1J6VFVKSjd2WnlFTk13NV93YTgxVC16MVFoMk5HcmRGX0dVdUNjQTc0NzdlMjdySF96Y21kVld6aXpTODdhM1RKdGtfcm0xT3VzWVJKaU1JT0ZmcXJSRXI5U2RrZzlVVGh5NmFaTlFnTy0wN3JnTkdBVDZfaWdjQUZCMEtnS2t1Z3d4TU9xU1FjXzhubw?oc=5"
+    },
+    {
+     "fonte": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3dPUHB4MFZlS1J1MjhBMmVsSjJ3WVB4cUM1a1VDRmwybTc5akhCM19zYzhBRTBGSmVpVXFJMXZfYk52MWNGQ2ZaOFN6aHp2SUhVeGFhZk8yTmg4T2pPVlFYZl81dE4zdUJvZWdQb3o3TzFzcjk4NGIyYWxOTUhMNnc4WDlZdUE0S19RTkU3RmxuMTFvUUpmTVpWLVRLWnhnYU5rNllleE1PVzFCbk8tdE5CN2Q0WWdFT0lfVEs4bG5DUWZzR3N0Mw?oc=5"
+    },
+    {
+     "fonte": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVHJ2emV6cXN5YWRoNVQ4SlBEY3JQVUNhSEozSjIyeXRxZzFsdUhFSXg2SnZFT1VadGUxSXd4alIwTUkwTE5xWmRRLVlneHZuSnM0YVNHU1Q5ZzJsc19YeGMzckpFZll1VFlGVWlSLUNwdUQySVNOQkF5Q1JhVVE1QmlCRkFBQWl6RGpiSktIMC1namNCOTdLVFd2RzVoOFRSUm4zSDU2RDJzQVF3UDktSV9KQm0zMTNoSXYwVGpibzLSAc8BQVVfeXFMUHY4cDVrbC15cFQxU09EYXdqNEc3T3Rhcl9VTXRvTzhzTFVmZlNJX2xkX3RmdGNkYkFyc0RWVHc3ZHlSYzdzX3dCYWR6cFZvMGVkenh6cllqb1Y4NWpWRGM3SU5aOHlFWkxINEpNSFlrWWd1ZDRRUFdJYW1WR21sekZBcC1Bb2RYaFBFU2RJQ0RvVjgtOGxKZkl5ZjdadmUxNmJJaUlmVU81MjNEdWJ4UndFRm0zelpKUzhPSk9EY19YYXhqMlhBRXBEczZvTmJJ?oc=5"
+    },
+    {
+     "fonte": "PT no Senado",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSEFJeVdnYXpsT3B1N205d1RCazJwbTlxSk9sSHhpdE9oenZ1Si0xRWRJek9rMUdpNG5HdTZLdGktYWVMTURnNy1MLTdiNHVtSmRIN1N1M1h3UWJaUWxYSjhwMHBZZDRXNEg2dWEwQ0tvSHNXZkRVWmlUa0ZLOUppaTJSZlg3aGNRRXY3ZTNnV2szZUhHb3U5TFhrVGt6WU1zaGdybFdfMktrSGFPbGhKc2thSm9qeDZhN1M4elFiLWUzb0hGX1V3Rkdn?oc=5"
+    },
+    {
+     "fonte": "Metrópoles",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSTFCdmFjNTh1WmZRbkJYazVGWFJ5XzRSX3Q5NFdnWmdtbDdQUkVFZ0xVOVpKMGtBb0pJWWRobnVmWG1zazFRTFRKd1R6LWh5Q3RZWm9qZWRfc1B5RFRGXzNjZm9xZkVCQW14ckJTVkU3eTh0WUZqeUt2U0JnbDVxS2xZQ0FQckhjS1V4NklHeWdVcFIxamU3UlJ3LTFkdw?oc=5"
+    },
+    {
+     "fonte": "Portal VV8",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORTJsOV9ZUE1vTjNYUVUyZXN2M05JRHI4cGxkN0RwbXdsek10dVpOSmFYZEZTYzNxNUtJMmpqUHpWY0hueGlaRDQ5bVlQWlRZM3dIeXI2SkxQOTQzbGs3d2Yzc3V3eGh1M09kOFRpaFpTOGgzRXc4djhZV0xFb0t6QmNEcHYwRm9CeTNGRzlicHFzZGVGTV9DQnBwWnFQZW13eHZaQUNFOXc3R1ZLLU5aWktZUWNTcHZn?oc=5"
+    },
+    {
+     "fonte": "SBT News",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHNEWmxHd2x6T0RyLVR2TXhyU19wYmpHMHlPR2U2RHQ3Q1JRSWx4cXNVNDNmS0xaT1JCZmY4NnUyQ3oxZHBSdXZvQ2pfWUlscDd0d2Z5TTMwRmRCRjVKVnpuZmlzMkN6R3NTNjctcjg5SVJTTzFTVDRoemtCX0ZJclkydWFMVDNlWUFUYVpvcmhycE5sV1NGLU5CR3NMMUtaZ05J?oc=5"
+    },
+    {
+     "fonte": "www.correiodamanha.com.br",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzlxUUkyd2lLTnR1cmZValJWS19qNDdXRWY4ZmJvQU1meUJVUm0yWFpWdUktdkMzYXpaNmwyeklBTjgtLWZOcTluSFBOY3JlNFNCMnhfZFdZdnIxSUFLeHdzVi05RnMtS1RScVMtUDg1cndZaFJmV21GeC1SWVdGVlN3UDhpNXBZUHgySC0tdVRpQ2FIUWlhTVpJRG03WTYxS2ZvMmY0c0VNMjRhOHVEMFB3?oc=5"
+    },
+    {
+     "fonte": "Metrô News Jornal",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR3VvVlZMRGtWWUV3QVlqZURGQ0dUTEV3YUNwWnZSSFAtSlZJa1hpYXBUZEY4Wjh1NXl2d1Z1WXdoREpKMElyN2tPTVJSQWtDdjdyMEMyVXVMc2pQbWQzTVVDWUc1LXBWZHlnckZYTGticXp4YnFmSFVJc3JrOHpBSmZQOEVNWHN5Tld2OFhpU2pER3RQcG5HcVg5ekxrakE?oc=5"
+    },
+    {
+     "fonte": "Guia da Cerveja",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16YTZ0MlBLZURtVUxJSS01TC1QVE11N1ROTC1aYl9HWmRyTGpTSFBaLUNLZmhyVTNFd3dpMURXcXQwTHcxcml1T19nZU5GRXNCbGEteG8xM3cyUnBuUFBFY0tNbU1saUhwVHA3eGExV0c4ek5vWlZqSA?oc=5"
+    }
+   ],
+   "id": "c7982e0485ea",
+   "n_fontes": 12,
+   "links_grupo": [
+    "https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027"
+   ]
+  },
+  {
+   "titulo": "SP altera credenciamento para emissão da DC-e",
+   "resumo": "Portaria SRE 55/2026 determina que o credenciamento de emissores da DC-e siga os critérios técnicos do manual do contribuinte. Leia mais em https://www.contabeis.com.br/noticias/81392/sp-altera-credenciamento-para-emissao-da-dc-e/",
+   "link": "https://www.contabeis.com.br/noticias/81392/sp-altera-credenciamento-para-emissao-da-dc-e/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T17:15:02+00:00",
+   "esfera": "Estadual",
+   "uf": "SP",
+   "tags": [
+    "Nova regra",
+    "NF-e/NFS-e",
+    "Legislação estadual"
+   ],
+   "porque": "Mudança na lei do estado. Verifique se algum cliente opera ali.",
+   "pontos": 7,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "dcdab14fb938",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81392/sp-altera-credenciamento-para-emissao-da-dc-e/"
+   ]
+  },
+  {
+   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária — Receita Federal",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZlV5TzNqS2JXbzZvS0tHVHloMVhkMW00S1ZXQlo4a2NKa1dkeGl3UUlvVDB1SGRrY0c5RVhXaGhtMkhnYTFPZkFzelF5SFNxemRRWERJWlFYdmwzbE5adkNFQU11anE4b1dBWV9ldlJqZ3h4bmEzWm03X3JPRldSTEV5bmlkQ1lpeWxNZGxRWVJXS3RnMHk4WTlwY1d4X1doS1hXN0w4QVktQzAxbzUwNWtxRmtmQVNsS1hpblZ2OE1tTkJNaDFjUmhURENZY1VJbFhEOU16Vm5taVVjVXB2OG12NXpRUV9EbFlVbmhJM0x2RmkwU1h5WDJLMUFkODMwNVVha2hLM3ZjYW5KblYwWTZXMEFYZWxsX1EzclhIRk9nalBRT2I1WXFB?oc=5",
+   "fonte": "Receita Federal",
+   "tipo_fonte": "Órgão federal",
+   "data": "2026-12-03T04:48:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra",
+    "IBS",
+    "CBS",
+    "Reforma Tributária"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 7,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [
+    {
+     "fonte": "Folha PE",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUhTQ3E0UDhlaTBTRDVweXVfaS0ySmQ4UERDQmQ1ZE9ER1l3U3Y5bU5DSzM2TFBEbTZxQXU5WkE4TjdQSE9LX3FBYzdCODliMkU3STlOZ25NN051dzF3MFBRLXV0U0pnbDBzbVdQUkNCUTMxQXRDMkNnTks3ZnVCZkZzODlmb1p2V3ZWYkVNU09SNXVGVUY3NW5FV0thQXNwV3M3ZVJLMzRsVGZ0SVRCN3pKR2fSAbQBQVVfeXFMTzlIU0NxNFA4ZWkwU0Q1cHl1X2ktMkpkOFBEQ0JkNWRPREdZd1N2OW1OQ0szNkxQRG02cUF1OVpBOE43UEhPS19xQWM3Qjg5YjJFN0k5TmduTTdOdXcxdzBQUS11dFNKZ2wwc21XUFJDQlEzMUF0QzJDZ05LN2Z1QmZGczg5Zm9adld2VmJFTVNPUjV1RlVGNzVuRVdLYUFzcFdzN2VSSzM0bFRmdElUQjd6Skdn?oc=5"
+    },
+    {
+     "fonte": "Portal Contábeis",
+     "link": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/"
+    },
+    {
+     "fonte": "Sistema FENACON",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVUlObUVsYVBxTDV6V294ZFRDTVBENURBNU5NeDJoN3gzZ3cwdTBBcVpoeUt1V3RBeDFEcjk3R21PY0k3VjVqeFV0dGgxOUFXckJsZWR6ZUsxbzRSaTlRWG8tY3VycGFfWS1CcVBHZUlMLWloOTdEZTE1eEg0NW1DV2lfdHZsUVRmT2lBRUVxck5ObzU2ZW9vZVJEQU9LTDNPUEZZYkE5eVNOUEQxNHpqV1E0Tm14Yi1YbFRDVW9kUFpMYl94YXVqX19YVjg1UQ?oc=5"
+    },
+    {
+     "fonte": "Pequenas Empresas & Grandes Negócios",
+     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbEVfQ3dwY1o0NUhtUTR4MU5aWS1jSkZWeTluVWhrOWs0ZkpjdHNmeS0yczFqUk9rWFhvd21HTE00X3RVVDh1YWhyRUMwZlVIeWg1U0dnVkNSN1dUbnBGUmJ5YW5iNUlYdWVfMEUzd1p1dk1sRVR1M0NOcjBsWl8xbFl4OUFhQ3Q1MDU1T1g4bjZiMDZ5QzUxbU9GU0M4ZVg1S0wxU1I2anJXN3JZZUV4Zm9CcEFRcVVVTC1yck5pa01LZExoUUF1V2M2T1ozckZEbHgyaUpVQUc3MmpfVlZEYVlYUmV5dUhjZGtYODh3NENuOVVMbDBVdjFwNkxrcEdWckFfVVZwaXpZY3VXazh4eW5TZktUZ3NWTkHSAZoCQVVfeXFMUGxFX0N3cGNaNDVIbVE0eDFOWlktY0pGVnk5blVoazlrNGZKY3RzZnktMnMxalJPa1hYb3dtR0xNNF90VVQ4dWFockVDMGZVSHloNVNHZ1ZDUjdXVG5wRlJieWFuYjVJWHVlXzBFM3dadXZNbEVUdTNDTnIwbFpfMWxZeDlBYUN0NTA1NU9YOG42YjA2eUM1MW1PRlNDOGVYNUtMMVNSNmpyVzdyWWVFeGZvQnBBUXFVVUwtcnJOaWtNS2RMaFFBdVdjNk9aM3JGRGx4MmlKVUFHNzJqX1ZWRGFZWFJleXVIY2RrWDg4dzRDbjlVTGwwVXYxcDZMa3BHVnJBX1VWcGl6WWN1V2s4eHluU2ZLVGdzVk5B?oc=5"
+    }
+   ],
+   "id": "919859fe5c6d",
+   "n_fontes": 5,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZlV5TzNqS2JXbzZvS0tHVHloMVhkMW00S1ZXQlo4a2NKa1dkeGl3UUlvVDB1SGRrY0c5RVhXaGhtMkhnYTFPZkFzelF5SFNxemRRWERJWlFYdmwzbE5adkNFQU11anE4b1dBWV9ldlJqZ3h4bmEzWm03X3JPRldSTEV5bmlkQ1lpeWxNZGxRWVJXS3RnMHk4WTlwY1d4X1doS1hXN0w4QVktQzAxbzUwNWtxRmtmQVNsS1hpblZ2OE1tTkJNaDFjUmhURENZY1VJbFhEOU16Vm5taVVjVXB2OG12NXpRUV9EbFlVbmhJM0x2RmkwU1h5WDJLMUFkODMwNVVha2hLM3ZjYW5KblYwWTZXMEFYZWxsX1EzclhIRk9nalBRT2I1WXFB?oc=5"
+   ]
+  },
+  {
+   "titulo": "Rafael Fonteles e Emílio Júnior anunciam redução gradativa da alíquota do ICMS no Piauí a partir de 2028",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzlBQjlLanB0UmtwT2haMTN3WGc5ZDNXdExLOVVmdkxGOV9aLWdRdjRZVGpwYm5xVVRqaEJpQ2lUTnZ1RGlHYnU0THZRX01hQV9NeUczemtZODh4MmNRSWNudjJPMVhtckptRXpreV9sUTNMTE1SbnVUTXhfQ0lHVTNaenQ4eFYyQWlyQktrc2FkREdRem1HQW9sMzI0UWJkdUsxM3VIanN5R2Q3QnA5dFNjZlQ4OUVTRlE?oc=5",
+   "fonte": "SEFAZ-PI",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-12-02T15:45:37+00:00",
+   "esfera": "Estadual",
+   "uf": "PI",
+   "tags": [
+    "ICMS"
+   ],
+   "porque": "",
+   "pontos": 5,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "G1",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlBudEFzMjFXOTFwWWwyTXp0Y2lER1o0MXEyaHdERmY0blF6cmZsX2xMMDNoSDBFU01DblhKOGRuZk1kT25CYzVOTnRHSW01WlcyeWVsdFlFVkttMldxZlU1M0ZXbnhIZjBzU29kU2QyTnRnV05VSGxfem5YX2pscmtR0gGQAUFVX3lxTFBpVnV1YzEtcUF4LV9tTzNRT1ZFTHRzOE44S2REMU53c3AtVUlZSXQtY05MOE02SlgtN2paREhEc296VXJHZURjRFpka2k1TzcyR0sxelU0MG40a1otNjEzVEIzMS16UXBKc1VfaFFNVGdnZ3lyNFVabWtJeXFtaGNteGxON25WWW5vZ1dZMGExZw?oc=5"
+    },
+    {
+     "fonte": "CidadeVerde.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGhvMzE3WHRvaGhNaXJMZmhObWVtbUZpMHZkQlZQTEwteFpWTUF1V3pwUWt1cFBOSHlFQmMzWnZKY1lJcGlTVXVDSmJyMzkzYmxHSXhiUjNOd1pRVDVYckt5YjN4MzdfUlJQWmdrZVZ4Nkg0blRVYnRpZDBTSGlESTZtUENreHlxaDJUajRkdmwyUkJ6eGM0VkxiSFF1SEgxeTVrZGROQQ?oc=5"
+    },
+    {
+     "fonte": "Portal R10",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTWREcFdUTUd5czdNY1lwUE4tSmFCRE5iQlNXTllYVng1d3VWWXhCLWJSNkdicmo4NzRYTmhXdVRCOVJMT0s0Z1JTemMzTVZtVzNhV1djdVl4TWh3d1ltb1ZQYURkclVrOTJjM2JNM1E1QzJOWE9kYzk2OWwyT3FqaWNNM0N3RDZKWHZaNEdDejVYbjBmNU5NRzdHLTdtRENrajk3S2NlTm9xamdkcmg3cVJWQl9ydldpU1RHVkE2NUEtN3U4Mk1qcUxPb190QdIB0wFBVV95cUxOTWk2SGY3aFNLNWtnWU9GT2lvLWptTDRDWjIxWkRWdE01cTlSVHVTYUtCM1ZHM2tMWkxYNmF5djJHTENxOFZWRFRUczdkQkRJaDJTZXQ1RVBUOGtETDlUX0NJdmdqakUzdG1nM3F6SUdNcU1PSTh5WlpuQnEzNGZzYUQ0SEo3bjFVSGlkcGxnUTZlOE42Vm9xcjRDYnVUMjRuM19CYUVvSlIxQWlKWXpZZGxsSEFUZ004X25US1daT1E0ZXJ5REJiMFJWUENMX2ctZks4?oc=5"
+    },
+    {
+     "fonte": "REDE BRASIL DE TELEVISÃO",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3MtMkVJRWk0aTh2Zm5tN0NDRWg1UjlaWWpGWmtRa3dHRlczZ3k5UmI5YmJfa3JXVThoNWdTUG11Y1NiYVV4OU9zeXNraGM5SmlhTE5fM3hEcFYyNmQxUHduZUhBRlJJMjBTOXBMeGo0UXFHTml2OGdmRXdXbU5NMXRSNkJpOFRhbG4zVWN1bW0xUXpUNnMzZTFSRzZwTFJTSlEtUVJnal9vZ2UzX2tWTjdDT3BZTE4zQnowOGtR?oc=5"
+    }
+   ],
+   "id": "ff03559bbef1",
+   "n_fontes": 5,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzlBQjlLanB0UmtwT2haMTN3WGc5ZDNXdExLOVVmdkxGOV9aLWdRdjRZVGpwYm5xVVRqaEJpQ2lUTnZ1RGlHYnU0THZRX01hQV9NeUczemtZODh4MmNRSWNudjJPMVhtckptRXpreV9sUTNMTE1SbnVUTXhfQ0lHVTNaenQ4eFYyQWlyQktrc2FkREdRem1HQW9sMzI0UWJkdUsxM3VIanN5R2Q3QnA5dFNjZlQ4OUVTRlE?oc=5"
+   ]
+  },
+  {
+   "titulo": "NOTA TÉCNICA – MALHA FISCAL 139 “NF-e SAÍDA NÃO REGISTRADA - EFD ZERADA”",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGxDTi1lVEdEQkhUWnNNblFTQ1czR1RnQ29VRm1kZUJkLXlXYnpOdUVKX00xM0dFQmh0ams2X1J2VHFjYng4eWZNUGctSk83M0gtS0JGeFRtcW51SHByRmRRVGNFbnFOb1NWaHpaeVh5dFNzSURnQ2sxZWNUeTRwSTAwajZuSlRCRkExZWFkeXFwdVlBalM4?oc=5",
+   "fonte": "SEFAZ-GO",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-12-02T15:46:58+00:00",
+   "esfera": "Estadual",
+   "uf": "GO",
+   "tags": [
+    "NF-e/NFS-e",
+    "Obrigação acessória"
+   ],
+   "porque": "Envolve declarações entregues ao fisco. Confira se muda algo na rotina.",
+   "pontos": 5,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "df65d49b8732",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGxDTi1lVEdEQkhUWnNNblFTQ1czR1RnQ29VRm1kZUJkLXlXYnpOdUVKX00xM0dFQmh0ams2X1J2VHFjYng4eWZNUGctSk83M0gtS0JGeFRtcW51SHByRmRRVGNFbnFOb1NWaHpaeVh5dFNzSURnQ2sxZWNUeTRwSTAwajZuSlRCRkExZWFkeXFwdVlBalM4?oc=5"
+   ]
+  },
+  {
+   "titulo": "Presidência da República altera regulamento da CBS e muda regras de pagamento antecipado, fidelidade e serviços financeiros",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa21FOGRHUV84Y3A1ZzVhSjZEd2h2SVhlcU9weWZCX3NNRHNSeUdWMEtHSWx5MC1zMHh3SkRsREs3M2ZwZHNsUUZhNGNFcGltS3NOY1ZmSnJEYUo3NExtaWg1Y0ZpcFpGUC1Pd2NJVUNzM2pGVFJUdTZlRnAtYWhXUVZVX1JjdVVBV0haNVlENzlaaVBRelROc0NXWExxNmhrR1Fr?oc=5",
+   "fonte": "atlaspublico.com.br",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-03T01:39:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra",
+    "CBS"
+   ],
+   "porque": "Faz parte da Reforma Tributária: a CBS substitui PIS e Cofins a partir de 2027.",
+   "pontos": 5,
+   "reforma": true,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "63553f34c962",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa21FOGRHUV84Y3A1ZzVhSjZEd2h2SVhlcU9weWZCX3NNRHNSeUdWMEtHSWx5MC1zMHh3SkRsREs3M2ZwZHNsUUZhNGNFcGltS3NOY1ZmSnJEYUo3NExtaWg1Y0ZpcFpGUC1Pd2NJVUNzM2pGVFJUdTZlRnAtYWhXUVZVX1JjdVVBV0haNVlENzlaaVBRelROc0NXWExxNmhrR1Fr?oc=5"
+   ]
+  },
+  {
+   "titulo": "Renegociação de dívidas de ICMS no RJ: descontos de 95%",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EN3FPLWwtNFZKZWF4SlFmcTFna0JUeF9mQnpfaVZoMVJaUW9JQk1PTzQ2QS11N3MzbWVnU2d5OWgteG12RjUyVjNJQVc0Vmg1WFlrak9xVTNvbmlqdlE5ZHliZWpiNDc1a0VxcmFCQ242Rjd4aDZhUkVvSUkxMkE?oc=5",
+   "fonte": "Folha do Leste",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T17:03:09+00:00",
+   "esfera": "Estadual",
+   "uf": "RJ",
+   "tags": [
+    "ICMS"
+   ],
+   "porque": "",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "www.correiodamanha.com.br",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFcwWUR6ZFpVdUlwN0VzR29pcmZrS3ZIUWowczljWnpqV2Y3emx2eVNGcVh0OG1sNG5rVW1TOTBRZUpCcW1pZ2E3RW1fVGFUZXVzWm9TSHpOZ1BmeDUyMDNMOU9aa1R0XzVIVDRsV2xOT0FGVS1JZm9vU0ZQMFFRQS0ySUs3akk3dGtveFRCRjAxOU5TY0RwbVRETjk2bXhkaVN5RldyOFc2ZHRCbm1KbGxIeXE?oc=5"
+    },
+    {
+     "fonte": "Diário do Vale",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3gwMjk2dTR2ek9iTzFjR1dTU001MWhIWGhJTlZPaVkzRlZ5VXlxZTROWF8yVDBiU3RaQVAxZEJ5N3BRd3FkbzNCY29UYzZFemJVanhteGp0cUMzM2RRQUNwU3pubE9aZEhjdDlmbGZpNUZiVV9yOXpQa09rb0lHclJIZFdXZnZqSS00QmF4MTJyQUtMTUY4UVBvem82M1J0X3AwZkV5U1BtZFBhVVNhM2pVNkU4dw?oc=5"
+    }
+   ],
+   "id": "f4af0c014d19",
+   "n_fontes": 3,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EN3FPLWwtNFZKZWF4SlFmcTFna0JUeF9mQnpfaVZoMVJaUW9JQk1PTzQ2QS11N3MzbWVnU2d5OWgteG12RjUyVjNJQVc0Vmg1WFlrak9xVTNvbmlqdlE5ZHliZWpiNDc1a0VxcmFCQ242Rjd4aDZhUkVvSUkxMkE?oc=5"
+   ]
+  },
+  {
+   "titulo": "Sindicato das indústrias de bebidas critica projeto que prorroga adicional do ICMS em Minas Gerais",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdF9Lb3MybWJYNTdHdGdGb0hlekJpV3hWQkdORC11TzNPTjZpdTlrbnlURDVRVmNOTGVoX25IYUxkeVpfSkVsMldZOXd1RjJKZlMyYTdDRGVKR3QwbHdQS2lxVkpWa1dLakEtR2VuNEluS3VrRGlWVUd2S3JTS2l3a0JlT2ZreVFVNUpaaVE0emlqOHZaaGRkZVcwZnVWT3k1N0E0RVlRMnZBS3hzNjhJZXJIaVY1aHpSOEV6dDZGVDVVc3E0X29WX3NaSlQ2eVI5WDd6dUtKU2V4dzRV?oc=5",
+   "fonte": "Regionalzão",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T21:26:23+00:00",
+   "esfera": "Estadual",
+   "uf": "MG",
+   "tags": [
+    "Prazo",
+    "ICMS"
+   ],
+   "porque": "Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "f2d612e50746",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdF9Lb3MybWJYNTdHdGdGb0hlekJpV3hWQkdORC11TzNPTjZpdTlrbnlURDVRVmNOTGVoX25IYUxkeVpfSkVsMldZOXd1RjJKZlMyYTdDRGVKR3QwbHdQS2lxVkpWa1dLakEtR2VuNEluS3VrRGlWVUd2S3JTS2l3a0JlT2ZreVFVNUpaaVE0emlqOHZaaGRkZVcwZnVWT3k1N0E0RVlRMnZBS3hzNjhJZXJIaVY1aHpSOEV6dDZGVDVVc3E0X29WX3NaSlQ2eVI5WDd6dUtKU2V4dzRV?oc=5"
+   ]
+  },
+  {
+   "titulo": "Alagoas e São Paulo acabam com a substituição tributária em materiais de construção a partir de fevereiro",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONzU5dE9kNDVUejBuaTZZTTRUbFY4d3lwdjFNTDhzMm05R0xGdVJJbnRCTE5Od2J6d3hOUm9MUlF2VXlBYmh4MnF3d0U4V0FRa3RwR256LVBaWHl2a3ptM0plVTcta05vVU5IbnZQSWZmTUJUbVNTNy1BOVotY2EzWG1mOXJQOUJiSWJZY0Qza09SaVFOaTZUdGhvQ1JFS2hPV1NLWm5zOTNxci1qSEhudy1hQ1FUYm80MUhpcGY1SGZ3cUdCY0xZWGNpdl9BZWV6TDdtNGJTSWtORG9lWkZvSzZpSmdfUmJOQXc?oc=5",
+   "fonte": "Francês News",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-03T10:45:00+00:00",
+   "esfera": "Federal",
+   "uf": "SP",
+   "tags": [
+    "Substituição Tributária"
+   ],
+   "porque": "Mexe na substituição tributária do ICMS. Confira produtos e estados envolvidos.",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "4f4b6c621c31",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONzU5dE9kNDVUejBuaTZZTTRUbFY4d3lwdjFNTDhzMm05R0xGdVJJbnRCTE5Od2J6d3hOUm9MUlF2VXlBYmh4MnF3d0U4V0FRa3RwR256LVBaWHl2a3ptM0plVTcta05vVU5IbnZQSWZmTUJUbVNTNy1BOVotY2EzWG1mOXJQOUJiSWJZY0Qza09SaVFOaTZUdGhvQ1JFS2hPV1NLWm5zOTNxci1qSEhudy1hQ1FUYm80MUhpcGY1SGZ3cUdCY0xZWGNpdl9BZWV6TDdtNGJTSWtORG9lWkZvSzZpSmdfUmJOQXc?oc=5"
+   ]
+  },
+  {
+   "titulo": "Sefaz-SP repassa R$ 2,2 bilhões em ICMS aos municípios",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsd3JfSE1Sa0IydTYyN2dzeG9oWWk0bUJGX0xaWkRxZHoyWTVPS2xua1hIX1ZFb21kMVJ6UWVHd2JZWFVPZTg1TE5jX210SjNkVThXcFd1MmFpSkdWTVo2WTVFeVV5Nm5GNFgxTWRpRmljdw?oc=5",
+   "fonte": "Portal ABC do ABC",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T11:51:38+00:00",
+   "esfera": "Municipal",
+   "uf": "SP",
+   "tags": [
+    "ICMS"
+   ],
+   "porque": "",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "acfa960457c8",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBsd3JfSE1Sa0IydTYyN2dzeG9oWWk0bUJGX0xaWkRxZHoyWTVPS2xua1hIX1ZFb21kMVJ6UWVHd2JZWFVPZTg1TE5jX210SjNkVThXcFd1MmFpSkdWTVo2WTVFeVV5Nm5GNFgxTWRpRmljdw?oc=5"
+   ]
+  },
+  {
+   "titulo": "IBS e CBS: proteção contra multas terá regras em 2027",
+   "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T12:45:01+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Obrigação acessória"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "d0d4b1668961",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/"
+   ]
+  },
+  {
+   "titulo": "Auditor fiscal ‘furava fila’ do ICMS em SP para 650 lojas de grandes redes, aponta delação",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2FoZHhkeUF5S3JqNkkwenB3Q2Jxcm5BQXc2aEttNC1HdUp2RlRIeTNKbFR4OEpmUDNXbEJvNWlzdXdwaDJjQmRGRnpncnMtOVVNNzh3TGhhVGJfT0dZZVR1RmNLbW1JUDY3QkVpVGJFOFlPT1oyNFFQVDBodmU3ZHZaZ1B3TjZCZFhYek54N3pYWWhrTnZoQlV5QzV5U05KTVpzdkFULUtqWkRSTVlvRHpoQkxSZ19sX3l5OERrc3JoSi1NQzNFWmFydXZzLU44M0dpeGE2QmxYeVRlYVBV0gHkAUFVX3lxTE4wYmJjXzBnSHdhX3M4cEx4TkVnT2pBOThoSlc0V1BtLVZfZWFZMjdNekVUUkVhd2hLSTRTamwySDNKOUFYSFAwNzNfbjlmcjlRNXBrMWpqNVEwRDFReGJPUG93M0VOaGVHQmhqSVhjYzR5SU15VWJyeFRpQ3M3SHRMRHpTSlU0REtwV2ZJX3JtQ2QxaGJLYzZfQnNNVDJTR2NlejlNcDFOc210WHdMMHlnN2RlS0NqUlYxRnJjSTRRRzVsWXRELWhzNE81djNobm41OG82ZF9qUFFWM3l0YjUyNjBrUw?oc=5",
+   "fonte": "Estadão",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T13:42:23+00:00",
+   "esfera": "Estadual",
+   "uf": "SP",
+   "tags": [
+    "ICMS"
+   ],
+   "porque": "",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "f9476eae2fc5",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2FoZHhkeUF5S3JqNkkwenB3Q2Jxcm5BQXc2aEttNC1HdUp2RlRIeTNKbFR4OEpmUDNXbEJvNWlzdXdwaDJjQmRGRnpncnMtOVVNNzh3TGhhVGJfT0dZZVR1RmNLbW1JUDY3QkVpVGJFOFlPT1oyNFFQVDBodmU3ZHZaZ1B3TjZCZFhYek54N3pYWWhrTnZoQlV5QzV5U05KTVpzdkFULUtqWkRSTVlvRHpoQkxSZ19sX3l5OERrc3JoSi1NQzNFWmFydXZzLU44M0dpeGE2QmxYeVRlYVBV0gHkAUFVX3lxTE4wYmJjXzBnSHdhX3M4cEx4TkVnT2pBOThoSlc0V1BtLVZfZWFZMjdNekVUUkVhd2hLSTRTamwySDNKOUFYSFAwNzNfbjlmcjlRNXBrMWpqNVEwRDFReGJPUG93M0VOaGVHQmhqSVhjYzR5SU15VWJyeFRpQ3M3SHRMRHpTSlU0REtwV2ZJX3JtQ2QxaGJLYzZfQnNNVDJTR2NlejlNcDFOc210WHdMMHlnN2RlS0NqUlYxRnJjSTRRRzVsWXRELWhzNE81djNobm41OG82ZF9qUFFWM3l0YjUyNjBrUw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Holdings imobiliárias: cuidados com o redutor de IBS e CBS",
+   "resumo": "Veja como vendas, desmembramentos e devoluções de capital afetam o planejamento das holdings imobiliárias na reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
+   "link": "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T15:00:01+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Reforma Tributária"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "2285bc7b6e21",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/"
+   ]
+  },
+  {
+   "titulo": "Receita abre consulta sobre produtos com IPI em 2027",
+   "resumo": "Consulta pública da Receita Federal recebe sugestões até 9 de dezembro sobre produtos da Zona Franca de Manaus que poderão manter o IPI. Leia mais em https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T19:00:02+00:00",
+   "esfera": "Federal",
+   "uf": "AM",
+   "tags": [
+    "IPI"
+   ],
+   "porque": "",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "d15ef59606ab",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/"
+   ]
+  },
+  {
+   "titulo": "Indústrias de máquinas agrícolas terão novas regras para receber incentivos de ICMS em Goiás",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdGFIbUd3aUdqTU1LZ19Uc3hLZDBzOXBxbzEzMGlueG9hOFVVUkpBSGIzeU1fMXBEbzNtTnF4clM2ZUkzWUdnM2Y2b0FneXhHcVF5THYyQy1EWVNxenVNZF9HSHlxZ01QREgxMF9pQUxWQWN3NWMzWF9vNDRZWUFJSUIzMlZPck4zLWE3aThJTW9VcVo4VGhuQnc4X3cxNnlmQ3d5b3BESVM5UzVnbEpLV01weU1URkRlVU9MMXhqdV8xeUVPMkZHRmNISndqMWsxX1ZR?oc=5",
+   "fonte": "GYN Noticias",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T21:30:00+00:00",
+   "esfera": "Estadual",
+   "uf": "GO",
+   "tags": [
+    "ICMS"
+   ],
+   "porque": "",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "3648add73435",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdGFIbUd3aUdqTU1LZ19Uc3hLZDBzOXBxbzEzMGlueG9hOFVVUkpBSGIzeU1fMXBEbzNtTnF4clM2ZUkzWUdnM2Y2b0FneXhHcVF5THYyQy1EWVNxenVNZF9HSHlxZ01QREgxMF9pQUxWQWN3NWMzWF9vNDRZWUFJSUIzMlZPck4zLWE3aThJTW9VcVo4VGhuQnc4X3cxNnlmQ3d5b3BESVM5UzVnbEpLV01weU1URkRlVU9MMXhqdV8xeUVPMkZHRmNISndqMWsxX1ZR?oc=5"
+   ]
+  },
+  {
+   "titulo": "Comissão mista da MP do Imposto Seletivo é instalada",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDlyR1ZTWVNCQzNaejNaWTViWkxhdWRPTnlORDEyNnFsMUhSaVloMkdkWk9iSGpZc2thTHd1cjFYYU1TbE12UzItNHdFcXAzRGJwbHB5VTd4UlJTUkw1TzZEeUdpYWhFcUx4TVZFWWJhdkdLVTZCRlhKQm9rOVpNNGppa1k2bXVCNFlfdXU3VFNSOGp4V1RscjJTdk5hT2pTcE54VzJzWHNXY1hOUjh6QXhtd25KMTByWFBTRHkyTDJ6VGRUaUVJUmlfNE1DQ0VLYmp4UXZZUi1RYzlha3c?oc=5",
+   "fonte": "Senado Federal",
+   "tipo_fonte": "Legislativo",
+   "data": "2026-12-02T21:53:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Imposto Seletivo"
+   ],
+   "porque": "Pode encarecer produtos específicos a partir de 2027. Veja se algum cliente é afetado.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "58846bfa2f46",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDlyR1ZTWVNCQzNaejNaWTViWkxhdWRPTnlORDEyNnFsMUhSaVloMkdkWk9iSGpZc2thTHd1cjFYYU1TbE12UzItNHdFcXAzRGJwbHB5VTd4UlJTUkw1TzZEeUdpYWhFcUx4TVZFWWJhdkdLVTZCRlhKQm9rOVpNNGppa1k2bXVCNFlfdXU3VFNSOGp4V1RscjJTdk5hT2pTcE54VzJzWHNXY1hOUjh6QXhtd25KMTByWFBTRHkyTDJ6VGRUaUVJUmlfNE1DQ0VLYmp4UXZZUi1RYzlha3c?oc=5"
+   ]
+  },
+  {
+   "titulo": "Receita e Comitê Gestor livram empresas de multas por erros no IBS e na CBS em 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGpPWkRiRVAyRUFsVGZvRjdvck9Xb3VWVTl6eUlSN2pXMWhMNV83Zko5bDJTdUFYV19iaXkwVXdSRzduNDdJQV9mR2d6NzE4akxJUmgtNElTTWZYZTl6bkVGUll2NDVzTGdmSjktdzBwLTZsTkVaLWZKNFB3WUlHdjNkb0ZTZjJIRHFXSHdDUFQ4MUt4RXRYMV9XZmVQakJxMUl5dFcxRnpsbWtEenRTNjlPdDZpYm5vakFyR1JNVk81d1E?oc=5",
+   "fonte": "DComercio",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-02T22:07:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Reforma Tributária"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "7ce8405f0400",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGpPWkRiRVAyRUFsVGZvRjdvck9Xb3VWVTl6eUlSN2pXMWhMNV83Zko5bDJTdUFYV19iaXkwVXdSRzduNDdJQV9mR2d6NzE4akxJUmgtNElTTWZYZTl6bkVGUll2NDVzTGdmSjktdzBwLTZsTkVaLWZKNFB3WUlHdjNkb0ZTZjJIRHFXSHdDUFQ4MUt4RXRYMV9XZmVQakJxMUl5dFcxRnpsbWtEenRTNjlPdDZpYm5vakFyR1JNVk81d1E?oc=5"
+   ]
+  },
+  {
+   "titulo": "Rio de Janeiro institui programa de regularização do ICMS com redução de até 95% de juros e multas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNjAzR1oxYlZfbXc4TGVIVVlJZEVmZmczdHZUVG1JNncweFhCcnZMX3Q0Ulc3UU1od25CRUhsaXhaRlFoZ21tUHpCYXlUQ2FsVFJNYXVNZFBnTThZcFpjYnVxa0tpMGt5YkpCZ1hpeGV1U3BZSkxsb25CbUxrR2lFRVM4N2pnY1VNcjlHQzVnNFdHdkJ3UGhYc1NoSzZGMmJWNUVNeWt4ekdBLXV1WFRzOE44d0xFeWZaZmJ5N3VB?oc=5",
+   "fonte": "TAGD Advogados",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-03T03:00:57+00:00",
+   "esfera": "Estadual",
+   "uf": "RJ",
+   "tags": [
+    "ICMS"
+   ],
+   "porque": "",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "atlaspublico.com.br",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmJLUDV3N1BKejFkWXlJYnhOWV9qMVh3ZXhhT1J0MXZIaTljYndJQ2VETkdEMFVOdVlvSFY4a1MwZFdLU2hfeHpSLThNTEEyOXlKcHBvQ1Z5YkJweE1XVGtNMktRX2Y5bmctdUM3Rkg5Rlk4U3B3ZXFiVDF0M0tkRGFYWkctOGVkdlhicTBqdXpzTXhhMC1GTHMwMHlUOUxJRkZPTWJmcU1TakJsREtjaXFudGo?oc=5"
+    }
+   ],
+   "id": "58c1b7c31d54",
+   "n_fontes": 2,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNjAzR1oxYlZfbXc4TGVIVVlJZEVmZmczdHZUVG1JNncweFhCcnZMX3Q0Ulc3UU1od25CRUhsaXhaRlFoZ21tUHpCYXlUQ2FsVFJNYXVNZFBnTThZcFpjYnVxa0tpMGt5YkpCZ1hpeGV1U3BZSkxsb25CbUxrR2lFRVM4N2pnY1VNcjlHQzVnNFdHdkJ3UGhYc1NoSzZGMmJWNUVNeWt4ekdBLXV1WFRzOE44d0xFeWZaZmJ5N3VB?oc=5"
+   ]
+  },
+  {
+   "titulo": "Reforma tributária: governo ajusta regras da CBS e do IBS para diminuir inseguraça jurídica",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSktKNldacmQxdGQ3U0VpcFpLVlIyWEl3RnMzMzV0bERvekFlS0lsc1d5LVdQaVpZRnJvcmZ0SmdoTFJVdWJuWjl1UWZ1eHc4RVZocm9DMlNEWThMdDVGajV5U3BCTG5nTjVhVGNpYUJDdWoySkJjMW5UTlBaeXd2cE5KWQ?oc=5",
+   "fonte": "tmc.com.br",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-03T09:49:18+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Reforma Tributária"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "1ad151681e86",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSktKNldacmQxdGQ3U0VpcFpLVlIyWEl3RnMzMzV0bERvekFlS0lsc1d5LVdQaVpZRnJvcmZ0SmdoTFJVdWJuWjl1UWZ1eHc4RVZocm9DMlNEWThMdDVGajV5U3BCTG5nTjVhVGNpYUJDdWoySkJjMW5UTlBaeXd2cE5KWQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Simples: regulamento esclarece restrição à saída do regime regular",
+   "resumo": "Regras do IBS e da CBS esclarecem que receber ressarcimento de créditos pode impedir empresas do Simples Nacional de voltar ao recolhimento pelo DAS. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-03T12:15:01+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Simples Nacional"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "636447b9d241",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/"
+   ]
+  },
+  {
+   "titulo": "IBS e CBS: regras para substituir documento fiscal com erro",
+   "resumo": "Regulamentos do IBS e da CBS definem efeitos da substituição de documentos com erro. Hipóteses de uso dependem de ato conjunto da Receita e do CGIBS. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-03T12:30:01+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "CBS",
+    "NF-e/NFS-e"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "df1bcf917c12",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/"
+   ]
+  }
+ ],
+ "destaques": [
+  0,
+  1,
+  2
+ ],
+ "fixados": [
+  {
+   "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
+   "resumo": "Publicada em 29/10/2026. Retira diversos produtos do regime de substituição tributária do ICMS em São Paulo, com efeitos a partir de 01/02/2027.",
+   "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx",
+   "fonte": "SEFAZ-SP · Legislação",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-10-29T12:00:00+00:00",
+   "esfera": "Estadual",
+   "uf": "SP",
+   "tags": [
+    "Exclusão da ST",
+    "ICMS",
+    "Legislação estadual"
+   ],
+   "porque": "A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).",
+   "pontos": 13,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "fx-18c93218ee60",
+   "fixo": true,
+   "vigencia": "2027-02-01"
+  }
+ ],
+ "calendario": [
+  {
+   "data": "2027-02-01",
+   "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
+   "providencia": "A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).",
+   "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx",
+   "uf": "SP"
+  }
+ ],
+ "anterior": "2026-12-02"
+}
