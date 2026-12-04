@@ -1,6 +1,198 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-04",
+   "gerado_em": "2026-12-04T16:02-03:00",
+   "n_itens": 15,
+   "n_alto": 3,
+   "itens": [
+    {
+     "titulo": "Minas Gerais publica decreto que altera regras de cobrança antecipada do ICMS",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "Nova regra",
+      "Substituição Tributária",
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Tesouro prorroga entrega de programas fiscais até 11/12",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Prazo"
+     ]
+    },
+    {
+     "titulo": "IBS e CBS: Fisco atualiza nota técnica do valor líquido",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Decreto atualiza regras da CBS; CNM destaca pontos de atenção para os Municípios",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "CBS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "\"Com a prorrogação do prazo, temos a oportunidade de ampliar o diálogo\", destaca Léo de Neco sobre regras do ICMS do cacau",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "As mudanças em projeto que prorroga ICMS sobre produtos supérfluos em MG",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Reforma tributária: veja o que ainda falta definir para 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "Reforma Tributária",
+      "IPI"
+     ]
+    },
+    {
+     "titulo": "PEC do IPI: governo corre contra o prazo para evitar perda bilionária em 2027",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Prazo",
+      "IPI"
+     ]
+    },
+    {
+     "titulo": "IBS e CBS: governo muda regras e empresas precisam se adaptar",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Decreto da CBS exige nota fiscal em adiantamentos e atinge venda antecipada de safra",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "São Paulo publica novas regras para benefícios fiscais de ICMS",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Alerj vota pacote do ICMS que amplia cobrança antecipada de produtos no RJ e reduz multas para empresas",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RJ",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Regulamento da CBS e do IBS ganha ajustes: decreto e resolução trazem mais segurança jurídica",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS"
+     ]
+    },
+    {
+     "titulo": "Decreto regulamenta créditos fiscais do Presiq para indústria química",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra"
+     ]
+    },
+    {
+     "titulo": "Governo de MG publica novo decreto do ICMS e alinha regras com 14 estados",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "Nova regra",
+      "Substituição Tributária",
+      "ICMS",
+      "Legislação estadual"
+     ],
+     "relacionada": true
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEtqLU5EQWhFTWh5d3JEa01FTVpyaDBGUl9qSUJCdkhaaExHazRpS2E5X2ZaM2ZaVU92MEtYNEV0N3lKRkZVT0VkbHkySUp1WE5YaXExUnVvLUhELVVkN2FtRmJmeHByVHN2ajFfa3ExN2szclpaS3hTRUpvYnM1UGFkSHlIc0d5d2JibkNBYlZkNXdfcXJHOWlpdlg5eERVSHJGaVdUWEtiY3Jy?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnZwbXYzcWFaSU8xcVNmWF9PNWhxSG8tUTFmWmJCT2FacjlCSVpYWTc5NnAxZEwzaExtOVBHR1hMY3doZnBDSXhHS05pOU9LcGVtdFh2Ty1lVERiSFdxSXZZSktWZktSMjdLWVJuX051dzNYc3VUZ2VLdVF1NEZpRTZYazdjSXFHRHJodkhueTZXd3N1ZnRyMENGOTRPOW14S2ptaFlOdkx5dWoxZXB6OQ?oc=5",
+    "https://www.contabeis.com.br/noticias/81423/tesouro-prorroga-entrega-de-programas-fiscais-ate-11-12/",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMGFRQm9DbjRBRHJ3aVpzcldldy0xaTJsZjVzSFlCOVR6Z3VEMTBkdmt6ZzJrVVJIYkRCeVYtVjY5QWdqQ09tWklKZ0hDeGJNUDBJVW9KNXV5QVVXOFBlYXEyM2xPaWdYS0xCQTVoSnBITWtsNER5VmFUMGdra1RQb3FMdUtvekYwOVU5UTEzc29YMHNwRzVSeWVlSlI5TWRMcFhab1hoSllZQjhzVzB5RlNfLU43VmNEeXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb1M5LTJsT3dfVV9UM2gtYkdKSE52M3dhWTZaQ3pQYm52Qnk0ckkyTHgxQWd6eTVaYnhhNUFlYnZZUl9wSHU5MGxkSHdXMlVmWHR2UnFEYklQV3lIb1NUQlZTYTRsMTNnSUhwT2lNbGc3SzBtZ2c4bTA3NzJNSkpfNVRaWkM1dEhoY1kxLWZFbTd0d1F2bURqMjVtUW4yQ1VYSF9palRWanlyTk5DeENod1RTVnhVR0lUOVVj?oc=5",
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMVZpTlJmTVIydzBNNDMtLTNyYW1abEFVUzlRRTdiNVZGSlFkSjY3cW9qTHNObVV5MGU1VFVZYzBNc3FFYkNlSGhxSWE5YUN1QnhoN29ENEdoV0lYeWs2eDdEWjRpclMxVjc5TllRLTBYWFVZY1FvUy14ZXFmRXQ4dW15T2NwU0FuTFhXTlhhWmRhQUFDVlFndFkwNDdfTW8xT3o5b2ozWmEzREZ4dVlhV1hmRnBqUzFjS1FlUGhTV1lPeG5lcE1wcUp6emhsaVU5S3Vrbk5fZmZlb2dYR2I2cThLVmt0QW93NWRZbA?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSGpzdXlIVFVEeVVzYzJQeHdLYTBqRWhZTHpsVWU3STJxQ1ZMenE0SC0xZVk1YWU4NFMwRXFkRU1fNEotaFdVbmtRT1BvUWY4cGRrZUdRSTRtbUppMGlKcmI3YkdtSVVBR2c3a0loMEwycUswQ3FRQ2I0QkRPS2FxTXEtRGQ1YV92aFhrWjkwdHpBZ3F4TXllY21ldG4zQVdLWkVHanVSY01SQQ?oc=5",
+    "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
+    "https://www.contabeis.com.br/noticias/81477/pec-do-ipi-governo-corre-contra-o-prazo-para-evitar-perda-bilionaria-em-2027/",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1R0QkdmSFNaMEZRbTJtYklKQURKcmYzbHd3RktNRmZJd25LcTl5NHdJd3RxeDVLcnNCWDg5ajA4T214R0tpTDBEQVBlY1lBTmpJeUZiTkNTMGtTSVJId1pxakFOVzFZRkw4RkNqUFdPbzdhcXhCTk1ScFB6T1ZLRTVtNE1mS0p5RVJmT041a2dLV3dHekhmVEhnclNXVno50gGmAUFVX3lxTFBDQ3BvNnN0c0xDdTdrU2VHdGlZRHBiN0EyTjlCRndTakxWVnpGVFpPRmFmSzF3TnBsQUs1UVphT2NIVXFvM3BSa3dQZWc2RFZJMjc0dTc3VTIyN04wdDVxTHdOWUNGblN5UXdyNHBzRXFxU2dKcnMxOVN4WDQ1enNCSnJla3RrMDFPaTdLdEl2Q1BjcWN3akJnVDdHSU1oQmQ5aWJzdGc?oc=5",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR0Y5TG8tSzhnRGh4ZG0yYU9wYWFwVF9XbXJLTDJoMXREWWU0UEV3THhKSUlvR2pZanktd2NOMERPS1h0Q2VLN2pyanJEa0k2TTNqdzdFVG53cHBiZVlBcGZuY0RQU2twdWw4M1J2MGZLMHJRdk9XdndLTlpqd3N2OG5iUk5WbHlNaVp2ZEJHQ3VfaTU0VTFIeEYwamlNNWhlNmR6Z1FRYzA2R2g2UUlyQUZBUlNGUmh4cEFIekt2Y05FWUE5RkRtSWxpb2NwdWNLaWtkWDBwNl95b085U2JKOVZJbVlsWWttUVHSAe8BQVVfeXFMTzFFRjhzYTZZcU1qV1E2UWoxUV81QzVneENoakY0dFphZVdjbE9DNmRyTFl0UTB1dWc3cFJ1aGpHTXlBSlJlNFhSeFRnZU5OOU9HREl1V2txNXN3U09CbzdBTlJSYlliZnZseDBOWGRhTjl3RjZ5SldlT0tKWlpVZVpWZDlvNUxJbGhxeHFURktTVS1oVmt6a2VIWWNGcmNjQ216OFVFUkZLWHFzaHRhRHlXVHhLTm9qUW5VTm9sTUlZdGszS1VER2ExQmw3OVpWbUxwYlk3R29KTXNUU1R3V1hZUlJ0SlBodEFSZW9XMDQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxORmt6VFZzVkIyQ2dqOGlmMWNpSktYZ2lZNmh3UFRkbS1vNEpNNGNtT2o3UVkzSWtHNVV2VzNfbEdQME83bEVhU2FranUteTdLcVFzeUxCRnF6SWVEQlhrY0F5Q2hKRFFUS2M4SngxT2VzT3RXTVFNOTZVdHo5bDJpUmt2Wi1wallMVmUtZi1iOEZpTnRieTRFUg?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaERUWXBqTXZCZGFqUGk0Q25ndGtFay01OTNvMjBFb3pKVXpDXzh2Wk9SdGszeDluUm5jdVhzSy0zWW1xU3l5UUhtczhHSU9lbGkxejFaamgxc091ZmpBUUlub09lMFFoX0tYUEtJWlZtcHl1dFR6cm1IOTlBdkZKWDlVcU15UWU0QmZmR0RlQVE0TXhycGNvRTFfNWsxZmF0U2N5Z2tzSkRtRnd1VjlZQXZablBLMFBnX1ZWWkJiY1RseFBDaGwyWDZpbHBsbkhYVndhbHJUc9IB3AFBVV95cUxOdmRrdlFBcTlJNWZBNmZTTHk3ZVZzX0JTR0ktNlpuNWx6dXVsbzh6VGJCWVgwQ1dQcGtkMHZHU2tnY0xmeG9fbkYwN0xVTkROcjMtWXZRZkRHTTU2SnFXbklWZHNreXVPQl9XMjVTZEQtUkd5RTRPNTdUcTRWelJFbnVodWRHQzlBWjJvU1hGR0otWnZnOVB3MlhoUkNtM2V0SnZJak5fUmkzRmRJSzRWZXhoV2FKSHdHb3dXRWJ0NEhaSG10QXZnbnl2czNRRUxocDdlRFcxN2pvRVR6?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBET2ZaTEp0eGxYWi14dzdTWFh2YVM4OG00R3NYWFVIRGJteVRBYmFqY0pIdW5tcEVmenFoSnkxNS11Y3pOM0U2OW9RRm1lWjlFXzQwUEd4SDZtWlFfMFRReUNfYzl2X2t0dEVsUE1Cc19RWE8zQzBFNElocw?oc=5",
+    "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
+    "https://www.contabeis.com.br/noticias/81480/decreto-regulamenta-creditos-fiscais-do-presiq-para-industria-quimica/"
+   ],
+   "busca": "minas gerais publica decreto que altera regras de cobranca antecipada do icms  nova regra substituicao tributaria icms legislacao estadual tesouro prorroga entrega de programas fiscais ate 11/12 prazo ate 11 de dezembro vale para versoes definitivas de dois programas fiscais em 2026. portaria tambem amplia prazo de conversao ligado ao espaco fiscal. leia mais em… nova regra prazo ibs e cbs: fisco atualiza nota tecnica do valor liquido  nova regra ibs cbs nf-e/nfs-e decreto atualiza regras da cbs; cnm destaca pontos de atencao para os municipios  nova regra cbs legislacao estadual \"com a prorrogacao do prazo, temos a oportunidade de ampliar o dialogo\", destaca leo de neco sobre regras do icms do cacau  prazo icms as mudancas em projeto que prorroga icms sobre produtos superfluos em mg  prazo icms reforma tributaria: veja o que ainda falta definir para 2027 cbs , creditos tributarios, sistemas fiscais e regras do ipi estao entre as pendencias da reforma tributaria a menos de um mes da implementacao. leia mais em… cbs reforma tributaria ipi pec do ipi: governo corre contra o prazo para evitar perda bilionaria em 2027 pec do ipi propoe prorrogar temporariamente a cobranca do imposto para evitar perda de arrecadacao na transicao tributaria de 2027. leia mais em… prazo ipi ibs e cbs: governo muda regras e empresas precisam se adaptar  ibs cbs decreto da cbs exige nota fiscal em adiantamentos e atinge venda antecipada de safra  cbs nf-e/nfs-e sao paulo publica novas regras para beneficios fiscais de icms  icms alerj vota pacote do icms que amplia cobranca antecipada de produtos no rj e reduz multas para empresas  icms regulamento da cbs e do ibs ganha ajustes: decreto e resolucao trazem mais seguranca juridica  ibs cbs comissao aprova proposta que permite usar creditos do ibs para incentivar a cultura e o esporte estados e municipios poderao conceder creditos do imposto a patrocinadores de projetos culturais e esportivos ibs decreto regulamenta creditos fiscais do presiq para industria quimica programa preve ate r$ 3 bilhoes anuais em renuncias fiscais entre 2027 e 2031, com creditos para insumos e investimentos. leia mais em https://www.contabeis.com.br/noticias/81480/decreto-regulamenta-creditos-fiscais-do-presiq-para-industria-quimica/ nova regra"
+  },
+  {
    "data": "2026-12-03",
    "gerado_em": "2026-12-03T09:34-03:00",
    "n_itens": 21,
