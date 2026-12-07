@@ -1,6 +1,234 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-07",
+   "gerado_em": "2026-12-07T20:51-03:00",
+   "n_itens": 19,
+   "n_alto": 1,
+   "itens": [
+    {
+     "titulo": "NFS-e ganha novos endpoints e funcionalidades",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Reforma Tributária",
+      "NF-e/NFS-e",
+      "ISS"
+     ]
+    },
+    {
+     "titulo": "UNITRAN reúne coordenadores para articular impactos da Reforma Tributária nos documentos fiscais",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "PI",
+     "tags": [
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Refis do ICMS no RN é prorrogado até sexta-feira 18, com desconto de até 99% em juros e multas",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "Prazo",
+      "ICMS",
+      "Parcelamento/Transação"
+     ]
+    },
+    {
+     "titulo": "NF-e: versão 1.60 divide mudanças da reforma tributária entre dezembro, março e abril",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "CBS: decreto muda a emissão de nota fiscal em pagamentos antecipados no agro",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Natal Premiado conquista decreto que autoriza parcelamento do ICMS de dezembro",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "ICMS",
+      "Parcelamento/Transação",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "JOSIAS MENEZES – MUDANÇA PARA O IBS NO DESTINO IMPACTA A BAHIA",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "BA",
+     "tags": [
+      "IBS"
+     ]
+    },
+    {
+     "titulo": "GO: Produtor rural pessoa física já pode solicitar inscrição no CNPJ",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "GO",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "CNPJ técnico: veja regras para profissionais autônomos",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Receita Federal e CGIBS aprovam notas técnicas de NF-e, NFC-e e BP-e para a CBS e o IBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Elmano vai editar o \"Decreto Papai Noel\", que garante pagamento parcelado do ICMS para o comécio",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Goiás altera regras do ICMS sobre energia elétrica e mercado livre",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Fazenda abre janela de regularização de ICMS devido por empresas do Simples Nacional em aquisições interestaduais",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RS",
+     "tags": [
+      "ICMS",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Receita muda regras da NF-e e cria novos eventos para IBS e CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "BP-e terá confirmação de embarque a partir de março de 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Confaz publica 28 protocolos de ICMS com mudanças na ST",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Substituição Tributária",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Alíquota da CBS e fim da prescrição do estupro são destaques das comissões",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Receita altera regras para transação de débitos tributários",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra"
+     ]
+    },
+    {
+     "titulo": "NF-e terá 14 novos eventos para IBS e CBS em 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    }
+   ],
+   "links": [
+    "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUUGl1ZDlGMFlCOXhXT3JrcF84TEl2MDdIUUpBbDN5VlYtc2ZYampMNkNzanBsemFJWlpQcXZXckNhdUZiTzEzMUpDT3FPLWV4eWp2VFItbEc3dmtKVTBaOXNwTGxrS3VD?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE42LW56LVpGR19wUE00Q3ctc2Z4OThJdTRDbDJiTWE1a2N0ZDFrbkNqU09VdHhsVm9yVVV5aWNNTjFRLU1aQTBWMTFQRlNlSHdXckJvVS1URXUwTFNUOWFZdkFnSlYyS1hDajJKN0JHRjQ2cUZOMzNPQw?oc=5",
+    "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYjZVWVJ1TENzdmxZM045THkxei0tOFV5U3dodVdkci1KRUdjWEt4TVBadndPTDNsQmNsZi1vNjg2c0ZtSUdrZVVoeUhxN0YwcHhaRFdNbUpkVTdFbk9KTlR5aEVuUmhiT19tMWNmc1dhVXNWdHFlRWdDTjAwNXlXTzVIQWhwZw?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVDlrTENTMDU4R2FYcVhRUm45bnMwNkxXUkV2WV9IcENiM2NmWFAxVnMtNHZxNGkzcURCSGNaZ1FDbWw5RGhPN2VmUzhuVkNmZXBSODZHMk14YjVxdlNEai1yRVJkV3VteXVBQjZ1WnlsTC12RU1fUklfTHgyYm50emtWajlvNkxCV3doUXN3dVJackx2S2M4OUctT1hTNHljYXN0OUFaZHRXbEN6MnhwUW5PVXYySG5DQVl2cjlMU21HZ3EtZ3c?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVlRmRVlPUzJlSVRaa0hnemtqNHdzWlVlbHNBY3BZZHNFTFBjNXZBZ2FjT1dNaU5rNHJVeXpPeU1ZaXhZLXJhVF9rTG43eHRIcnRPMmNPZGM5SnZDX19GNVlmN2NNWWs2aWhoemluQUx2YXV6Wld2a3AyeHg5UFVWQkY5T1BvYXZ5eWVOUWEtXzhKLXIzTE9wenhRY3dSdTdseHJENlFhanpjc25acUE?oc=5",
+    "https://www.contabeis.com.br/noticias/81501/go-produtor-rural-pessoa-fisica-ja-pode-solicitar-inscricao-no-cnpj/",
+    "https://www.contabeis.com.br/noticias/81493/cnpj-tecnico-veja-regras-para-profissionais-autonomos/",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkRqdGgyTjM3TnA2eW9PZVFyLW53ZG1lR2hVbFpkQXFhS29RVVhqUnFuclE1QmQteFVFX1R2dlBjN3ZhalN0ZDFYREhJWTNVZHRyTllJcl92TWYtSUxaUVg1eVk2WWQzdWIzbGwyM2hNblN6N2ZnWWtvenZLc0VtOTNJb1JSZ3BLTDNmRW0yRGRpX3ktc1NWc01pSHVvZGtJX2hNVA?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLXFIdGs0U1dRdlB3bjc4T2szNVpZREE2YUJacng1Q3dZUmtVY29NTlR1RncxbGpUT21UelBJbDBtUHl4R3FoSEVSejRISFZhMUJLVzU5QkRWbzRkeVR3TmVlTUc2Rm5aLWpPZHRDYmo0Q3VEeU5LeW9Fc0xDNmRsLTF4aXduZnV2c1lPMWRFWEcydFgwT0NRcXA4Qnppa2dXUTNhY3JTT0tFM0FkUnVGWG40eGlwUEFLR2dSUg?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlpkVWJGS2NfeEZ5SWF2TEFNaFJIbEttVTZBS202VHl5UnVqYmhLSDQzRjlnUWdNS1N4ZG5vb3A5MUQySlJaNVYxbTh2WWFQalJLVlhiS1h1VmRxQzN4VnZ4eFcxamxOclRrZ0swY0oxQWVVUFRRYkxCSkMzYXl1UmpZelhEQWM4SVJjYWZoWWppNjZqUWczd2ctN2ZCV0xVSTJodkN6clVPQVVMUjBGLQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUGdyendlWlRXanF5MnlaQ0R1b19kbUxaWEdqU0NqVkhjNnh2NXA4YWV6b0JZNXhXY1Jlc041SUN2RmxjVjFMbXlxTWxvMFpRTk50TmYwRGtpeS0yMUx1QmtRSDFSdmdPbC1QT04tR01ZMUF6UGdjblpBSVJENmctT0N1VkhzbHQ5ZS15bWdWY1VWZi1zMExPM2ZFcGR6N3JheGRLRE5BN2Y0Ul9EcHE5cm81dGxUUFM3LWtQa1d4VGlzZVlIZDlHeEJYdFlHYWhxSE1XaU5R?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXZXSU1WOGJoVDJ1b3c2Vk5BRmx5ck85WmpkREdlbk1JaHBSbXVubGt2bkRkZndWSk12aEViMGtBSTZ6b2UwUDRCTFQtbFk3MERPRWZuS25NNDJwX0ZOb2dRVklaSm9TRTltNkZSSVhPWVRvWXQ0MUdSWjkyaW5CRm10TWk3Q0xrb0x5eV9mMUUyM3gwWWV5WUdodXMwWTkzVUVWc9IBqgFBVV95cUxPNklPamJDZ05VQUxYWTVsakxiQnlLSFByc2FmN0VQalhrVmNoZ3JGZTNZN2ZlODhMdUprd2pFdVNVYmRKb1ZlU0hIUGZXT0F1MkQ5aUZnQm1uYWNtRngxam5qaEFmc0ZKdzlGb1czOUF0MDRwTG01Rjc5YUZ0emZ6UWZhMkNvWmgyWDBJb2VXaDYwR1NJVXE4LWJ5VmM5MjNQdXVBTWNzN3pGZw?oc=5",
+    "https://www.contabeis.com.br/noticias/81514/bp-e-tera-confirmacao-de-embarque-a-partir-de-marco-de-2027/",
+    "https://www.contabeis.com.br/noticias/81513/confaz-publica-28-protocolos-de-icms-com-mudancas-na-st/",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY1RFYVBEOHd2Sl9icjBMdU0teVQ5QWJtTExQeUhwSmE5S2plYXE5dVBrMURXNXpsWVVsZDVwUU10dDFHS3V0bmtQQ3R5NzgwN1NCQnRYYVplZzI5b3lSV1pUbDVaM0g3M2xtMTFrWEFFbVdlVEdVc0ZDVFU5NXZ3VE1zYUFqMVNuYWZUOHhvVWMxZ0VGYlhlQWF6bXd1YXgtWUVyX1RmWTFzRHJqMkhPVGpBc3VEcHhGT2NfQmxkWGRrQUNfQ3JySQ?oc=5",
+    "https://www.contabeis.com.br/noticias/81527/receita-altera-regras-para-transacao-de-debitos-tributarios/",
+    "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
+   ],
+   "busca": "nfs-e ganha novos endpoints e funcionalidades foto: sumup / unsplash · licenca unsplash atualizacoes da nota tecnica 009 entram em producao com novos servicos de consulta, regras de issqn, adequacoes da reforma tributaria e convivencia entre versoes. leia mais em… nova regra reforma tributaria nf-e/nfs-e iss unitran reune coordenadores para articular impactos da reforma tributaria nos documentos fiscais  reforma tributaria nf-e/nfs-e refis do icms no rn e prorrogado ate sexta-feira 18, com desconto de ate 99% em juros e multas  prazo icms parcelamento/transacao nf-e: versao 1.60 divide mudancas da reforma tributaria entre dezembro, marco e abril versao 1.60 da nota tecnica altera nf-e e nfc-e para a reforma tributaria , com novos campos e validacoes em etapas ate abril de 2027. leia mais em… nova regra reforma tributaria nf-e/nfs-e cbs: decreto muda a emissao de nota fiscal em pagamentos antecipados no agro  cbs nf-e/nfs-e natal premiado conquista decreto que autoriza parcelamento do icms de dezembro  icms parcelamento/transacao legislacao estadual josias menezes – mudanca para o ibs no destino impacta a bahia  ibs go: produtor rural pessoa fisica ja pode solicitar inscricao no cnpj cadastro sera obrigatorio em 2027 para produtores enquadrados como contribuintes do ibs e da cbs , conforme criterios de faturamento e opcao tributaria. leia mais em… ibs cbs cnpj tecnico: veja regras para profissionais autonomos cnpj tecnico sera exigido de profissionais autonomos contribuintes do ibs e da cbs a partir de 2027. veja quem deve emitir nota fiscal e como se preparar. leia mais em… ibs cbs nf-e/nfs-e receita federal e cgibs aprovam notas tecnicas de nf-e, nfc-e e bp-e para a cbs e o ibs  ibs cbs nf-e/nfs-e elmano vai editar o \"decreto papai noel\", que garante pagamento parcelado do icms para o comecio  nova regra icms goias altera regras do icms sobre energia eletrica e mercado livre  icms obrigacao acessoria fazenda abre janela de regularizacao de icms devido por empresas do simples nacional em aquisicoes interestaduais  icms simples nacional receita muda regras da nf-e e cria novos eventos para ibs e cbs  ibs cbs nf-e/nfs-e bp-e tera confirmacao de embarque a partir de marco de 2027 nota tecnica cria eventos de confirmacao e cancelamento do embarque, com mudancas relacionadas a apuracao do ibs e da cbs . leia mais em https://www.contabeis.com.br/noticias/81514/bp-e-tera-confirmacao-de-embarque-a-partir-de-marco-de-2027/ ibs cbs nf-e/nfs-e confaz publica 28 protocolos de icms com mudancas na st protocolos icms 129 a 156/2026 alteram regras de substituicao tributaria para alimentos, materiais de construcao e eletronicos, com efeitos em 2027. leia mais em… substituicao tributaria icms aliquota da cbs e fim da prescricao do estupro sao destaques das comissoes  cbs receita altera regras para transacao de debitos tributarios portaria rfb nº 767/2026 muda criterios para acordos, uso de creditos fiscais, depositos e propostas individuais. leia mais em https://www.contabeis.com.br/noticias/81527/receita-altera-regras-para-transacao-de-debitos-tributarios/ nova regra nf-e tera 14 novos eventos para ibs e cbs em 2027 foto: kelly sikkema / unsplash · licenca unsplash nota tecnica 2026.011 separa eventos da reforma tributaria e preve liberacoes em janeiro e abril de 2027. leia mais em… ibs cbs reforma tributaria nf-e/nfs-e"
+  },
+  {
    "data": "2026-12-04",
    "gerado_em": "2026-12-04T16:02-03:00",
    "n_itens": 15,
