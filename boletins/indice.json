@@ -1,6 +1,140 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-08",
+   "gerado_em": "2026-12-08T19:00-03:00",
+   "n_itens": 11,
+   "n_alto": 2,
+   "itens": [
+    {
+     "titulo": "Regulamento 2.0 da CBS: 5 mudanças na rotina fiscal de 2027",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "NFS-e: releases da NT 009 são adiados",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Prazo",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Receita Federal prorroga consulta pública sobre produtos da Zona Franca de Manaus para definição das alíquotas do IPI a partir de 2027",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "AM",
+     "tags": [
+      "Prazo",
+      "IPI"
+     ]
+    },
+    {
+     "titulo": "DeRE: qual leiaute usar ao reabrir novembro e dezembro",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "ALERJ APROVA PROJETO DE LEI QUE ATUALIZA PENALIDADES DO ICMS NO ESTADO DO RIO",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Receita defere 376 mil pedidos de opção pelo Simples para 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "DANFE terá preço comercial com IBS e CBS e regra transitória para diferenças com o XML",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Imposto Seletivo: entenda o que muda em 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Finanças aprova incentivo fiscal à reciclagem de plástico em SC",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "A nota fiscal que milhões de brasileiros emitem acaba de mudar com a reforma tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmR2dVpWZ1dLcVB5eG53Skh5ZDBVMkRNVWNZdlY1UC1Mai01dTBqRHBHc1ZLaWF6cHVIMFo4d2lrUDVoUmt2T3NqdUZjdW40dGRyS1pLS2Z6d0xnT0JocHRTbWFqZXdDNW1yUWRnNHE2amlndWZDYU9ZZ1FJc0dtN1FLNTFOTmlIUFM3elBrWElwaVYzTVp5bHNxUndvMHZrRVFHeg?oc=5",
+    "https://www.contabeis.com.br/noticias/81581/nfs-e-releases-da-nt-009-sao-adiados/",
+    "https://news.google.com/rss/articles/CBMirwJBVV95cUxQWlVFcVowbUFXLTJ3ODRSRzVSeThCV1lGaDQ2SmVnX1RRNUt5dHR0cXNmaU1tdVJxUVp2Y2NCbVNvbHpYeWMwaDVjd2ZBZGo4NHZnTE11eUtVZmNQSHR0YkwzSmFpblZ6T2FxMlFPY2EteGttWUFhVi1sbjM3V3NUTkdMX0EyN2lBMmY2QzJwbmVsQWx2TGpMY3BTaFUxUG9NQzJJcmRlOXBaMERzSzJodUl0OHd2ekN2Tk9pNl9oQlA5TjdTQkh6QTBTLU44TG1zd05PMGIxN2VOdGl0UU5fM2RYS1dCVjFzTE5yMldhM1FsaDJDa0pmX25OckMySDBKTFJZeWdYeVRnaUdWLTRLQTNYTTBEUkd0Wldka0NnMDNHcVRYMTUxZmdkd0R6cjQ?oc=5",
+    "https://www.contabeis.com.br/noticias/81590/dere-qual-leiaute-usar-ao-reabrir-novembro-e-dezembro/",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QeHVXT3liMnVla241cDFSQk52eE85NE42aWc0RnNySUMxQTRkWm9iU0hRbXdJNHJFY2VoZFc4OWVxZDJROW5OUEdGNXpjZFhFVzlaZHlQdlUyaU9DMHFhMlVR?oc=5",
+    "https://www.contabeis.com.br/noticias/81575/receita-defere-376-mil-pedidos-de-opcao-pelo-simples-para-2027/",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdDRsTHlpRm90dkt1VXB4VHdEV2lBX3dSYkxidlByVnFLTU91cF9IQ2xXTFZ1aGU3cG1RdzFqMl9qWDBpSzB6UWdYZi1oN0VIRC1iZmNibmxlcTJST09UcV90RTZVTERJeVBiblhKOXZmSm5XcUxTa2toRFdyZ2tEdThyT3RJZzJWejBtN0V3RmNnRGpDZWNzRlN2SkFaWXJudHhGeHV3bGhqWWJmdWVfT1daYWVhcmtUVHNqaFk3SWYzLUJaSElIemJId2hLZG5JaHdoS1A5VzFRdW5qZ0Y3SnhJb0Y?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2Y5LW1qMXRCNlFoR0p5M0tvbTBycjZBeUMyV2dmWUxkZUJaMGV2TzNkbHdpdHBiLUdtNEJ5MTlXSzV5LU16bUdUXzJ3WGUzMGhQNlZBRWE3Z0dFTUFfY1NwMzhXanpuaTRCUjl0T1g3dGdsZm9BalRKX2RlWWd4dThURXFLQWZ2c1h1dV95cHhCR09SbDBfRGJvVkNIN2pkTTZiRFFKTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ201RFpLak9pNm5ncXJhVUlQbWI4ckItb3NvUEM1RHl4UVlEMjdPQ1ZiVVZYNXl4X3Z4M2RpQlVMUHRqZnJuM1gxXzJ3RnVpa3J2aF84OFVUZkU3XzNFdWhSbndydUtGanVnSVpzOUpyTzVNQ0pfNm9FREZfeDBKcmdhYnVwTUZxZ3dNcE1LaVVYTkZDZVo5cQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRmVuSzVXVWVzMm53WGZMSWRtbFM4eFFldUltOGp1S0JkZVM4YXp4YXBDeURWZlJsZFY1VWJ4NVM2S1ozV0hBNXp3ajdjd3VGZVFEc3ppVlhyZ0t0NlVxWUtYbjFDMDZWRVI5NjNjTGc2RmN3SnFzMXJlV05zNUREbmczUTMydk16UlRrQmRfWnBYRlNENGc4aEg1QzlQeksyZnZmaXFUeGpSTjBYRUp3ZnQzV2c?oc=5",
+    "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos"
+   ],
+   "busca": "regulamento 2.0 da cbs: 5 mudancas na rotina fiscal de 2027  nova regra cbs nfs-e: releases da nt 009 sao adiados atualizacoes incluem novos endpoints, mudancas nas regras de ibs e cbs e prazo de adequacao dos sistemas ate janeiro de 2027. leia mais em https://www.contabeis.com.br/noticias/81581/nfs-e-releases-da-nt-009-sao-adiados/ ibs cbs prazo nf-e/nfs-e receita federal prorroga consulta publica sobre produtos da zona franca de manaus para definicao das aliquotas do ipi a partir de 2027  prazo ipi dere: qual leiaute usar ao reabrir novembro e dezembro documentacao tecnica 1.4.0 atualiza regras da declaracao, mas o evento d-1106 mantem o xsd 1.0.0 nas competencias de novembro e dezembro. leia mais em https://www.contabeis.com.br/noticias/81590/dere-qual-leiaute-usar-ao-reabrir-novembro-e-dezembro/ nova regra obrigacao acessoria alerj aprova projeto de lei que atualiza penalidades do icms no estado do rio  nova regra icms receita defere 376 mil pedidos de opcao pelo simples para 2027 empresas podem cancelar pedidos do simples nacional e do regime regular de ibs e cbs ate 20 de dezembro de 2026. veja tambem quem deve revisar dados no pgdas-d . leia mais em… ibs cbs simples nacional danfe tera preco comercial com ibs e cbs e regra transitoria para diferencas com o xml  ibs cbs nf-e/nfs-e imposto seletivo: entenda o que muda em 2027  imposto seletivo financas aprova incentivo fiscal a reciclagem de plastico em sc  beneficio fiscal a nota fiscal que milhoes de brasileiros emitem acaba de mudar com a reforma tributaria  reforma tributaria nf-e/nfs-e empresarios defendem mais um ano de testes para nova contribuicao sobre bens e servicos segundo representante da receita federal, cerca de 80% das empresas ja destacam a contribuicao nos documentos fiscais cbs nf-e/nfs-e"
+  },
+  {
    "data": "2026-12-07",
    "gerado_em": "2026-12-07T20:51-03:00",
    "n_itens": 19,
