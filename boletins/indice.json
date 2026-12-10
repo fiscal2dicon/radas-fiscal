@@ -1,6 +1,172 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-09",
+   "gerado_em": "2026-12-09T21:53-03:00",
+   "n_itens": 14,
+   "n_alto": 0,
+   "itens": [
+    {
+     "titulo": "Confaz prorroga até o fim de 2028 autorização para isenção de ICMS no transporte ferroviário do Rio de Janeiro em meio à reforma tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "RJ",
+     "tags": [
+      "Reforma Tributária",
+      "Prazo",
+      "ICMS",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "IPI na ZFM: prazo para revisar lista de NCMs vai até dia 14",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "NCM",
+      "Prazo",
+      "IPI"
+     ]
+    },
+    {
+     "titulo": "Prazo para incluir ITCD e reabrir ICMS no Refis 2026 termina dia 15",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Prazo",
+      "ICMS",
+      "Parcelamento/Transação"
+     ]
+    },
+    {
+     "titulo": "Fim da substituição tributária altera caixa das empresas - Times Brasil | CNBC",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Exclusão da ST"
+     ]
+    },
+    {
+     "titulo": "Alece aprova novas regras para dividir IBS e Imposto Seletivo entre os municípios do Ceará",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "CE",
+     "tags": [
+      "IBS",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "NFS-e: como corrigir rejeições de IBS e CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Alerj aprova pacote do ICMS; leis mudam regras para substituição tributária e multas do imposto no Rio",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Substituição Tributária",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Bahia endurece exigências para distribuidoras de combustíveis e atualiza regras do ICMS",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Confaz autoriza redução de ICMS para linhas de transmissão em Minas Gerais, Paraná e Piauí",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "ICMS no Piauí terá redução anual até chegar a 21% em 2030; projeto está em tramitação na Alepi",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "PI",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Relator atende ao governo e inclui MP do 'imposto do pecado' em projeto sobre big techs",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Piauí é autorizado a reduzir ICMS para obras de transmissão de energia",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "PI",
+     "tags": [
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Alíquota da CBS é razoável diante das incertezas, diz ex-diretor da Secretaria da Reforma Tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "Reforma Tributária"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSGxxUFNQWHNnU1VWSS1NVFlRNDJQa0lTUlZ6RHQxR0lxU3ZveS0yNUJhQi1wWXhIeWtLclRFZHZaX1d4ZWlsS1ZOMUhVTVdVZjhMVXJhWkVLdFBQSnJ2YTNhb0V3OUV2Z3AzQng3YWJLMHVOTTY1Y2JtMVFuOGgtYVJSQ1M5MnlpNDdaUkoteG9BcDNzRFRrVmg0LXIzek5GcWYxZTBqdHpQX0hWQzJiOEhhWVZNNF9Cc3I3aERxTUZFNlhZX2VOczFNTDNkTHptMDJwbWI3Y2VfeDFLTzVKT2F1Y1ltOHZ4M0NvRVB4SmQ1WTE5RWM4MFNZSjFlRGxVcnVoQ3A3TEhZTXVYQzBEUGFab9IBmAJBVV95cUxPaTllSXhPY0dRSE5wSjhzMWtqS0dZMnNDMkRVVnVjVDVDblBMUnkzWjFLYTJ2TTVJTF9fX3kyQk1Rck9wekdQMWl6VEFvMW00U2RLbkNWWWZsMzBpWW1zelVodVkxd3NWOUZXTVVuRy1kOGFmQlY5OU1IYVJZdkdQci1faXJLV1NYQ1pzYlRBd2FkWG1lU0o5X0VJeVpqNUtXaHB2TnFNN2kzVU5ubGpPWUdXSF9DSTdPSm13TTFyM29KQnhvN25LbjAyV0xBd182WngtWkNFb0tDMEFPblRFWFdMNzJkYkxrdlVOb3BKQkM5T254UkdTRzltOFNqcm9vbUJONk9zMGY2QWlyWGpYRDVfUU53ZWgy?oc=5",
+    "https://www.contabeis.com.br/noticias/81628/ipi-na-zfm-prazo-para-revisar-lista-de-ncms-vai-ate-dia-14/",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUxubnJzT3h0MEVfQUdma1NEVUJQUEZ0UjJuV0E1NW9mdDZJbjNJQ0U4TENacXVqNklUVDhSWC04Zlc2OXFFQUthanppcWc4eWgxZTVWdmMzQUJyalpLY2NmcmdkcnVYRlFkUmlwTkdGMVZEUkFoZ1RZaG5yRDdyZUF2YnBpNGNtT1RjQnQ2YTZWWG1nQUk2UXB6Tk1jU21FQmhyRWlWSjh6d25NSXoyMnFKQzlWREVnR1ZhYmw2OERndw?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmY5TWZFcDBoMlVrTmJaN0g2Nkl6T0JYaGNyS0dXWS1oYlRJV3pKS2szb1dMWFpIaW1qamVhbEhhbkNHQldQTXpyNUZXUEdkNHpfUWcwR2F3RUJFYjlodnk3dkFHbklYWGticGtoUm5KZmFObVA1UlNyVzFpdXlLZWtZZDhLeEtKaXBkSndKYi1jU2l5UXZFaWRVVWtrb0czdGdTUU9ZZw?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUEzQ1Z1UFVwTUp1UVJlcXlsR3poc1Bya3g3VXZHdlhtblJab19KQXhYb002YXJ5M0VTbWJfWU1jWFF4ckF6Q0EzQ1FKQlhTTVNzZWRmeEp5eGwtcDFFN1JtT3NuNm92NE4zaUlFeUJQQVBTeVRzOTlOYkxRQ3U4RHotdW5xbUNBQnpLQjJGOGtvRkNVTTRLb2Q0TGRBVmdtekNUM3FtY2RSczFBSGJ4Ti0xdnZBSkE?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaFNuZ2xsenp1Zmo0RkpKaXc2RVVHSnYxZzBoelVrdjYxdHpwMVdQQVNnVy1QWDBVWDFXdEpseFlCdEdDb3ZXSnhTQ0Z0TUdFcEhUVk8wb0w0Nm1udHZNa2FTejlDdzVBVHQ5OGdiX2J3UVlsaGdNYVdFQnNscWNSaTBmX3VsOVcwMzFzemx5RQ?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlVEZCRWVRSTJXSnFJVE9KNkZhdlg3SWUxN1YyMTl6bF93Z1JOcXNVc2c3WmplR3NKSEYybkFZMDBnQ2UwYVIxekN5MklLODlRdmE3elJ5TkcwMDRId0VOTGU0VU8wRDVWeHNoZDktZldwYTI3NklPYXBkLU5PQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZlpOazBNX1B3V1RBNGpKRUppQk5zWVlfeDQ3NXBqX1NBaERLVjYxLTFCRXZCNGg0MTR6LVR3emE2d08ydEhXVWE4OERvZUFNQ1hFWEIxZUh1YXJNTWQwYXRzVGhmaGNvcF9CWTh0YWNiWkw5ZmFPbVFkZ2VUT0VrYWJMY1RUVGpFLUdyaE9qZGFuX3E5RnA3TW5ZTG0zZnkteERyVg?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMTdsTnVqblhsUm1oS1U3SGF4Wi12SXFJMjIySHUwdzRjVHF6R3hKcTJEUUR2QzVjdEZXTEk1LXdiTXl4Z21FTFZJWHN0ZC1YQ24wdjc4cUhhXzJQajFyLWVSTmcxY2lHbHA1VlFSUTI5ajFYbUxDMEFFOURHR000UTkycERPSkNMTWtGMGgwYTFEMHNYM254OHhKZVVSeVRtX0dzNlNPLTBMMXhsU3pCWXBOdVI4T1A0NFE?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZG1uNXctdUMyOWlTMElKX1lKRzBycjV1aTRqa3JzQlhQSnV0SG0wRGxqNC1wc2IzejAzZjRwU3RNY2JBQ2ZaejE2U3J0ZWIyZFhLR1RmS0x1emM2RTRfbmp0MHZDcXI2eVNzT2pwdUlheDdMNXVUUnZHczdhaVVpUmctVVkxclJ5dnZUZk1vWHMtQlNwMGcyeFhfbC1qTktoNVhhQkhTUzJRQ0xLUHpFY0k5Z3JxdFc3VkxTQw?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ2p4QWJ2UzVxY1BZMGExeFphLXB5Z1BnWnRVRVJKelRLbHNsSXJmaDBLM3N5TUJXVkpqOWNETTlNVWs4dzFIbWZWUktpcm1aX21zREJPQm5CMFZHb3lOWmFWWk5WWmhGdjJWMjdXek5feHhYdzRCWlgwNWdhSkFDNnBIVGZ1SE5ncjR0bXpYcHp5cG1reUxmdy15cm9CQ2YwT1dwYXI0N3dsU3ZmMlB0SE95YTdyUmpuWTZXeDZYWWlmZXJjWXhMUk1jS3FjQmR3M1JkQm41a0NGZFc0OEFQenV3?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcjMyQXIyUHE2cXEtSFV5aGkxYTl3Z3NoSG52a3ZfenV3SVc5RmV4VWowMDczbUJ5cERFbFdHN3VKZS0xcGU5LWhuTC1fTGdGamRFUEt5Y0UtU1ljTnVaSm93NnBSb0h0Uml6eHFrRXlVZloyS2lmWDhNX1I1eDF1RWpGdTRBNm85ZEhfYmNaNjcyMEtMMWpWMEhmbVBFM3BYYlI2UzlyUWVwcGhZY2VMTGJSdWpWYk4xOWNFVEhUclc0ZFhCdjk4U3paVk9YRllLMG1FdXlqd9IB5gFBVV95cUxNOE5QYkw5U2h2N2I0Y3lTSVkzem1mNFFMZGVTcGJTM0xVZy1JUEJLZGRuSWVZNmtRLURDZEZyZzlnOV9hZXI4TG5ndjZvX2RSRDJqdFRxUnRvNkliR3p5NEEzNllYS05LdmRLOHd6QlZBT1dsS2tCaDJ1VXBObHh2RldIelBrQUVyeDVPLU1SVDZ3R3FLNl9jc2RlRTB2cE14WGpPLUdYeWU2TWVOLXdqeUNOdkt6clpiaDVqbFhXTWU0ZDZEODdNZDctTGRYNF94M3F3ZXVjTkVWSVliZkZlaUhyMXhVZw?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmhlNmdDWGVjR2UzQVNpRjBzTXdjTk1SZGh2WVp3UVdKZlNJR3JISTBhRkQ1TEpEMEhZaVVzd19zYktfbnpxRXR6ZXhBdHA2UU1RRUhxei1OWDA1akJTaVlpNFB5Y1ZEOEdkdHk2MzloUTQ3SFdCWFBiS2Y3VFE5UzdJQVh5WTRTTnQ4SlpSV09NVGptM285b3BZejJPckM3MktQd3NkVkJkU2kxRUE?oc=5",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVG4tdW1jTWtqc0xpX3pwZU0yM19URjIxV1p5ZDBOUmRyNE1nSmJkZlFkcVltajFSbElPSXZFS3FPcHJwVE5IVHJBdndldldWTjR2NV9CaWZtLUM2ek1hQkhPWERKN1NMa1JDamQwOUtXSXplLWdXb0xaN1c0bXVNc0dZOUtpUUxnOUt3M1hGZThIM0xibFVlZGxwNVNqbDM3c09hb1YxTkhjZ19nXzFiUnZRUEJ1TjZ4SVE5Tkszb0UtTDE0QkhiMlo3UHlwa2hoTy1NeDB0TDl5NFVfbllKcHV0WmZuai1JMGd3eXhlLUY2NEVNNVHSAYQCQVVfeXFMTVAzSTA4Wk9xOHVfOGVXcWYxRjJEczhONjlESHRZOE0zaUhtM1FXZkRRRGIyLUVOUVhPTUg0NFdGWDNsRElVc1BTRENMSHN4d3pkSjZwMTBOWWNsTnptaF9yUnU3V0w1MVRFSlJxRDByeEc5ZFpteExDVnkxTFM4dXI5S2I3czFlaEJkM29YeWlsekQ5T1hTV2FZVGI2Mk4xejVKSlhzUzJXZmFsdktDaHNLWXAyNXI3NUtZTTZVdDNSU1ZRakJOcWIya21PZzBEWk10cG5mWGhFWXE2RnpBbTI3aUt0SG13YmxBX3lfV1VnQ21zMDNnR2xOTVZpc21MQ0lENUg?oc=5"
+   ],
+   "busca": "confaz prorroga ate o fim de 2028 autorizacao para isencao de icms no transporte ferroviario do rio de janeiro em meio a reforma tributaria  reforma tributaria prazo icms beneficio fiscal ipi na zfm: prazo para revisar lista de ncms vai ate dia 14 receita federal recebe ate 14 de dezembro sugestoes de inclusao, exclusao ou correcao de produtos nas listas de incidencia do ipi em 2027. leia mais em https://www.contabeis.com.br/noticias/81628/ipi-na-zfm-prazo-para-revisar-lista-de-ncms-vai-ate-dia-14/ ncm prazo ipi prazo para incluir itcd e reabrir icms no refis 2026 termina dia 15  prazo icms parcelamento/transacao fim da substituicao tributaria altera caixa das empresas - times brasil | cnbc  exclusao da st alece aprova novas regras para dividir ibs e imposto seletivo entre os municipios do ceara  ibs imposto seletivo nfs-e: como corrigir rejeicoes de ibs e cbs  ibs cbs nf-e/nfs-e alerj aprova pacote do icms; leis mudam regras para substituicao tributaria e multas do imposto no rio  substituicao tributaria icms na 7ª edicao da aconcarf itinerante, cgibs debate contencioso do ibs e da cbs no contexto da reforma tributaria  ibs cbs reforma tributaria bahia endurece exigencias para distribuidoras de combustiveis e atualiza regras do icms  icms confaz autoriza reducao de icms para linhas de transmissao em minas gerais, parana e piaui  icms icms no piaui tera reducao anual ate chegar a 21% em 2030; projeto esta em tramitacao na alepi  icms relator atende ao governo e inclui mp do 'imposto do pecado' em projeto sobre big techs  imposto seletivo piaui e autorizado a reduzir icms para obras de transmissao de energia  icms obrigacao acessoria aliquota da cbs e razoavel diante das incertezas, diz ex-diretor da secretaria da reforma tributaria  cbs reforma tributaria"
+  },
+  {
    "data": "2026-12-08",
    "gerado_em": "2026-12-08T19:00-03:00",
    "n_itens": 11,
