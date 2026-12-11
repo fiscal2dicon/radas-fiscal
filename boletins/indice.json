@@ -1,6 +1,302 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-11",
+   "gerado_em": "2026-12-11T00:20-03:00",
+   "n_itens": 24,
+   "n_alto": 5,
+   "itens": [
+    {
+     "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Alíquota",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Jerônimo assina decreto que altera regras do ICMS para conter crise do cacau na Bahia",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "Nova regra",
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "NF-e: versão 1.61 altera 11 regras de validação",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "CBS",
+      "NF-e/NFS-e",
+      "ICMS",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Confaz altera regras do Convênio ICMS 132/2026",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "ICMS",
+      "IPI",
+      "PIS/Cofins"
+     ]
+    },
+    {
+     "titulo": "Confaz atualiza lista de medicamentos sujeitos ao ICMS-ST em 2027",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Substituição Tributária",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Texto aprovado limita isenção de tributos na Copa do Mundo Feminina a prestadores licenciados e fornecedores específicos",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Danfe: Fisco atualiza nota técnica e autoriza impressão de preço final com tributos da reforma tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "CRA aprova redução da fração mínima de parcelamento de imóveis rurais",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Parcelamento/Transação",
+      "Agro"
+     ]
+    },
+    {
+     "titulo": "Redução do ICMS no Piauí: alívio tributário ou vitrine política em meio à Reforma Tributária?",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "PI",
+     "tags": [
+      "Reforma Tributária",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Pneus deixam de ter ICMS-ST no RS a partir de janeiro de 2027",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RS",
+     "tags": [
+      "Exclusão da ST",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Agência de Comunicação - Reforma tributária: Managefy liga nota PJ ao crédito CBS IBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Governo da Bahia altera regras do ICMS para fortalecer cadeia produtiva do cacau",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Fazenda exclui IBS e CBS da base de cálculo do IPI",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "IPI"
+     ]
+    },
+    {
+     "titulo": "Calculadora da NFS-e calcula IBS e CBS automaticamente",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Pedido de benefício fiscal da Refit passou pela Sefaz em 6 horas, diz MPRJ",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RJ",
+     "tags": [
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Governo do Amazonas tem 3 dias para explicar redução do ICMS de município",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "AM",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Reforma tributária: prazos importantes do IBS e CBS para empresas",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária",
+      "Prazo"
+     ]
+    },
+    {
+     "titulo": "Ministério da Saúde defende Imposto Seletivo como estratégia para prevenir doenças crônicas e salvar vidas",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS"
+     ]
+    },
+    {
+     "titulo": "Devolve ICMS completa cinco anos com mais de R$ 1,3 bilhão em imposto devolvido no Rio Grande do Sul",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RS",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Plenário aprova prorrogação de benefícios fiscais de ICMS até 2028",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Itajaí supera Joinville em indicador do ICMS de SC",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Itajaí terá a maior fatia do ICMS de Santa Catarina em 2027, à frente de Joinville",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Jerônimo assina decreto que simplifica ICMS do cacau e beneficia municípios produtores da Bahia",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "Nova regra",
+      "ICMS",
+      "Legislação estadual"
+     ],
+     "relacionada": true
+    }
+   ],
+   "links": [
+    "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlRIQjE2bjdDVnRvWFFMUHI2djZvODc0UzAxSHdvTmVrdmNCUS15X3NmbDFVUGtxUWdYWVZEZ3BaVHNNeEY4MmVvM3l2NnZpeDlJVjlNcS1DR1ltVHF5MFF2akhjZGtmYU1hZ2czOHFfbG1JclJoVUVMOUFuelpFemVaMXVwMWFjWEhiUFZXUzNpSUlpUEZ0RFRKUDZnVDhZcDE0alVLRmVPVVVKMU9HWHl5Q09TaVBvd1E?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDEyMlVuYlNWbnd4YmtHdkl0YmFFLWY1Z1FzTVkzaVBHcWlPYmtieHhFbWd3TU8tdUtMV194ZkVqd1R4a2V4UmRBZ1F0Q0t2M1V0TjN6VUNrRXlfNVJ1NXJ0a3lid3lrZmJYMVdrVi0wSUZPbm5SM1RJNlRGMlJldnBmLWtlbXlfYmhlaFphRGg0akJfTXRpajgtRXdxRG5aaUdwdzJjVzUwTFFVWF9IUmZZazJvRVVjNmJmYWp2MHZZa1UycHc?oc=5",
+    "https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/",
+    "https://www.contabeis.com.br/noticias/81687/confaz-altera-regras-do-convenio-icms-132-2026/",
+    "https://www.contabeis.com.br/noticias/81693/confaz-atualiza-lista-de-medicamentos-sujeitos-ao-icms-st-em-2027/",
+    "https://www.camara.leg.br/noticias/1328098-texto-aprovado-limita-isencao-de-tributos-na-copa-do-mundo-feminina-a-prestadores-licenciados-e-fornecedores-especificos",
+    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUGpKbHpWcmxvZS1NOFBqS3JGWEtaYU1ObG1qcnFRY0RsVUV1V2x2MVFBOV9WVFhvRnBVTmlXZzlyeGIyNXQ3eHVxZ2RjaktlTWM4QktoNS1TM1dFS21WQWFRQmhfR3ZncDFWS3RyYkdfZUJFSF8wUGFFRHZxeUhfRlNZX3p1YmlaMWNYd3Y4Qzk2TmYxWGdLNzJjYTlpMXlhUGpnV3paeXItS1pJTktQaFpnUFdZYXJQS2V2Q2xUaHk3aDQxZ3BoMi1faVJ0Y1I4dlFLRnJjcG1PTkRiekJIRHRzREQxZ1VFN2hnNXNSQUdDSnVjUVhiaUtDa0M?oc=5",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWYyMHpleGNNS3JWWmZCUWdSYlEzdWRURTV0eEJucWNhdGdUNmRQQVhVbGZ4YlBCQlJucnpvdURzX3BiQ0xkVXpNcmlTcC1ONkhYYkJZTVRZYWVyOTdkUW5XSFdYMVJ0bkl6SmYxa1BNc3pWV3kySE5Mb3M5RHF4OFRPRk96UjlwMkZzaVRWbndGZU1yMHE4OXJ1aWdVWjVwT1YxQVlNSHRoNW1UU2pWQ2VBSDNyNFlHSTJpUTZFNDA3cXd0eWJEOQ?oc=5",
+    "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+    "https://www.contabeis.com.br/noticias/81694/pneus-deixam-de-ter-icms-st-no-rs-a-partir-de-janeiro-de-2027/",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY3A1NTFNeVZmdi1sdlI5OU1taUdSaWZDNm9HMDVWelF6WlBBT1h3aFZoQ0dUZWhlNEJlYnltUUl6UFZLd1dmMGlmazVNNkJmY3V1a0h1MVNkdDZYa2tuekI3UnVaNERDem9ZRVNDMTc3bGN0UHRXZ1cxVklhN2tGRU5KejAtMzVXNlRPdWpQRE5mQXBjRlNQck5neEVocmFJMkVZVmhBTEgwbldDVUNRZ2xJR3lRbUpRYjllZUFwZWdEd3l2dFV1UA?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVi00d3JRWjhzTE9IbUtRQVpvNFQybEE2cW8teFlFbjU1eGNZdE1pWnhnWDJHUF9zY0hDVGZjZnJUT1JjcFJuMThUbklMdjkxaENBNHJzVUJMVTZnY0gwaFJzNTNBYURaZVVmdTFYaTEyLWpTR2tMZHA4ZDVmUlZxRnF0Q21qS05tMDgyTDdJak5KSTZJU1FoVnJaWW8tYVVvYkl3ZVJmYlVYVnNkMnfSAa4BQVVfeXFMUFYtNHdyUVo4c0xPSG1LUUFabzRUMmxBNnFvLXhZRW41NXhjWXRNaVp4Z1gyR1Bfc2NIQ1RmY2ZyVE9SY3BSbjE4VG5JTHY5MWhDQTRyc1VCTFU2Z2NIMGhSczUzQWFEWmVVZnUxWGkxMi1qU0drTGRwOGQ1ZlJWcUZxdENtaktObTA4Mkw3SWpOSkk2SVNRaFZyWllvLWFVb2JJd2VSZmJVWFZzZDJ3?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWoyTVJJcXRhU2ZCX0NrUjRVdlhsaWdCbjdQeXllbDhtS2xEOGgyOXFXSXM2TEVhemtud01BbXUxZzBUZklTcnItcHA0ZGpISUpGZWFGVm9PSFcyTEE0TWNGWWUxVVZFbE9qZU1xV055anB6dFdUVURjTF9ra2ZldTZGUks0eVlhdW1CUEpLSE5TX1J0NDlDeXFPUFl2VGtwSkdmZ3JWWk40VHk2Wnp3?oc=5",
+    "https://www.contabeis.com.br/noticias/81680/calculadora-da-nfs-e-calcula-ibs-e-cbs-automaticamente/",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS0RsbFdub0lodkhCMWJWd0Z6MXU2TjZVZmt5dnM4aFVzeFFmWUVOMF9ad1dJQlNiWUZPN3V6T2Q4RFU4ajhNcWtQaHk1bW1Ca01Kb3RDZTV2UzM1ODVral8xV0s5RnM0NEo3UXBaM211djNUS3JFMzVjWE5kUUZwbmlCcElXczBKYWgwVVlwOTVsN1gxU0h3YlBCcE9pcnM1ZDQzcE5ScElISE44VG1vYWNhRkVqNlpha1hUVkJTS1M?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVZfQWFEZ010TW5IQlo4MTNfQ2ZoVDhwZkhZRUxuNG1fNjdva25YZURQZHI1LVZYRE51bHU3SlZMUmFIUnVfQktacVBmalM1aUhDemYwVHZuME0xWTlTYzcyUGZPcThIYVVwbkxmU1NKeVlBOWFyQ0hRTXJnem9hSC1mRDBqQVQ5ZUo0eFVlemJvdzNQWjJ0VHpkUXQyRnVKX21nUFNB?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajNjYVV3c1F2aTFoeGNlN3dmWVJyRGlvOFNHakdURVlXTDF1TDNFR2ZoN0o0RFJKVWFOODNLdXNEN00yUDFPRmZaZ05LaDFha3MtRkE2TndxbVZLTDc3OUNlT3dQMlpmdDNCazBORFdqYmNHNkRmMkpFdHhQd1p3eGF4eXB6RDd6LUx4TEU1a0czTC0wQkFHY1dSanRtbk1ISUJGM3pjNFRfclF0THc?oc=5",
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVGNQVXBSY2hZVlVlSEhJWUJRNlotT3FpWkZTZDVkc2xweW1IdlluY0NlQ1Nzem14MUVKQlJUSDlTOFpiV2tyNFVMdk5UV3hkaHAxRFp2dTEtcnpIQ1dLNkl2RFhVMEdUYk92endacUMyb0FkZ3lQUFEyMEdabFhETHNDLWItZV9vdmxhSkVjVENaa2FPbEtNbUI5ODdiLXVDZ2U2X3A3aUdFY19HY0RJWnhZMml2cTllUk9XQ3Nud2hYZTJYUTdrSlhVZU1rcG50ZGRWNHdteUg0RWJ6MnhzZV9tQ2p3YS0tSmpuU1p5S1VUdGN0QWdmUzh5X3pwUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxObzVnbXJ3dHhMLUNudkE1Mm9yTGtfc3QxSXNDWDJHT2hHeDVkd3BuN0JnTkh2REgtNXBuUzg0WXZQNkVob192TDVKOHhKcy1QR01XeDVnWDVFb3F3eDA2WmNxS21Bc0VpZ3hwbGFJNlVmejFMWXRjeVplOGpvc3NLQmljVUJLSjlQWlBST1FEczZmTXNKUFRDamhwclpDTjVNdWxISlNyNk56ZWhuYV9mMk5xQ1VYUWUzaXNlOXZWbHNmRlhv?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLVMxME5wQUpKbVoyTXZMVnYwNEJTRFN0NmRKR2dUakZkNmsxRnZVN3FQMjdXeFJyMTM1cFFPMVJtQnptWjZpUlFQQW9XS21CeGhwQU9waEltdDM1X0kzR2N1RHFEamZSQzV6bUhGVDk4bkJ6bmtISnVXN1lYTlJVNHk5dWNvNHg2b2ZxV2NBVWUzQV9oYW5DbGhGa29lTHl0Mm5DYlc0TVRJcUpSTk9xb1B2UDc4Zi1CYnhQSDlaS0k1blU?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRFN2MkNRV0htRW12bFNOM2ZRd3JMN2o2d3h5d2Nja3lHMFNMbDFieU01RUpwZEVNMnNqUEpyTmFsSXNsTk0zd0NpRjRGV2gyZmF5WWxTLThySDhDQ0NzVXgzTnZLNURlcEFlc2NpWXVTdWs5cmt1T2h3QURYNmFTejc0UHptWW5RWkVmWEhwb1lQX1dqOTVfUA?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPczlGNjQxUVR4Q3duYjE4LXJLeEYyS1NIQXVqTVVLZWxPcDVHX0RDWF81UnViLXJtZkU4UDdqdGRLbUdlaWh1dDc0cmxEbTBWUmMzclhFeXNUdHRqX2FhRmt3NDl0NHFOMFY1ODVTTko4NmsydVVqX3lGeEtfbllYeA?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3JfUkVkOUhaeEswRkR1V3pIM1YzNDRVVEc4U2hjTHQteG5CclV2YnJ6U3l4QWVoY3l1dWNMTGFvS2RnSDI5OW1SeFJPMng5WHBZbUhVOVlYQmdqTU9nZTltdG8tT3JSTGZaMHBZT1FQa043N04wQTFQTDJhVmF4YmNmMHlfc1hMUkd4WjJISnBYRHFlQUtMQ0pYMUJ2QlU5dTZ0OG94SjVWbDJJTjhmSWFPbkZXclZlZEN0MTVB?oc=5"
+   ],
+   "busca": "senado fixa em 10,5% a aliquota de referencia da cbs, novo tributo, para 2027 a aliquota de referencia da contribuicao sobre bens e servicos (cbs) em 2027 sera de 10,5%. o indice foi aprovado pelo senado nesta quarta-feira (9) e fica 0,8 ponto percentual abaixo dos 11,3% calculados pelo tribunal de contas da uniao (tcu) para preservar… nova regra aliquota cbs jeronimo assina decreto que altera regras do icms para conter crise do cacau na bahia  nova regra icms legislacao estadual nf-e: versao 1.61 altera 11 regras de validacao a versao 1.61 da nota tecnica 2025.002 altera 11 regras de validacao da nf-e, com mudancas em icms , cbs , credito presumido e combustiveis. leia mais em https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/ nova regra cbs nf-e/nfs-e icms beneficio fiscal confaz altera regras do convenio icms 132/2026 norma inclui dois convenios nas condicionantes relativas ao pis /pasep, cofins e ipi. leia mais em https://www.contabeis.com.br/noticias/81687/confaz-altera-regras-do-convenio-icms-132-2026/ nova regra icms ipi pis/cofins confaz atualiza lista de medicamentos sujeitos ao icms-st em 2027 convenio icms 166/2026 altera o anexo xiv do convenio 142/2018 e atualiza descricoes e codigos de medicamentos e produtos farmaceuticos. leia mais em https://www.contabeis.com.br/noticias/81693/confaz-atualiza-lista-de-medicamentos-sujeitos-ao-icms-st-em-2027/ nova regra substituicao tributaria icms texto aprovado limita isencao de tributos na copa do mundo feminina a prestadores licenciados e fornecedores especificos projeto de lei ainda sera analisado pelo senado nova regra beneficio fiscal danfe: fisco atualiza nota tecnica e autoriza impressao de preco final com tributos da reforma tributaria  nova regra reforma tributaria nf-e/nfs-e cra aprova reducao da fracao minima de parcelamento de imoveis rurais a comissao de agricultura do senado (cra) aprovou na quarta-feira (9) um projeto de lei que reduz a fracao minima de parcelamento de imoveis rurais para 5 mil metros quadrados — o equivalente a meio hectare. o projeto (pl 6.088/2023) e de autoria do deputado… nova regra parcelamento/transacao agro reducao do icms no piaui: alivio tributario ou vitrine politica em meio a reforma tributaria?  reforma tributaria icms ajuste fiscal aprovado pela camara incorpora regulamentacao do imposto seletivo esse tributo foi criado para desestimular o consumo de bens e servicos prejudiciais a saude ou ao meio ambiente imposto seletivo pneus deixam de ter icms-st no rs a partir de janeiro de 2027 confaz formaliza saida do rio grande do sul de acordo interestadual sobre icms - st de pneus, camaras de ar e protetores de borracha. leia mais em https://www.contabeis.com.br/noticias/81694/pneus-deixam-de-ter-icms-st-no-rs-a-partir-de-janeiro-de-2027/ exclusao da st icms agencia de comunicacao - reforma tributaria: managefy liga nota pj ao credito cbs ibs  ibs cbs reforma tributaria governo da bahia altera regras do icms para fortalecer cadeia produtiva do cacau  icms fazenda exclui ibs e cbs da base de calculo do ipi  ibs cbs ipi calculadora da nfs-e calcula ibs e cbs automaticamente no novo modelo da nfs-e nacional, a calculadora de tributos apura ibs e cbs . o recurso incluira optantes pelo simples nacional em janeiro de 2027. leia mais em https://www.contabeis.com.br/noticias/81680/calculadora-da-nfs-e-calcula-ibs-e-cbs-automaticamente/ ibs cbs nf-e/nfs-e simples nacional pedido de beneficio fiscal da refit passou pela sefaz em 6 horas, diz mprj  beneficio fiscal governo do amazonas tem 3 dias para explicar reducao do icms de municipio  icms reforma tributaria: prazos importantes do ibs e cbs para empresas  ibs cbs reforma tributaria prazo ministerio da saude defende imposto seletivo como estrategia para prevenir doencas cronicas e salvar vidas  imposto seletivo obrigacao acessoria cgibs e receita federal disponibilizam nos ambientes da dere os codigos de tributacao da versao 1.4.0  ibs devolve icms completa cinco anos com mais de r$ 1,3 bilhao em imposto devolvido no rio grande do sul  icms plenario aprova prorrogacao de beneficios fiscais de icms ate 2028  prazo icms itajai supera joinville em indicador do icms de sc  icms itajai tera a maior fatia do icms de santa catarina em 2027, a frente de joinville  icms"
+  },
+  {
    "data": "2026-12-09",
    "gerado_em": "2026-12-09T21:53-03:00",
    "n_itens": 14,
