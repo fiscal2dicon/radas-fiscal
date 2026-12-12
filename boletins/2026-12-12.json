@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-12",
+ "gerado_em": "2026-12-12T00:25-03:00",
+ "janela_inicio": "2026-12-10T22:20:00-03:00",
+ "itens": [
+  {
+   "titulo": "Prazo para aderir ao edital de transação tributária entra na reta final, com descontos de até 95%",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRENhX0liNGdKZnpwcWE5U21SVFJGQzlScUxFNldxQnAwTy1Vak8weXJFaGlqb0Z1ZS1zNnlsUlVOajg0bWxEeXIzY0xHQzVRS0k4MWVtQVNtd0pWUm5PZ0R4SkVXQ0lueGs5UXBsNzdmWjRfZ2FzNEJDSjMwdEVlWWJjSEtKLUtxNmNTLTRNUXJ2cHBNZ1BlTmQ3bnNsVTdLaWVoQ3U3YWFRWmFEU28xSGxBT0hXWWFqYlFCRXNfWW54ckRGcHhUaWxzTnNWZw?oc=5",
+   "fonte": "SEFAZ-BA",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-12-11T18:26:11+00:00",
+   "esfera": "Estadual",
+   "uf": "BA",
+   "tags": [
+    "Prazo",
+    "Parcelamento/Transação"
+   ],
+   "porque": "Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.",
+   "pontos": 8,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "9093fce1b036",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRENhX0liNGdKZnpwcWE5U21SVFJGQzlScUxFNldxQnAwTy1Vak8weXJFaGlqb0Z1ZS1zNnlsUlVOajg0bWxEeXIzY0xHQzVRS0k4MWVtQVNtd0pWUm5PZ0R4SkVXQ0lueGs5UXBsNzdmWjRfZ2FzNEJDSjMwdEVlWWJjSEtKLUtxNmNTLTRNUXJ2cHBNZ1BlTmQ3bnNsVTdLaWVoQ3U3YWFRWmFEU28xSGxBT0hXWWFqYlFCRXNfWW54ckRGcHhUaWxzTnNWZw?oc=5"
+   ]
+  },
+  {
+   "titulo": "NF-e no lugar da NFC-e terá limite de R$ 200 mil",
+   "resumo": "Ajuste SINIEF 41/2026 regulamenta o DANFE Simplificado Tipo 2 para operações abaixo de R$ 200 mil e prevê cancelamento por substituição. Leia mais em https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
+   "link": "https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-11T17:00:01+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra",
+    "Ajuste SINIEF",
+    "NF-e/NFS-e"
+   ],
+   "porque": "Muda regras de emissão de documentos fiscais (NF-e, NFC-e, CT-e etc.). Avise clientes e confira se o sistema emissor está atualizado até a data de vigência.",
+   "pontos": 7,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "12f69372903d",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/"
+   ]
+  },
+  {
+   "titulo": "NF-e: Confaz atualiza regra para corrigir erros na entrega",
+   "resumo": "Ajuste SINIEF 42/2026 altera procedimento de correção de NF-e identificada na entrega e mantém prazo de 168 horas. Leia mais em https://www.contabeis.com.br/noticias/81730/nf-e-confaz-atualiza-regra-para-corrigir-erros-na-entrega/",
+   "link": "https://www.contabeis.com.br/noticias/81730/nf-e-confaz-atualiza-regra-para-corrigir-erros-na-entrega/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-11T17:30:01+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra",
+    "Ajuste SINIEF",
+    "Prazo",
+    "NF-e/NFS-e",
+    "Obrigação acessória"
+   ],
+   "porque": "Muda regras de emissão de documentos fiscais (NF-e, NFC-e, CT-e etc.). Avise clientes e confira se o sistema emissor está atualizado até a data de vigência.",
+   "pontos": 7,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "618520f464f2",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81730/nf-e-confaz-atualiza-regra-para-corrigir-erros-na-entrega/"
+   ]
+  },
+  {
+   "titulo": "CBS: Receita prepara ato sobre uso de créditos de PIS/Cofins na transição",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZU9HWGJGSW1qUFk3MkhWN2RVcmE0b1ZtV1luS3EwcFJCTjEtZmM3eUxTRkNTTFpxMVVlQ2xyNmNNRk5LbWd5Q2EyQ3BFTWpaRXlWMGxOLWxCYUtNVjNxTTFiOWluMWplX2lYMFBiOEhubTE1dmpycnplSE01ZUU5ai1NMm9oclV6cC1DdDI4VU5QeDlYN21tRXBSYWVLZWp1a0Q5M0tJUTZoZGxHTnRRZHlmYmJJTTk1?oc=5",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-11T12:40:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra",
+    "CBS",
+    "PIS/Cofins"
+   ],
+   "porque": "Faz parte da Reforma Tributária: a CBS substitui PIS e Cofins a partir de 2027.",
+   "pontos": 6,
+   "reforma": true,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [
+    {
+     "fonte": "Contadores.cnt.br",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRjZidjU3OXdLQ0dsXzh3YVFtTnI0VG9HU190clZkc2pzS3dFYjlMQUNZVVdNZXZIRXJlbGloXzhyazJoeGNJSGh4UTVld19qSnBTcHp1c01DakFkWlN5QS1DTDduVFdfVk9BbXllencxRXhyMGJNcENuMVZMRGNrb3ZjVUNlSWF6dEVHVXkyakIyNzRSZGFtNUFnd3RvZ1lBdE9CRklfSGE2REItN3Z3dEQycjFzOHVfaS1HQ2JVVlBzSzRwT2VaTXhtUzE4YlhzQlVpT19TQVNINFlDSXotajNyeWxpTGVSeENuTWFJZ1FqTXQxeDFnZk5yODl0QzQwTFkwZ0FmSENwT1l5WldZ?oc=5"
+    }
+   ],
+   "id": "02b820343598",
+   "n_fontes": 2,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZU9HWGJGSW1qUFk3MkhWN2RVcmE0b1ZtV1luS3EwcFJCTjEtZmM3eUxTRkNTTFpxMVVlQ2xyNmNNRk5LbWd5Q2EyQ3BFTWpaRXlWMGxOLWxCYUtNVjNxTTFiOWluMWplX2lYMFBiOEhubTE1dmpycnplSE01ZUU5ai1NMm9oclV6cC1DdDI4VU5QeDlYN21tRXBSYWVLZWp1a0Q5M0tJUTZoZGxHTnRRZHlmYmJJTTk1?oc=5"
+   ]
+  },
+  {
+   "titulo": "Novo decreto altera regras da CBS e traz mudanças para empresas do Simples Nacional",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWktPM0NTeHE5aW5jUzNBcC01TzV3S002ancybzNBNi1GclhfVVZtU2VkLUZpZ3VGbUh3cmVMNk1JOEpYdXZSdkJhMDd2cmFSRjVocThKVE5pS0h1b25jeEIxZVp3aGd2MGIzOXpBQXR6ZWVsenRRUVhWSFhyYWhOOGFwcF9mZnNDX0NfSkhPc3d6eXAxbmcyQWZIakQ3WmpEWUlyUjNISDZ0cHRRa0szdTZuNVA?oc=5",
+   "fonte": "Rede 98",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-11T14:13:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra",
+    "CBS",
+    "Simples Nacional"
+   ],
+   "porque": "Faz parte da Reforma Tributária: a CBS substitui PIS e Cofins a partir de 2027.",
+   "pontos": 6,
+   "reforma": true,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "b4aecfea4ee5",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWktPM0NTeHE5aW5jUzNBcC01TzV3S002ancybzNBNi1GclhfVVZtU2VkLUZpZ3VGbUh3cmVMNk1JOEpYdXZSdkJhMDd2cmFSRjVocThKVE5pS0h1b25jeEIxZVp3aGd2MGIzOXpBQXR6ZWVsenRRUVhWSFhyYWhOOGFwcF9mZnNDX0NfSkhPc3d6eXAxbmcyQWZIakQ3WmpEWUlyUjNISDZ0cHRRa0szdTZuNVA?oc=5"
+   ]
+  },
+  {
+   "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária — Receita Federal",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNzB4WmtJYWhYWlVSbi1MYWZZMTRaU290c3JBX2RHUXVqX29LTlp3d0xlYzhxX3hRc2o2SGIyMm4zWm1SVW9nbW9kVlhWWkNQODVnQXhieXdaZjUxTVVuQi1tbnA0VktRcXZBRXJoOFpfcUFhTF8xUDkzRkRZNnJqTXIwVzMtN3BRNDBzbjUzZmw5dWxNbXhNU3ZRbm02MEZZYVF5d25kY2hocXEwZ1JpZ0FlUHB0c3NhOGVRaUVQU3JxNzg1Zld4YU5seW82S21aeUFyMG56VkVzMVRuSTB0M0xPSkM2bFVaTEV4NVRJMjF3Y2VTSUM0VE5R?oc=5",
+   "fonte": "Receita Federal",
+   "tipo_fonte": "Órgão federal",
+   "data": "2026-12-11T13:38:58+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Reforma Tributária",
+    "NF-e/NFS-e"
+   ],
+   "porque": "Novidade da Reforma Tributária. Acompanhe para planejar a adaptação dos clientes.",
+   "pontos": 5,
+   "reforma": true,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "Migalhas",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWRVOG50VmpXcE5tYXhkX2hsYTE1RzlNSVRJS0NuaDBLRTdjQnJNVjFzdmtaQXh0RFVDUFdjT1owZkk2cVVzUVVkaG9HamN5Z3ZLdEswWWNTT0tMNEp5eTZaS1prRl9FS29XWUVLZUMzTFRfcG5zZ21GeVJ5SGlQZ20xdDR2WWkySTJBcVhiR3ppOUUwM2t6VlQ3TkdoUEx5UHI2M3FnX2tGQlRKdnc?oc=5"
+    },
+    {
+     "fonte": "Portal Contábeis",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2NVQTMwSjdsUjNVa0Q5TTlMdXR1cWRsRFB2eEF5Q01CdU40WUJVTTdlZ1ZjUXk1WFI5ZHZMOUhJMTduaTdGT1MwRXc3QWdJYkRucGduUkNDc240Uk4zajNkR3c2Si1QbG85bk5KZEJPSFE0YlYyOFJJVjhXYWF3RzVCY0UxTS1xdXVPOTdBcUFzSktscnRSQjQ5dVM0aTJJZ2JR?oc=5"
+    },
+    {
+     "fonte": "R7",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOGdKUlNQWHNzX1VQR2lXLUtQSWdvZldlUkNrSWlCWHMwYjFaZFlORFB2ZHA0Sm5taDFRZ29ZQ21TWU1odTU0UE45b1BmYVRDOHo4OFRkdkdYTG9vT3poUFJWaGpsVTRpeFI4OWpEUXVfTWNjVXdPWnNfbDB4TDJtVlVUVzFscUNYV3kwLU44UmJQc25BY2hDV05iN3Z5a200T0w5WVN6WjMzRmRIRnZUYnNWSE5lV3prTHk4NEpKckVCTVlYX0lMbV94OHZMUFp1UGZweWdsZGhwQQ?oc=5"
+    },
+    {
+     "fonte": "Contadores.cnt.br",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaGdzSGhsX1gyVklGTmdIc2ctZVBhc2d6Z0JwRmhMMV84Yk9lOEMxZkNxUklDUXpfdkNBcElSaXBpc3c1aXUtVXVwSUhPdHFWR3JNR0Mwc1pGbThKUEM4WkNSR1Y1S2JjS0poUWljbEkwWUFsN1NyMERZbThLcTU0QXNYSGhSYzVZMGlSU29KVi1BV2NSS3RmN1RmWW0wdE5jWTV1R1B0VHZRN0pXNkZkVTRwcGRqOVdSeERwVTZUTF9ZdTEzZG53U2szd05SaXR3OU9LeVpGSmRhSHBpdXhuUEZYRQ?oc=5"
+    },
+    {
+     "fonte": "Omie",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORG5McjhsZmcyYWswak5vVU1VTW80ajJVWUxGdDFwZUZXNW5Hb1FaeHFUdHdPQVNtQnZfQ192N3V2YnZnQ3pSVUY0U0cwRzg3ZG5BYzY1LXVLblY2RnlCa0VlTm9hTFlHcm1TVjNxd29WQVIzRzJGX3M1VVhWYzhqb2FR?oc=5"
+    }
+   ],
+   "id": "441ca5c760ff",
+   "n_fontes": 6,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNzB4WmtJYWhYWlVSbi1MYWZZMTRaU290c3JBX2RHUXVqX29LTlp3d0xlYzhxX3hRc2o2SGIyMm4zWm1SVW9nbW9kVlhWWkNQODVnQXhieXdaZjUxTVVuQi1tbnA0VktRcXZBRXJoOFpfcUFhTF8xUDkzRkRZNnJqTXIwVzMtN3BRNDBzbjUzZmw5dWxNbXhNU3ZRbm02MEZZYVF5d25kY2hocXEwZ1JpZ0FlUHB0c3NhOGVRaUVQU3JxNzg1Zld4YU5seW82S21aeUFyMG56VkVzMVRuSTB0M0xPSkM2bFVaTEV4NVRJMjF3Y2VTSUM0VE5R?oc=5"
+   ]
+  },
+  {
+   "titulo": "SEFAZ/SP faz manutenção na NF-e nesta sexta (11)",
+   "resumo": "Parada pode causar instabilidades na emissão de NF-e; SVC-AN será alternativa durante a indisponibilidade. Leia mais em https://www.contabeis.com.br/noticias/81727/sefaz-sp-faz-manutencao-na-nf-e-nesta-sexta-11/",
+   "link": "https://www.contabeis.com.br/noticias/81727/sefaz-sp-faz-manutencao-na-nf-e-nesta-sexta-11/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-11T18:00:02+00:00",
+   "esfera": "Estadual",
+   "uf": "SP",
+   "tags": [
+    "NF-e/NFS-e"
+   ],
+   "porque": "Pode exigir ajuste no sistema emissor de notas fiscais.",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "0198f5c1acfd",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81727/sefaz-sp-faz-manutencao-na-nf-e-nesta-sexta-11/"
+   ]
+  },
+  {
+   "titulo": "PGFN muda atendimento com nova Portaria",
+   "resumo": "Portaria PGFN/MF nº 3.603/2026 altera regras de atendimento, protocolos e prioridades. Leia mais em https://www.contabeis.com.br/noticias/81719/pgfn-muda-atendimento-com-nova-portaria/",
+   "link": "https://www.contabeis.com.br/noticias/81719/pgfn-muda-atendimento-com-nova-portaria/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-11T14:45:01+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra"
+   ],
+   "porque": "",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "bbd50315294a",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81719/pgfn-muda-atendimento-com-nova-portaria/"
+   ]
+  },
+  {
+   "titulo": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFJXMXgwcDNUY09NdjNBc1NJZjNVVFYwM3BDYTJZcERmVUZOSzlVWGlTU0s2TlctRTFtQnUyUzBhN2pWQTd5ZkJXS3BFeTQ3T2I1dUcxTUFZMWlZY0pPTHZCbHk0bDFUek5ZbkQ4X2piNTdid2RhZnM5WjJfZGQ2LTN3VGhaOXlwVWxQZkI3ZHFIYXA5b3U0VXhMWk9MMnpQQWxocnhXdnVFMkNJcExNVXAtb2RWRUpKN1hEbTV6Q1VvdnlRZXc?oc=5",
+   "fonte": "DComercio",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-11T17:05:00+00:00",
+   "esfera": "Internacional",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Internacional"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": true,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "d8b7340719af",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFJXMXgwcDNUY09NdjNBc1NJZjNVVFYwM3BDYTJZcERmVUZOSzlVWGlTU0s2TlctRTFtQnUyUzBhN2pWQTd5ZkJXS3BFeTQ3T2I1dUcxTUFZMWlZY0pPTHZCbHk0bDFUek5ZbkQ4X2piNTdid2RhZnM5WjJfZGQ2LTN3VGhaOXlwVWxQZkI3ZHFIYXA5b3U0VXhMWk9MMnpQQWxocnhXdnVFMkNJcExNVXAtb2RWRUpKN1hEbTV6Q1VvdnlRZXc?oc=5"
+   ]
+  },
+  {
+   "titulo": "Liberadas novas APIs para Apuração de CBS — Receita Federal",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1U1ZE1KSTZWWHlJalVZODlFVDJWdDBuekMtaWhsVHNHbk9VdWRiU3dVM0VJZmlickJHeWZiTlQ4U3FWOERJaXh6N2hYeDZ1Vy1oVUFqaDNMVkdqUjVJNENHbWFqdlZiU2xoLTRrdlhvZFJoaGVPa2Z2b3ZLR0JEblYxX2wyeWlJdmJPcmFBejRmLUtFZFhiM0F4UTlhVVJyN1dVZzNWRTVZcnI2SUFabE9sbw?oc=5",
+   "fonte": "Receita Federal",
+   "tipo_fonte": "Órgão federal",
+   "data": "2026-12-11T22:04:37+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "CBS",
+    "PIS/Cofins"
+   ],
+   "porque": "Faz parte da Reforma Tributária: a CBS substitui PIS e Cofins a partir de 2027.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "Jornal de Brasília",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNTdVa0VWOUUzVkZUenp0bE1hRVl3bnI2NGxrVzh5eFZHWjdPV19SQ2xFVTM4TU5qcFRzZllCam1jY24taHk4YzRwVTluS2wtajlFWUNHU3dXWjBZNFZnMXZqNlJXNnpJSENKdFJNSmh4aHdMOGpxTnZLYnNaYTdaUHpVZjNrdlZ0cXJaLWFkSFQ5N3FoYkUxbF9abGpLcGx5VkJGMkh3QlV4S2ZNSmFiTWZKMmV2ZUoxNjM5dTRkZUhBZzFZUW84VFczRQ?oc=5"
+    }
+   ],
+   "id": "a44fd494b2f4",
+   "n_fontes": 2,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1U1ZE1KSTZWWHlJalVZODlFVDJWdDBuekMtaWhsVHNHbk9VdWRiU3dVM0VJZmlickJHeWZiTlQ4U3FWOERJaXh6N2hYeDZ1Vy1oVUFqaDNMVkdqUjVJNENHbWFqdlZiU2xoLTRrdlhvZFJoaGVPa2Z2b3ZLR0JEblYxX2wyeWlJdmJPcmFBejRmLUtFZFhiM0F4UTlhVVJyN1dVZzNWRTVZcnI2SUFabE9sbw?oc=5"
+   ]
+  }
+ ],
+ "destaques": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "fixados": [
+  {
+   "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
+   "resumo": "Publicada em 29/10/2026. Retira diversos produtos do regime de substituição tributária do ICMS em São Paulo, com efeitos a partir de 01/02/2027.",
+   "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx",
+   "fonte": "SEFAZ-SP · Legislação",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-10-29T12:00:00+00:00",
+   "esfera": "Estadual",
+   "uf": "SP",
+   "tags": [
+    "Exclusão da ST",
+    "ICMS",
+    "Legislação estadual"
+   ],
+   "porque": "A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).",
+   "pontos": 13,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "fx-18c93218ee60",
+   "fixo": true,
+   "vigencia": "2027-02-01"
+  }
+ ],
+ "calendario": [
+  {
+   "data": "2027-02-01",
+   "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
+   "providencia": "A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).",
+   "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx",
+   "uf": "SP"
+  }
+ ],
+ "anterior": "2026-12-11"
+}
