@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T02:01:34.845347+00:00",
+ "atualizado_em": "2026-12-14T05:52:02.671560+00:00",
  "noticias": [
   {
    "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
@@ -25,6 +25,50 @@
    "id": "fx-18c93218ee60",
    "fixo": true,
    "vigencia": "2027-02-01"
+  },
+  {
+   "titulo": "Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0NlVjRtcVRLS05zblZQaXZKOU50RlBfZUM5UGpCUXgxLVlBMnBTSEZWTm0xUWlPVU44c1R1dGd4clhkNFdOb3FCamFWYnFJeWh1OW5QLW5TYzliNjg3amhncHZBaEh5ZDlHOWhLeFNkMTcyM0RaUHJLaUotNW0tWUtUVDBBeW5DZGRaMnBEeENJM1VfYUpMaXV4UXgtenF0S2VIWTl3dzM3TVRENHJSc1ByNXdCVmxf?oc=5",
+   "fonte": "Sistema FENACON",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-14T05:21:59+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "CBS"
+   ],
+   "porque": "Faz parte da Reforma Tributária: a CBS substitui PIS e Cofins a partir de 2027.",
+   "pontos": 2,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "baixo",
+   "outras_fontes": [],
+   "id": "1f70a64a7568",
+   "n_fontes": 1
+  },
+  {
+   "titulo": "Receita encerra ambiente Beta da CBS e mantém testes no Piloto até a operação oficial",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSjFTQW1JRjA0ZkRsMjIxeFItMGwxYkRzNmxmSXd5UW93OGlKMVB6NFpxTlhwNm96ZExzR3MxRlM0QlBOV1pkekFiTWlRLTJZeVJwTHM0LW5kb09MUVZIVU0zdUdaemdycVNfVHAzVlI3Q055cEpNOWR6N1M1X2Nqdi1oaGpKYUdMemg1MWl6TUZxbmtPdldaazM4OHB3OHRrS0tCZnM3blF5VmFnZ3hwV3p0ZDVXblJnRWc?oc=5",
+   "fonte": "A Crítica de Campo Grande",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-14T02:10:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "CBS"
+   ],
+   "porque": "Faz parte da Reforma Tributária: a CBS substitui PIS e Cofins a partir de 2027.",
+   "pontos": 2,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "baixo",
+   "outras_fontes": [],
+   "id": "09dffb95be45",
+   "n_fontes": 1
   },
   {
    "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027",
@@ -63,10 +107,6 @@
      "link": "https://www.contabeis.com.br/noticias/81715/cbs-em-2028-tcu-homologa-metodologia-da-aliquota/"
     },
     {
-     "fonte": "Sistema FENACON",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdEdUMjZFNmNET2xaNkQ1My1uZFV0bjgzRGFlZU14NDVfY3JfSjFIWEFsdWNQRmhZNVJ6c01ISGRMaEdVUjJrS2NoeG1mNy1GNlhjbmtDTXlKZDRnMnVyc3pNSktTVFhZSHNBTl9IZjVhbnpCcnZTS2VvdWpNRmtma2FBM2ZIdzdKNThFOFJrblJLRVdXOVhOUU5sOXVIMWw2Y21YWVJQcE9YRk5JTk95cmd4Q211S0NGdjRR?oc=5"
-    },
-    {
      "fonte": "Conselho Regional de Contabilidade do Maranhão",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXeE1tQl8tcU02U3ZTLVpKenBUUmpRemtaalhWQjJZdEp6MDFxa1drR0JybExOX2VSa3k1SGhjdWNxRGp1OG5qaUFTeHloMHJZRXQ5MlIxeGZ6cVQ4T19ZdzZiSmp2SUY4a0hnR1oxSzUwbkdkblVfSWFR?oc=5"
     },
@@ -77,6 +117,10 @@
     {
      "fonte": "Capital News",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUy1yNXNZOWptTmpUMFNzVkU4VG5wT3BWNmIwMTJhTVNMejBldTFFai13NndXeFhmeDBlMEY3TktOZFdtc2xCam5JS2JBRmhTbEhKcGtyVF9INlRmblhnRVBoNTVNVWp0MXBQRDQtUV9KWDQ4eVEwa2xvYWVSYkhubnVKOUtCRlBEMktZN2dBZ0wtczhzMDdrZjhWbnRnZk5jWnU0REdVZ3U2ZzEx?oc=5"
+    },
+    {
+     "fonte": "Sistema FENACON",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdEdUMjZFNmNET2xaNkQ1My1uZFV0bjgzRGFlZU14NDVfY3JfSjFIWEFsdWNQRmhZNVJ6c01ISGRMaEdVUjJrS2NoeG1mNy1GNlhjbmtDTXlKZDRnMnVyc3pNSktTVFhZSHNBTl9IZjVhbnpCcnZTS2VvdWpNRmtma2FBM2ZIdzdKNThFOFJrblJLRVdXOVhOUU5sOXVIMWw2Y21YWVJQcE9YRk5JTk95cmd4Q211S0NGdjRR?oc=5"
     },
     {
      "fonte": "Jornal Contábil",
@@ -96,31 +140,56 @@
     }
    ],
    "id": "9b2598eacc55",
-   "n_fontes": 17
+   "n_fontes": 13
   },
   {
-   "titulo": "Isenção de ICMS para laticínios é prorrogada no CE - Portal IN",
+   "titulo": "Ceará prorroga isenção de ICMS para laticínios que compram leite local",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWFrcXo3cWhCNFVHRVIzYmlSc1Y1M0VJYnpVU2RLcC1xek1neDN2N3E5RmFFRlJiOVlLMEtGRVRZemVaY3NKUjl4UTBwb0NNM1BVVHA1WmxWZUl0MWZ4ZnA3ZnhJOUZocXpSaDdoam03M1RWZnAzZVpQMExXZ3RDSlBiQlZyT0plcDNkRjdKby01dG84VEVranhqaG5RTnRGa1ZSTVFwb1d0ZFZGNmM4aG5ZbnFqY0tpblI0LU1LTUlRa0dDa2c?oc=5",
-   "fonte": "Portal IN - Pompeu Vasconcelos",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdjFscS1ZTGJSUlVFU2EydmVOQ2EzY0IwY2djVEdqN1NqWVlYTmt4eGJibTJJUFpoeEJGQnpJZzd6ZGZrQ1Zfb2tSS05PUF9WVnYwREtaeXBRLWlnNDZMYWFFNHVNMGJnVUtpZFV5MlQwRUYzVXlESXZFM0hHQ09ITGpIZUl2bkkwM0FCMFdkVmF5RXh3X0Z6THpaZXZWcFd2cVRkU0ZKMkNhZXJMV3ozR2xYVQ?oc=5",
+   "fonte": "Canal Rural",
    "tipo_fonte": "Portal de notícias",
    "data": "2026-12-13T20:17:00+00:00",
-   "esfera": "Federal",
-   "uf": "",
+   "esfera": "Estadual",
+   "uf": "CE",
    "tags": [
     "Prazo",
     "ICMS",
     "Benefício fiscal"
    ],
    "porque": "Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.",
-   "pontos": 2,
+   "pontos": 6,
    "reforma": false,
    "fiscal": true,
    "internacional": false,
-   "impacto": "baixo",
-   "outras_fontes": [],
-   "id": "bd366a58e3ea",
-   "n_fontes": 1
+   "impacto": "alto",
+   "outras_fontes": [
+    {
+     "fonte": "Diário do Nordeste",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb0x6TFp4MEFsNWh2VWJEamZlNzFLNi1kMzNMRXdmcS1rc0FvNmk5d1RVODRGRGpZVXpBS0REbzF6c1FzUkhGbjdaazJ4NUJmQWJORHloSm9CTTV0WGNKMlVzcjFLTk5TSTNIMkNObmJmZnRjNkk0RDZCQktRSWtiUE13ZTUxaHVBY1BzMjNjOHQxRlUwZTVsbGczZjFIY21Mb2lYXzVkb3dPRW85eVliOXI1d2RuV0xWcDlnaDYwRi1ENHJfR0trZ3d5Y3drRURTak9tdmFWbVhDRWdyaXdLMV9yYU9UejA?oc=5"
+    },
+    {
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkaGc4VzZXYnpjMXpCaERUbkFNLWk1SUdOWXhWWWcxbkY2aWJfbjlpVThKUHhXaGw0UjhwTWhmSVR6aVdlMUhjOWd5cS1BWUp2bVBDeUlCd01UUzh4Yy1lRWluUW9ERFhzRUloaE1XbC02YmhvVWc?oc=5"
+    },
+    {
+     "fonte": "Portal Ceará",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEMtbFNZSDVabG1UNW5WU0NTcW9VQ3JWN0xkdFFfWmNkdm5ySFRVbjF0V1hRWEw2NndxVGJiSE5IRzVXS19vUzVRTk5PVXZZYjNJSTRRWnBNMWhIYnVZY1VKeEh1N1VZZ3BaM3ZLNHh4aXNqckx0ZVA2ZEhxcVE5cVRvMy0tNGpzRVNQblRVZkdocU0?oc=5"
+    },
+    {
+     "fonte": "URB News",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeDZoN19RQWJkdEsyNk50UnhycWo4LWZaMHJfS2pJNW42OW1BRlFnc3ZEbEFmZ0JiM2Q0YUstRUV1aVdyaUxyZWh1R2hxQzJDanZGWTlGMkREaVNzNDBKdnBEeWdXNW41YmZBZ1VyVVd0ZnpKNl9NNWV4TE5XWDZoZWxVN2lYcFkydkFQRGFPNG9oay1YYnBnTFJ6U0lSVWdXclcyMjl3anNfXzY0VGxGQk1ILXlGcnhzTXhN?oc=5"
+    },
+    {
+     "fonte": "Portal IN - Pompeu Vasconcelos",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWFrcXo3cWhCNFVHRVIzYmlSc1Y1M0VJYnpVU2RLcC1xek1neDN2N3E5RmFFRlJiOVlLMEtGRVRZemVaY3NKUjl4UTBwb0NNM1BVVHA1WmxWZUl0MWZ4ZnA3ZnhJOUZocXpSaDdoam03M1RWZnAzZVpQMExXZ3RDSlBiQlZyT0plcDNkRjdKby01dG84VEVranhqaG5RTnRGa1ZSTVFwb1d0ZFZGNmM4aG5ZbnFqY0tpblI0LU1LTUlRa0dDa2c?oc=5"
+    },
+    {
+     "fonte": "Blog do Eliomar",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0pwY2Q4cjF2OElVZmhiWDZSRDJjaFl2MHFGMXhzNG5XckxqNkFhUG1xNUVKYjFCVWNRd3FfblZYVnZFQVpHSFB6WGVHR1JMQUd2RWMxTDlybm5heEtQNkh0eTBtZl9jU1pUUC1oemJ2YTNMSjVJaXhpMnpOVWZzUkpjNmlib2F0czU4bDNNZms3Zw?oc=5"
+    }
+   ],
+   "id": "6369d5a1e497",
+   "n_fontes": 7
   },
   {
    "titulo": "Nota fiscal: simplificou para quem? Preenchê-la se tornou o calvário do empresário brasileiro",
@@ -165,51 +234,6 @@
    "outras_fontes": [],
    "id": "b8553bf8722f",
    "n_fontes": 1
-  },
-  {
-   "titulo": "Ceará prorroga isenção de ICMS para laticínios que compram leite local",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdjFscS1ZTGJSUlVFU2EydmVOQ2EzY0IwY2djVEdqN1NqWVlYTmt4eGJibTJJUFpoeEJGQnpJZzd6ZGZrQ1Zfb2tSS05PUF9WVnYwREtaeXBRLWlnNDZMYWFFNHVNMGJnVUtpZFV5MlQwRUYzVXlESXZFM0hHQ09ITGpIZUl2bkkwM0FCMFdkVmF5RXh3X0Z6THpaZXZWcFd2cVRkU0ZKMkNhZXJMV3ozR2xYVQ?oc=5",
-   "fonte": "Canal Rural",
-   "tipo_fonte": "Portal de notícias",
-   "data": "2026-12-13T19:47:57+00:00",
-   "esfera": "Estadual",
-   "uf": "CE",
-   "tags": [
-    "Prazo",
-    "ICMS",
-    "Benefício fiscal"
-   ],
-   "porque": "Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.",
-   "pontos": 6,
-   "reforma": false,
-   "fiscal": true,
-   "internacional": false,
-   "impacto": "alto",
-   "outras_fontes": [
-    {
-     "fonte": "Diário do Nordeste",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb0x6TFp4MEFsNWh2VWJEamZlNzFLNi1kMzNMRXdmcS1rc0FvNmk5d1RVODRGRGpZVXpBS0REbzF6c1FzUkhGbjdaazJ4NUJmQWJORHloSm9CTTV0WGNKMlVzcjFLTk5TSTNIMkNObmJmZnRjNkk0RDZCQktRSWtiUE13ZTUxaHVBY1BzMjNjOHQxRlUwZTVsbGczZjFIY21Mb2lYXzVkb3dPRW85eVliOXI1d2RuV0xWcDlnaDYwRi1ENHJfR0trZ3d5Y3drRURTak9tdmFWbVhDRWdyaXdLMV9yYU9UejA?oc=5"
-    },
-    {
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkaGc4VzZXYnpjMXpCaERUbkFNLWk1SUdOWXhWWWcxbkY2aWJfbjlpVThKUHhXaGw0UjhwTWhmSVR6aVdlMUhjOWd5cS1BWUp2bVBDeUlCd01UUzh4Yy1lRWluUW9ERFhzRUloaE1XbC02YmhvVWc?oc=5"
-    },
-    {
-     "fonte": "istoae.com.br",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHpGTlNISXE1ZlZLMWExWE5XRTdsQmZkSEJkRURDQjVSYWZEeGFFUG8zQVRqbWJnZk1YcW04ZU05R1hkYWo2b29abW9XUmctWS1BVjZDUHhSdVJIcVU3YVJTaC0wMjFLZF9Hblo4RlN0SGM1UHVtUWhNanNHSERPV1dTTmljRlNzSl9uVGJoYWlqRDZINzd0dDZNcVplMWxTS3FTaHlwNVdRMnpnUkE?oc=5"
-    },
-    {
-     "fonte": "Portal Ceará",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEMtbFNZSDVabG1UNW5WU0NTcW9VQ3JWN0xkdFFfWmNkdm5ySFRVbjF0V1hRWEw2NndxVGJiSE5IRzVXS19vUzVRTk5PVXZZYjNJSTRRWnBNMWhIYnVZY1VKeEh1N1VZZ3BaM3ZLNHh4aXNqckx0ZVA2ZEhxcVE5cVRvMy0tNGpzRVNQblRVZkdocU0?oc=5"
-    },
-    {
-     "fonte": "URB News",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeDZoN19RQWJkdEsyNk50UnhycWo4LWZaMHJfS2pJNW42OW1BRlFnc3ZEbEFmZ0JiM2Q0YUstRUV1aVdyaUxyZWh1R2hxQzJDanZGWTlGMkREaVNzNDBKdnBEeWdXNW41YmZBZ1VyVVd0ZnpKNl9NNWV4TE5XWDZoZWxVN2lYcFkydkFQRGFPNG9oay1YYnBnTFJ6U0lSVWdXclcyMjl3anNfXzY0VGxGQk1ILXlGcnhzTXhN?oc=5"
-    }
-   ],
-   "id": "6369d5a1e497",
-   "n_fontes": 6
   },
   {
    "titulo": "Senado preserva compensação de créditos de PIS e Cofins com a CBS na PEC do ajuste fiscal, mas FPA vê risco a exportadoras",
@@ -1026,7 +1050,7 @@
   {
    "titulo": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFJXMXgwcDNUY09NdjNBc1NJZjNVVFYwM3BDYTJZcERmVUZOSzlVWGlTU0s2TlctRTFtQnUyUzBhN2pWQTd5ZkJXS3BFeTQ3T2I1dUcxTUFZMWlZY0pPTHZCbHk0bDFUek5ZbkQ4X2piNTdid2RhZnM5WjJfZGQ2LTN3VGhaOXlwVWxQZkI3ZHFIYXA5b3U0VXhMWk9MMnpQQWxocnhXdnVFMkNJcExNVXAtb2RWRUpKN1hEbTV6Q1VvdnlRZXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUZLTjlna215WUhJRHRMT3lPQ1paRHFPd3NXUG1lZlZabzI4RF9xeXhVbHBMd3hwdS1PUGJDVnpwZGpXVGQ5RHU0b3RmY2xYaGFFVFZzclFtdFB1VzA0Z1kxWHg3U1JHWHhmclFlQy1NS0lQV1d3OHV4WW1RM3oxb2c1NjBKc3ZadFZzOWdCYWxQLTJrZE1qNE5QUVJEcklZT0Z5SXdjM1NmTk5KY3BDaXBFODNWQVhqa0l2Zk5feEY?oc=5",
    "fonte": "DComercio",
    "tipo_fonte": "Portal de notícias",
    "data": "2026-12-11T17:05:00+00:00",
@@ -1969,6 +1993,29 @@
    "impacto": "baixo",
    "outras_fontes": [],
    "id": "ef47799a45f4",
+   "n_fontes": 1
+  },
+  {
+   "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORlZteUNnV1RmMkRKREdPQ1pKUzFKc25Eb3dsQjN0OTFpWHU1WDhGR2pUQkU2RUllYkNjd2JkNlNyd3R5ZGNYbnllTmFVWFJpVTR5bXJ3MkRXYjRRaHdzUnFocW10Rk9GMFZiZTRqc21pU1YwTDhPX0pIejZGWXpuTFlqVmNhVHY1VTRJRHp2U1JWYnRGblhiS2p6QW50WlM3bVBPSm5GT1c1Snc3bTVqVlVTVEJpNmJyUmxKTjkwNVNnZw?oc=5",
+   "fonte": "Coluna do Meio",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-11T08:00:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Imposto Seletivo",
+    "Reforma Tributária"
+   ],
+   "porque": "Pode encarecer produtos específicos a partir de 2027. Veja se algum cliente é afetado.",
+   "pontos": 1,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "baixo",
+   "outras_fontes": [],
+   "id": "67f3f3489669",
    "n_fontes": 1
   },
   {
@@ -17957,7 +18004,7 @@
   "confaz_ultimo_erro": "https://confaz.fazenda.gov.br/legislacao/convenios/2026/CV003_26 -> 0 ConnectionError",
   "dou_ultimo_erro": "2026-11-26 -> 200",
   "dou_dias_lidos": 0,
-  "em": "2026-12-13T23:00-03:00",
+  "em": "2026-12-14T02:50-03:00",
   "atos_no_cache": 460
  }
 }
