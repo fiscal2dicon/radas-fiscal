@@ -1,6 +1,289 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-15",
+   "gerado_em": "2026-12-15T04:46-03:00",
+   "n_itens": 24,
+   "n_alto": 4,
+   "itens": [
+    {
+     "titulo": "Decreto de Goiás altera regras de notas fiscais e dispensa documento fiscal em logística reversa de embalagens e doações",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "Nova regra",
+      "NF-e/NFS-e",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "JJ: Prazo para regularizar dívidas de ICMS em SP termina em dezembro",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Ceará prorroga isenção de ICMS para laticínios que compram leite local",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "CE",
+     "tags": [
+      "Prazo",
+      "ICMS",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Isenção de ICMS: decreto renova alíquota zero para leite e derivados no Ceará",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "CE",
+     "tags": [
+      "ICMS",
+      "Legislação estadual",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "SEFAZ-BA ativa ambiente de contingência (SVC-RS) para emissão de NF-e devido à instabilidade técnica",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "UPB publica nota técnica sobre novas regras para emissão de documentos fiscais no fornecimento de combustíveis - UPB",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "SEFAZ-BA restabelece ambiente de autorização de NF-e e desativa contingência (SVC-RS)",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Nota do produtor rural terá regras de transição até 2027 e 2028",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "Prazo",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: publicação detalha emissão e procedimentos de documentos fiscais eletrônicos",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "NF-e/NFS-e",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Bahia facilita acesso ao diferimento do ICMS para compradores de cacau",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "ICMS",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Bahia simplifica regras do ICMS para compradores de cacau e dá prazo de 60 dias para regularização",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "PIS/Cofins"
+     ]
+    },
+    {
+     "titulo": "NFC-e: quando informar CPF, CNPJ e endereço",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Bebê de 6 meses aparece como dono de 93% de empresa em investigação sobre sonegação de ICMS em MG",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS) — Receita Federal",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Condomínios ficam livres da obrigação de emitir nota fiscal prevista na Reforma Tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Pernambuco concede benefício fiscal para projeto multiesportivo em Belo Jardim",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "PE",
+     "tags": [
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "ICMS: veja o que muda com os Ajustes SINIEF",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Ajuste SINIEF",
+      "NF-e/NFS-e",
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "NF-e de crédito: quando o adquirente precisa registrar o aceite",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: prorrogado o IPI sobre bens sujeitos ao Imposto Seletivo até que o novo imposto comece a ser cobrado",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo",
+      "Reforma Tributária",
+      "Prazo",
+      "IPI"
+     ]
+    },
+    {
+     "titulo": "EC 143 mantém créditos de PIS/Cofins para compensar CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "PIS/Cofins"
+     ]
+    },
+    {
+     "titulo": "Novas regras da nota fiscal entram em vigor em MT; sistema desatualizado pode travar vendas e fretes",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXJQNDlTdmR2NEVYWU94RHJ4YVFlb0RzZXY1SU5mN2dySmxCOWNnZndPMHkxU01sVzBKdk1UQnRKekN1WFhLRGFIaUpubHRnMU5IME5sNU81RVhncEswWVI0ay1vYXV4MU5ibEZVb2J3ZnhZRUtuLUxOR3ZiQy1OTzI2SHlYa0ZiOHVLX3pOUnFYa1FPRU9JbWFudUFaUWNVYUJzZS1PSWJ0ZGI3YnJfalFYOA?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGFtZURlRkpoUnJlcTJOUGpmaFBCU2g5LVFGdkNpRnp2Nks0dUJPR0FIbjdacXhuYTVLT2tRSGdOODdTUTFmNHRUUHVVSF9USm92dzRreG1LMXJYS0oyZEp4eXkyS19wWVJ6WFEzOTNHVVNJVjJjZF9PWTNEVUwzeUtkM2xGbHJLazdmTkVicDZPUUNpZV9EZUN2YTFWeU9hUFllQkFlaENnNmFUZTZ6Z2hvbmtuUk05bGFJeGJtNWFnbzll?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdjFscS1ZTGJSUlVFU2EydmVOQ2EzY0IwY2djVEdqN1NqWVlYTmt4eGJibTJJUFpoeEJGQnpJZzd6ZGZrQ1Zfb2tSS05PUF9WVnYwREtaeXBRLWlnNDZMYWFFNHVNMGJnVUtpZFV5MlQwRUYzVXlESXZFM0hHQ09ITGpIZUl2bkkwM0FCMFdkVmF5RXh3X0Z6THpaZXZWcFd2cVRkU0ZKMkNhZXJMV3ozR2xYVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeFdYVnktSk43RktONWdTMmgzMXY1ck5XR3U1bHhQS0ktc2FPRGpGeElKNW1qbEhTNXozUDhkWmlxdXNaWjU2QVVnLWNYWkt1d0NWTUN6RnBiY1poVUhKTi1WZFV3V05tXzZnSnFOaWZVV3RNSTZYLUNXN2szUTZ2dlJRMUE3SUhrZmgtNkFaRXdscklJR1h1bTJkZWMxVE5iUTRQREI5bm9ZV0I4czdpSTdpZVNzTDNKYlU2WTNtYkFyN21PNVBQRUNLaTlTV1FTRjdNX2dSdjhHMWVXYXoweXdMRGM4dFVWOGdJZXFiNVVQaGk1VFBacVF2X09CNE1FeDlvS19sZFJ3czB5S19Scnd3?oc=5",
+    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQLVBjRWJnLWtWLVoxZWRLb093QVItM0Q1X3ZncjJHbThDcVdBSTJBejRxRnpQNXRwYXJ2ZGlPMEZKZWZDNHpWWHkyYXVEaDR1SDZwQ1JjUVI2dDVDd2tjN182MVlXREFUenluY0FmYkdTVUZweFdSVUNKSzJscDEzbVJXMVd1WVJQUEp1UHU0bEtYbUsydTVMTk5LYTMyR0ZpVlQ0YTRYVUkyMEZ5YXpLWlhCSVRIeVR4X0JWTGRVNTUyb1BLcG5SU2t6SjJUZm52LW4yUjhSNnlGMnNfQUg4Z0lUVGNCT0VOMWxzZkp0dkJTMTFNREoxVFN2VjY?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNjRYVUhVM3JDSkg4R19Xd3VJaFV0YTNtYzc5elpOODB6WjM5a0k3aFFTRlNzelJGZWpldkxwN3JmbjVrQnFEd2NGbEVKYkh0Y2YtRzlXTHBCM21nVWV5MThhbHYyNS1ubkwwOUVIaUNOeHZJMDNQNG5zUW9OWlZNNndpblNkSG12dTB6Z0NJd0s4U2E2NV9EYWVvd3FSa2RzcEZQbXlGTUJJa2RXV2huWVdoOUx6Z21ZNnY5bjV0SzQwRUR1NHpvRVoyWTRGV2g4WEV4TQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRFBvV3ZFZ3ZlbWRVNlF3UjV5OTdpUG1aem9lVi1WeXliNXlTcEJCeE5NMVpmRHlBS3RKaHE4cGxtUkFEaUgwdm90YnF4eUNERFpqMUpmNjllWl9Hcl82RHVfNlg5WldYVllvcmhSOWxhc0VzYTR6SVcwQTMtNDhNTnRSMnVoU1VXR3o3bDdlYld3VW5hYUNMbzgzc2F0ZVV0czRuWERLYzRad2tKeE1oMW5aRlV5NVo2cTNEWFJKajRrbV9pNldpejJBVlRsN19FRFZpb0pMYlI?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3JxMS1pcEJvYUpBeUdNYWNtMjJpRGtvLTJMRWZXNUgxNlhiUmV0MHRfRmlqTXE2bTg0RklVRWN6SU9GV19BNWRxbmhZQ001YnRJbEFwNkxuLTF2ZU0xd3lFQnlZRFo4anRIY21SWG5NaEN1WEdRYkNUVUhuZVBMZlNkUUk0RDBSc2VrOXNLYmhCYW1Oc3F0amUxaFAyMEo2NkI5QmZDV0NYS2k2d1pJY0tSOWpqUGJNWllPd1ZzN0Y?oc=5",
+    "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd3ppV250Qll2OGNvUk9PdW9pTzZqUXVMdjkyT0ctaXhrT0hVX2U4NjY3UFc2eDNpVU9DSXZPdGJlUTMyUER2TWhBWTRQVFhhcWNLUVVMSXE1akdIT1FIcERNempZT0ZfSHE3S1N5OVdlU3pHZTBsZXJaNzQ1dm81QmdNcHp3cTdzZlhRU25WYWM0a0JzTWNQNktRdXVrQlF2UFpHakE4cVpqMkRQR2VEUjkxaUpfYUtRTktHUXpDcmMzZWJUR1gw?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ09INE1RdHNKNnpoU19DUE9oMzZQTW5rdG02WGV4OFlpTmktd0xpajVFcWJwQlVEdUw1QmN1ZmUxS0FVeVVfMUVFTnViekVCWXVCR2Q5VHQ0dkh1bzNZTnZNZWFOUllVX0ZxZTdDWDBQWFRFUkRCbWdaYlJsanVNWVJTMkotUkxyQ2Nfb1dxOFNTNEhsakNOZEFDVDNkOVpDUzB4Vl9mdDE1bzRXamxQQkxaTWNacEd5SGdBc3k2aXVFSzdSZjhB?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOckJjUE44bzFRNm1SV1Rob0JqOElhV1hscDhyZjFoc3NwVnIzRGlISlc4dmVwSVhfcUFrc3RvN19TZTJqWEhxTmJwUGJlbk1MTXFlWXpBX283R2hBdU9jbTBoMkRNb3pOOGpOYnlEb3BjaDVnR1Z1cUtXV0o3TU44MHBocUcwREVSQ2d5VFVPdVJOYmhva19rSXU0dXNkSkJJbVVSclUzc2ZzYlNhX1J6RWtRRmJjUFJ3WVExU2ZYZlNOTWU2S20wU3NpVXRKSng5cmlEWGk4aGdxcXF6NWVEQnB2T0hBaUp6?oc=5",
+    "https://news.google.com/rss/articles/CBMirgJBVV95cUxOb3h0dmc0YmIyTTVydnpuc2g0c3NHUHowS2duOXVTWExSYWRBQWJzZW9NenhYUzR0Uy1VRXF4eWpMcmZkOHRRQlNaU0FXcTVndVpEckVoOWgtUDlqXzJDRkxHWkV5SmNxa1FvUFNiVHJIaDlQV0p0QmpZRTVJbnJaZmFsNkZJeWY5elRxeFExeDM2UHB1VW04TTNOdkh0MmROekRELXk0UmpBUFhZb3FFY3pRTEJaLWxuZDJpM2lZZDI4a2VKTnQ1aGtKT2RGSjRDX25jbW4xaG1SY3pXcDVsZFQ1anVKaVpBRFZZTDRLVk9vclVVVklPZ3gxaFZWTHh1M21oeUhpUmVYdEhiOThPdkFMbWJJTEthR1hNQzlDUGl6Ym5sa1JQOTFRTzM2QQ?oc=5",
+    "https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/",
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOG1qNjRNVWV4R0IwTGpEb3VOZlBFYzRtSUZQUWxTa0tKUm02SWU4RkE2LWhIalhBcXJ0Q2EtRFRqWGpmbHVzT19ieFhob2Z4ZnV4MHJiYUlkbWlScW1YOVRsTWpRM0gtS21Kd3JKTnhValFkN3hoWklIUm9SeW9ub1FXdWc1djlJN0N4RmdpU3VGOFJfczQ0YU9mTXhaSDdiVU8wMHFpc3B0V0t0VU1XYnhYV3BxeW1SMnZ4dEtDbUljT3ZZSm1oVldobVQwNjlJekExV25tS0tabGlQZzhOdTVja1FQRzhZajVBZ3JyblEyZUHSAYICQVVfeXFMUHJ1YmVXYWIwZWJHZW9DZTVUQmVYQVVBTE9KR0tFS2RMQWpWa1lSMEVLRUtCUE9fcGJXR3VmQl9ESVpPVWtqNm5RaGZmTGVFTXNvNHNaWE8xVVRJQzBXUDU5VS1xbC1ncml0NHlEQzV0SDhuZ2NJVS0yYXFxX1NjMjZKMkkzR1htX0U4aUdVclIyaThWalJ2Q2F4NnZ6Q09zUEtfbnpHeVlwcC1ldTZqMmdJZk1BNlUtMmlvY05iQm9IWjZlTlAweWhXX250NVVhV1dydGJhMU9TMV9xQ0h3Ymgta1lKY183WE1pLW9aMFc2VnRDbXhPd09ZMjk4al9HaDBB?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdFdDLXN3M2RHSTRmRU5aSTFRNlpTbTZlNkFBeEZxZUh0VFdRbXlIVDIxWWlzcHBieThBVjRQSHp6MVpZM081b1lVcFF6R19TN3BXT3d1c2gyYnZ5OHVlLWNtckNQRjczaERaX2FCYUd5RlVpQXA2ZlRnZnhUbk1sWHcwc2lSbkhaWWdUYXV0ZzdQOGlaRmIxUGNvcm5zTmdQcndlclZsVDJacDlBRkVCT2ltTVlZcVJ2UTZxWUd2Uk9qS3JuRHhVRkFnbGVUTi1mVFJ5ZVZmY2s4QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNTNKUU5yaThqb2lzSnJ3THdyTDFaUFFuRlByamJKdG9Bejk1QjdPNzlpM3FsTUNWLVNaNXhJUFhoU3pQSlF1YVZDbnQ2enctYV91a2ppUXFWUVU0bk5scHg2OVFrSGVrenBPUWh5T29ENGdhUVVMc3NtR3ZnMTE1OTI1c0MyVGpMTUVnbWRDUnFMSm1iNllpcVFtNmV3WElUZEppNHp3MUNSOW5aQUU3a0x5WFp3c1NZZWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3NUNDJ6cnhVbTlqZnFmWjBnTUpuSW5xRVRGdGVkVVZnOGJ6UG1USTVGTERmeldXZFM4Q2dTOGJnWjdCaE5jTzdNcUtRTmpVQ0tMaGZrYUp5dnpocHNRaVVsckFkWU5VRHZWR0hzaXlpT0xrNlkxQnFTOUtPbFNVdWk5UFJIUmMxRHQ1OGsxSVFwYk5LYzFQRTZnc0N3YnBWVTY0a2N3VS1rWmFPdjBkVGxYTUJxbE9HMFlWNHZLdW4?oc=5",
+    "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
+    "https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/",
+    "https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-adquirente-precisa-registrar-o-aceite/",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHRQM19IWEdWMEtKaEtPdVFwZXV0QjJ0RXJNNF9SOUtoeDJxWmpxcDJYTDNUczY0YmduYno1MWx0YlFiVGdBTWNFZVVtNmxNN1IzcXREVlBLVURYWW5WSzdCNEo1OXNXQ09ZNllGcUFveEtNWXM2X1NpZGU5LVFGNlc5bw?oc=5",
+    "https://www.contabeis.com.br/noticias/81765/ec-143-mantem-creditos-de-pis-cofins-para-compensar-cbs/",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWZQV3VBcHJqd2FaZXlkQks4YWZLc29ZOVVMb25BdHlrUWhJZll1Z0FRSUxUMWNkcXFIUlplQzItOFhCazlZdUlVYnJaMTJXQWNhMXJLNWpHRnl5ckMydHRCLVFsUTJPVkxSajRLejZ3emhUZzQtUWVtRHpDT1pSWHZCekZ0R2dXVEQzdldtRXRoREZVZ3A1cEJ3dTQtdzN1U2tIWXQwTFRNS3ViRnpOV2NMU1FUN2NDcEkyNGhkNA?oc=5"
+   ],
+   "busca": "decreto de goias altera regras de notas fiscais e dispensa documento fiscal em logistica reversa de embalagens e doacoes  nova regra nf-e/nfs-e legislacao estadual jj: prazo para regularizar dividas de icms em sp termina em dezembro  prazo icms ceara prorroga isencao de icms para laticinios que compram leite local  prazo icms beneficio fiscal reforma tributaria: receita federal e comite gestor do ibs consolidam regras sobre documentos fiscais eletronicos  ibs reforma tributaria nf-e/nfs-e isencao de icms: decreto renova aliquota zero para leite e derivados no ceara  icms legislacao estadual beneficio fiscal sefaz-ba ativa ambiente de contingencia (svc-rs) para emissao de nf-e devido a instabilidade tecnica  nf-e/nfs-e upb publica nota tecnica sobre novas regras para emissao de documentos fiscais no fornecimento de combustiveis - upb  nova regra nf-e/nfs-e sefaz-ba restabelece ambiente de autorizacao de nf-e e desativa contingencia (svc-rs)  nf-e/nfs-e nota do produtor rural tera regras de transicao ate 2027 e 2028 ato conjunto rfb/cgibs 12/2026 preve prazo para emissao consolidada de notas e dispensas especificas de nf-e ate 2028. leia mais em https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/ ibs prazo nf-e/nfs-e reforma tributaria: publicacao detalha emissao e procedimentos de documentos fiscais eletronicos  reforma tributaria nf-e/nfs-e obrigacao acessoria bahia facilita acesso ao diferimento do icms para compradores de cacau  icms beneficio fiscal bahia simplifica regras do icms para compradores de cacau e da prazo de 60 dias para regularizacao  prazo icms receita federal regulamenta a utilizacao de saldos credores da nao-cumulatividade de pis/pasep e de cofins para compensacao com a cbs  cbs pis/cofins nfc-e: quando informar cpf, cnpj e endereco nova regra da nfc-e define quando informar cpf ou cnpj do adquirente e o endereco do destinatario nas operacoes com ibs e cbs . veja os casos. leia mais em https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/ ibs cbs nf-e/nfs-e bebe de 6 meses aparece como dono de 93% de empresa em investigacao sobre sonegacao de icms em mg  icms comunicado - cashback desconto da contribuicao sobre bens e servicos (cbs) — receita federal  cbs reforma tributaria condominios ficam livres da obrigacao de emitir nota fiscal prevista na reforma tributaria  reforma tributaria nf-e/nfs-e pernambuco concede beneficio fiscal para projeto multiesportivo em belo jardim  beneficio fiscal efd icms/ipi: versao 3.2.5 atualiza regras de escrituracao nova versao do guia pratico altera orientacoes sobre a reforma tributaria e atualiza o preenchimento e a validacao dos registros c100, c190 e e310. leia mais em… reforma tributaria icms obrigacao acessoria icms: veja o que muda com os ajustes sinief confaz publica seis ajustes sinief com mudancas em nf-e, nfc-e, nfcom e efd- icms /ipi. leia mais em https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/ ajuste sinief nf-e/nfs-e icms obrigacao acessoria nf-e de credito: quando o adquirente precisa registrar o aceite evento 211128 condiciona o credito do fornecedor quando a correcao reduz ibs e cbs de operacao que gerou credito ao adquirente. leia mais em https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-adquirente-precisa-registrar-o-aceite/ ibs cbs nf-e/nfs-e reforma tributaria: prorrogado o ipi sobre bens sujeitos ao imposto seletivo ate que o novo imposto comece a ser cobrado  imposto seletivo reforma tributaria prazo ipi ec 143 mantem creditos de pis/cofins para compensar cbs foto: alan martins / unsplash · licenca unsplash emenda constitucional 143 preserva compensacao de creditos antigos com a cbs , mas preve restricao a outras compensacoes cruzadas se houver gatilho fiscal. leia mais em… cbs pis/cofins novas regras da nota fiscal entram em vigor em mt; sistema desatualizado pode travar vendas e fretes  nf-e/nfs-e"
+  },
+  {
    "data": "2026-12-12",
    "gerado_em": "2026-12-12T00:25-03:00",
    "n_itens": 10,
