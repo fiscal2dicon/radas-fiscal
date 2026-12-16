@@ -1,6 +1,295 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-16",
+   "gerado_em": "2026-12-16T16:59-03:00",
+   "n_itens": 25,
+   "n_alto": 8,
+   "itens": [
+    {
+     "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro — Receita Federal",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Prazo",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Taxa das blusinhas: prazo para relatório da Fazenda vence sem divulgação",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "SC adia ICMS de empresas atingidas por desastres climáticos",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "Nova regra",
+      "Prazo",
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "SC divulga índices municipais do IBS para 2027",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "SC",
+     "tags": [
+      "Nova regra",
+      "IBS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Governo de Rondônia prorroga prazo de adesão ao Refaz ICMS até 29 de dezembro",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "RO",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Prazo",
+      "NF-e/NFS-e",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Convênio ICMS 157 prorroga regra para benefícios até 2028",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "SC define destino do saldo de ICMS no fechamento de empresas",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "Nova regra",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "ICMS: Prazo para adesão ao Acordo Paulista termina nesta sexta-feira",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Vídeo: Setor de reciclagem: incentivo fiscal permanente está mais perto de virar lei",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Alckmin sanciona lei que institui imposto para big techs",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "IBS/CBS: índice provisório pode exigir ajuste em até 30 dias",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Prazo",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "DeRE: retorno do fechamento mensal passa por ajuste temporário",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "Prazo"
+     ]
+    },
+    {
+     "titulo": "Lei que taxa big techs e aumenta tributação de bancos é sancionada",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Escola estadual é reconhecida por mobilização de mais de 700 cadastros na Nota Fiscal Goiana",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "CE: projeto facilita reconhecimento de diplomas estrangeiros de pós-graduação",
+     "impacto": "medio",
+     "categoria": "Internacional",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Internacional"
+     ]
+    },
+    {
+     "titulo": "Imposto Seletivo entra em vigor em 2027; veja as alíquotas",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "RESOLUÇÃO SEFAZ Nº 930 DE 10 DE DEZEMBRO DE 2026",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RJ",
+     "tags": [
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Aprovado projeto que ratifica competências da Advocacia do Senado",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra"
+     ]
+    },
+    {
+     "titulo": "Santa Catarina condiciona prorrogação de benefícios fiscais a avaliação prévia e altera regras do ICMS",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Omissão de pagamento de R$ 81,6 milhões em ICMS leva Força-Tarefa a deflagrar operação na Bahia",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Governo de SC atende pedido da Abrasel e prorroga benefício de ICMS para bares e restaurantes até 2031",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "SC cria campos na GIA-ST para créditos de ICMS indevidos",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Confaz publica cinco protocolos de ICMS que tiram São Paulo de acordos sobre rações e tintas e revogam três sobre rações",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Governo de Santa Catarina concede crédito de ICMS a fabricantes de cerveja e chope",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "ICMS"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMinAJBVV95cUxPa2FFVlluWE84bFpVWHU5bGJ3aFZSRFQ1UGZpRWxJdDlJQ09DVXNpN1UzelZpTjlCbnBQaVQ4b3lBYktxcmU5UzR6R1Q1YW9tdno3cnEtY1dndU1IYlZ3cWJ1OFJNdWRNVFpZWUZTTjhPR3Qyd2NuLWJTazl2dC1QS1FDZGpzSXY5UmpGTk5hNDBQRFgwblRLWV96TE5Nc2cycl9qNGE4RFkycDJEYWRnRTdFNXVmYkhiTllTMTZ0cEt5Unc2ZFJiMHRaRkhwNVNzSzh3blNVX3hmak94TXZkLXczQnR1NERjOVZSdXM1ZlFTTWZmUDNvSkJqN1liLWRxZHVKYkZaWGZNVGUtYWpzOHZySVF4UlhsUDQ3aA?oc=5",
+    "https://www.contabeis.com.br/noticias/81848/taxa-das-blusinhas-prazo-para-relatorio-da-fazenda-vence-sem-divulgacao/",
+    "https://www.contabeis.com.br/noticias/81816/sc-adia-icms-de-empresas-atingidas-por-desastres-climaticos/",
+    "https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41VUZJQWRkdnc0R3BuMU1ELXFtcTVLZWdRcjVaalA2WjRBZEN1RzdXMnh3X2tNcUxlSUt5Yjctc0xlQW1zNUYxVmNaMERMMVdNVmdCOUJoWHdkNGN6TWtnY3RHa2lhM3c?oc=5",
+    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2h5SFpyVTkxZEpIS3ZuUzJpQ0ZkMF96T3pla2pySUpCS0dfNTVEYjdoNHZndEk1RTZHeFZmTHl6RXM0RWxIVzUyVzNBSkF2RU5BREptXzRRNUJJb0YtZE9zV2hMSmJxQzdEUjRiV2J1Mi1lV082MjltX3VFWGpDNjZCVGcyRTJERVhuSURQTF9leXlpN0h2azFjc3ROSmVfNFFKaWxKQTB2ejJRcVlVSnhTMFVWVVl3UFVqMHE1VnFaQ0c0SVZxUWl0U2V4b1YzcEpKaEJTV3c3ekxXZU1tOVpMeFR4cjhKRW1XX3JwTDFhcVZDbUt6SFZSX3dmQkU?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1ktTThONTMydGd3S0lZMlZTY2JvTGlTUmp1OW1WMm1lNzg3VnVCY2hGUmM3WFZTQ0VhcTVFZEhlOG5Rc1h0MGtwUW9Nb2hHWFVHSC1LNUpNN1BYb1ZENEpSQVk0VzBZSk5hLU9XaFBMR2tIeTVDdWhGR255MFFEWFpXd1lFS0xNZGJ5Q3ZrNGxHT2NYMGRKbm9SeDZOSUkzUGpsRg?oc=5",
+    "https://www.contabeis.com.br/noticias/81861/sc-define-destino-do-saldo-de-icms-no-fechamento-de-empresas/",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjdYV2dRNVFfbmVwTi1OajNBendXeVhnYTdJOU5DTWxfUGJjakJuT0JlanRaUktJZVM5OFoxbzBXUVBXY0NudnYxc0ZQVkg3bzdjeXA5TnBaWGY4dUhCcFVjQUNRbGhhWno3Zk8zNVdha1J5ZUpqUWE4d09VV0RWdldfb29vU2JvVU5JU0Jud2JqWDA3OWg0SGtxOU1ta1lwZG5HR0VkcXdVMGVDdVow?oc=5",
+    "https://www12.senado.leg.br/noticias/videos/2026/12/setor-de-reciclagem-incentivo-fiscal-permanente-esta-mais-perto-de-virar-lei",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX2dncjRfb08zSk50emVpTUJGZ2ctT1hLcWpXN1diWEt0b28xdURNR2NFcWxZQksyTmRhanRVczNWRm1uMW13RjdId19xRGctY3dCREVMSXBIUGxHMkVCOVpSUkxsVzNaNExIbVZ6bDF6U1ROS0FLaEU1MjRhUm5WRVhLY3V6SS1BX25QTlplcGt4dFdQNWdRd2pIQ1BCbk9ia2JqRVQ4VTJCTnc?oc=5",
+    "https://www.contabeis.com.br/noticias/81842/ibs-cbs-indice-provisorio-pode-exigir-ajuste-em-ate-30-dias/",
+    "https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXRPeXhVSFM0cjBPX0Rja1FRMl9NUEV3eUFubTBJVDBrVVlQc2dMN29TWmYtYnQ0ZzZXZWVCQmRUQ0VTNlR2SVJOeTdtRHJYMWtnajhtbUE3dGh6VkVJa2VXem1ZQzMyMUFiX0hWVW9aYlFsbjM3dzIxRGFNakZPSHFVTlZsY3VBY2diNUwyT3ZVc2p0M2R6VEphdHdZSmQxdUVsYW9ma1lpemRFREE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcDNuRTMzV1p3cWR0ZjhsbmdrNDl3NHpnR2xxNnBYUDAtYUZXalVlVzhEc1V2czMxb0xMbWVmWFpsTHJMZXNSTG9raDd1UmFCU0hwU0Q1YUhXTzY0UnJvQlpYNjVwRW1pejQtVGNOVGlmYmJsdExvMGRZX29JYkFiVG1oZ1dibW1WcDB6WkpaUHRYc3hkMHppREdoeVRxNGxJeGU5dlcxQURxTWVvb2doZi1QUFZoeDRaVzlHdXVheno?oc=5",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/16/ce-projeto-facilita-reconhecimento-de-diplomas-estrangeiros-de-pos-graduacao",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdzN4YkJQQmlTVWthWmM5OWxZV01qams1elVTZnlNU3hRT3dhV3RndlBMQm9Hb29JMnppaF94T2d1dW8zcVZORnRxWkVpbzhRMGotUGdzSnU4TUVmV3kzRERuaGM2dDdLLTlmS202MVNrQV8tTTRGbGZxVEhzMm01ZFF2UzkxcWQ2OTVvdjAtLUVXSmE2QXRpQjRfWUhkaF9uenA4ZXdCNGNUaktXUTNwQWVOOHlmdw?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSm94dXJ1VlRISEZrM0VnUXZsMW9OaXk3REx6NURmUUJKVHBjWm9xR2hMTkI0eThZZmtHdFFXVkh0bWFQVzRITzUzR2VPTUJqOC1NZk5BdjBKcUN3N2VJbFlsZFFMNDVINjg4Q2dHdzh0TzVRWVNFZFpGNEFGcDQxanFKY2pmN0g3cF94WUtQaw?oc=5",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovado-projeto-que-ratifica-competencias-da-advocacia-do-senado",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZy1xT1ZUUGgwSE9FazlQUTFPZE14VU5XTnJrZjZQVXEwb2syVTFGMkhlZDA5SnIwTXBWRXBGYVlPQlVTQWtMTlVhdHU5OWdQVDFRbDNmYTlHTUVCR0YyX3RiQlBWM0x6MmpvLXVpQnJ3QUpPZXFJc0ExZGlKWUY1eVBaQ0hPTXJsVEFVMjZjNHY4SUU0ZnFwaE1TSDJHbTRQOGNWdGU5aEFudHI2TDdWa0JWSzY?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb09FNjdZdWlVRDU4Q0Y2MTlCWFJIYXdLZ0tzQ0lVZEFQRGZBbUwtbkZTSkZtOUpPZlJhNWFhRGp5V1pCZzRoZHFSeHZhVHd0UTRPQ3E5dzB6R24zbWZPZHVaMlU1LWNWdDVXc2pvS0hmb1B5Yk10UDZaNFp5WTkxZTcwWW93S1BHeUFldTV1M0tfVzRPeFRLUHA1ZmU3VFJQZlJHZzdxRjJhRGlvOVRtX04yNGlIMlVWYTM1YXlCazZLZ0hOcHNUOEFuOA?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNME1oLTZid1VfakFidGQwenJDZ040dWxFR1Z4ZDBHcEcyYlZpRG9hSHFvYnd2ZVAzS29iNFgtQmtlNnVhTVdPb2ZFWk9RMEdiWDQ2Nml6aUVWNTlkTi1EN0Yyb3NKQ3dKbHNCWXZ5bVJGamxMcVRPNnM5ckJXLVJiTVM2OV9YX09BVm41enl0UGpDTlhObzlSRVZyQlRUcnJ3SG0xYWxDYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcFBzR01ZTWZfbnN1UXNNb0txOTF1cFZyZnRVY0VMVFpfU0hvQkdlSWowdWZ3dVM5My1KN2FkM3NYMlE5MUhZdnoxa1B5QUptR3FDazNmZGQtVDhtM2tDSERQamMxN3JJTG9yTWpYLXl1bnY2aFl0QlBhc29YYXlKcXVKYmJCMnFkODVDUVprLWszQUpQSk5lYnJ6R0xTREFYOUhj?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNW9KSkswQWhsV0puVDNKNHh3LVNKT3NSTm5ucjk3SkFldU9xdi1CQUVvX2s5YVQzaWFDckxjY2RLVUhpcGd6MGtremc4R0pVVmR5QWxOXzh2SmNJOXNsTHF6dk85ZzdTd1NBMzZ1RmhLeTY0YjB4eWJndGt2OFFhNkdoa2pJeEh6TGs4QTc3ZkNNTTdnZDBSTHlIOGc3RkU?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVU1tU3NucVJGMkJQSE52Y0pwSU92LXRNdmxrbGZPWTA4QkgzdUs2WGw1YS02elhiaFFPSEc1TDc2eGxhaTJpR2lLOWtURDl4aVMtdXJZQkFLYVp4ODYxTTA5R29rMy1KUTVCcUlCWkRWbEktZFEwcjFERlJVeXQ2T2s2d0NMdWxuNFNlUHVOMFFQODFKNjJlWGJnblhpN0t5aVFNOGFJZThuQQ?oc=5"
+   ],
+   "busca": "prazo para cancelamento das opcoes pelo simples nacional e pelo regime regular do ibs e da cbs termina em 20 de dezembro — receita federal  ibs cbs prazo simples nacional taxa das blusinhas: prazo para relatorio da fazenda vence sem divulgacao lei previa avaliacao das remessas internacionais ate 10 de dezembro. a falta do relatorio nao altera o imposto de importacao nem o icms . leia mais em… nova regra prazo icms sc adia icms de empresas atingidas por desastres climaticos foto: aldward castillo / unsplash · licenca unsplash decreto permite prorrogar o imposto ate julho de 2027, mas exige comunicacao previa a fazenda e laudo que comprove os prejuizos. leia mais em… nova regra prazo icms legislacao estadual sc divulga indices municipais do ibs para 2027 portaria publica indices de participacao dos municipios catarinenses na arrecadacao do ibs . leia mais em https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/ nova regra ibs legislacao estadual governo de rondonia prorroga prazo de adesao ao refaz icms ate 29 de dezembro  prazo icms simples nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro  prazo nf-e/nfs-e simples nacional convenio icms 157 prorroga regra para beneficios ate 2028  nova regra prazo icms sc define destino do saldo de icms no fechamento de empresas lei 20.140/2026 determina estorno de creditos do estoque e cancelamento de saldo credor residual no encerramento de estabelecimentos. leia mais em https://www.contabeis.com.br/noticias/81861/sc-define-destino-do-saldo-de-icms-no-fechamento-de-empresas/ nova regra icms icms: prazo para adesao ao acordo paulista termina nesta sexta-feira  prazo icms video: setor de reciclagem: incentivo fiscal permanente esta mais perto de virar lei o incentivo fiscal a industria da reciclagem deve se tornar permanente. foi o que decidiram os senadores, nesta terca (15), ao aprovar o pl 1.361/2025. para entrar em vigor, a medida ainda precisa da sancao presidencial. nova regra beneficio fiscal alckmin sanciona lei que institui imposto para big techs  nova regra imposto seletivo ibs/cbs: indice provisorio pode exigir ajuste em ate 30 dias ato preve documento fiscal de ajuste quando o ipca oficial difere do indice provisorio usado no ibs e na cbs . prazo conta da divulgacao pelo ibge. leia mais em… ibs cbs prazo nf-e/nfs-e dere: retorno do fechamento mensal passa por ajuste temporario receita federal e cgibs retiram temporariamente os totalizadores do retorno d-9199, mas mantem o prazo de entrega dos eventos de novembro ate 15 de dezembro. leia mais em… ibs prazo lei que taxa big techs e aumenta tributacao de bancos e sancionada  nova regra imposto seletivo escola estadual e reconhecida por mobilizacao de mais de 700 cadastros na nota fiscal goiana  nf-e/nfs-e ce: projeto facilita reconhecimento de diplomas estrangeiros de pos-graduacao a comissao de educacao do senado (ce) aprovou nesta quarta-feira (16) um projeto de lei que simplifica o processo de reconhecimento, no brasil, de diplomas de mestrado e doutorado obtidos em instituicoes de excelencia no exterior. o projeto (pl 6.156/2026) e… nova regra internacional imposto seletivo entra em vigor em 2027; veja as aliquotas  imposto seletivo resolucao sefaz nº 930 de 10 de dezembro de 2026  legislacao estadual aprovado projeto que ratifica competencias da advocacia do senado o senado aprovou nesta terca-feira (15) um projeto de resolucao que ratifica atos administrativos editados pela comissao diretora e pela presidencia da casa entre 2024 e 2026. a proposta tambem consolida as atribuicoes da advocacia do senado federal, orgao… nova regra santa catarina condiciona prorrogacao de beneficios fiscais a avaliacao previa e altera regras do icms  prazo icms omissao de pagamento de r$ 81,6 milhoes em icms leva forca-tarefa a deflagrar operacao na bahia  icms governo de sc atende pedido da abrasel e prorroga beneficio de icms para bares e restaurantes ate 2031  prazo icms sc cria campos na gia-st para creditos de icms indevidos  icms obrigacao acessoria confaz publica cinco protocolos de icms que tiram sao paulo de acordos sobre racoes e tintas e revogam tres sobre racoes  icms governo de santa catarina concede credito de icms a fabricantes de cerveja e chope  icms"
+  },
+  {
    "data": "2026-12-15",
    "gerado_em": "2026-12-15T04:46-03:00",
    "n_itens": 24,
