@@ -1,6 +1,233 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-17",
+   "gerado_em": "2026-12-17T13:32-03:00",
+   "n_itens": 18,
+   "n_alto": 5,
+   "itens": [
+    {
+     "titulo": "SC muda regras para benefícios e créditos de ICMS",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "Nova regra",
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Publicada nova versão 3.2.5 do Guia Prático da EFD ICMS IPI",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "ICMS",
+      "IPI",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Sefaz alerta emissores de NF-e para campos de IBS e CBS",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "ES",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária",
+      "Prazo"
+     ]
+    },
+    {
+     "titulo": "Lei garante Imposto Seletivo zero a partir de fevereiro de 2027, mas não prorroga isenção de IPI para carro PcD",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Imposto Seletivo",
+      "Prazo",
+      "IPI",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Nota Fiscal Goiana sorteia R$ 1,7 milhão em prêmios nesta quinta-feira (17/12) – Secretaria da Economia",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Sefaz-PE divulga os primeiros coeficientes provisórios da cota-parte municipal do IBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "PE",
+     "tags": [
+      "IBS"
+     ]
+    },
+    {
+     "titulo": "Nova lei regulamenta Imposto Seletivo sobre veículos com diferenças conforme motorização, eficiência e fabricação; veja o que muda para ônibus e caminhões",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Jurídico Informa: Minas Gerais automatiza concessão de regime especial relativo ao prazo de recolhimento do ICMS-ST",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "Substituição Tributária",
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Senado aprova isenção de IBS e CBS para catadores de recicláveis",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Reforma tributária muda regras de IBS e CBS para pequeno e médio produtor rural a partir de 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Entidades do tabaco pedem revisão do Imposto Seletivo - Jornal",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Refinaria da Amazônia recolhe R$ 1,2 bi em ICMS no Amazonas no ano",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "AM",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Paraná disponibiliza sistema para emissão da Nota Fiscal Eletrônica de Bens Imóveis",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "PR",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários; governo é contra",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Partilha do ICMS 2027: Cariacica supera Vitória",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "ES",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "ÍNDICE DEFINITIVO PARA 2027: Cariacica confirma crescimento econômico e social, ultrapassa Vitória e chega em 2º lugar na arrecadação e distribuição do ICMS",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "ES",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Senado aprova diferimento do IBS e da CBS na venda de produção agropecuária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Benefício fiscal"
+     ],
+     "relacionada": true
+    }
+   ],
+   "links": [
+    "https://www.contabeis.com.br/noticias/81867/sc-muda-regras-para-beneficios-e-creditos-de-icms/",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjZaeUVnTGlDeVlvZG95dlRHQ1JpZHMyclV6RUwyQ2lveWdhalpWejF2akxzSldKN0lwZHB1SDk3S3pnMWFjZTVZcWtvbVo0bXhxZUlDMDR6WDVia254LXA3MkJDR0pWelFvYkxFWnhtSlJ3OTRfZjdKaENZVUxUemRQMk5MdlJZN1dqN0JxemhfWUpmblBoNVhzRnJBZFnSAaQBQVVfeXFMTXcySUVyY1J1M1VPSklwbHBpR0RoOG1IVzZYLWxOR2todjU3M3prZllhV0JjVVF4NWVKWVhuSUt1ck9taFFZNi03dmRTOVNCdU5QMVlIeV9naDRpclVMQUhBS05EYnVkb0VneGt3NHRaN0tRZFBpaE5OdTVyWExERVFaSVg1Tk03TlB1XzIzRDNQNWRhT2hpSmVLYmpUNGtmY3RJOTY?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xX2lIeENZLTIwejBlTnJUNzI1OEhRdHBvV241WmxNT2xyV19nT1N0eFFocmhaSUZycWRta21MalBxejBXczRvaEhNTFdSck1jdWQwZEFLYVpOaThpdFRmTkJlZWN0LXEwajcyaVp3?oc=5",
+    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTEZTOGFTN3hCQjJrN1FmM1pMZjR2V3Fma29nMVl0ZE9kckx6dnVxN1pZLTNrdkVjUUF5NWNSTmVDVUFCMUplQlJKcVlESXZoLXYxczFKWjJuLTJOSW14TFhYQmlrUml2NkxhOWFMVzIxVDZTZl9zbGxNbVpZekRkRnBOWHhINUlUR2Izb2VfTThRU1JqaEtkd29CWURhZXd3TDlIOExVVG1DSFpCX2V5a1NQR0ppc3BVZWs1dldZaWlsbEZReVh0RmJ0MDZSdWZfTFpQaEQtWmUtT3gxWWVMeFdaYUstUnRnenk1TFJwMGQzYW5nV3lxMEF6QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObVN1c2F5Z1dqYkpUcUIyRmFzcEl4WWpZZmpsZXFmaTcydVdJVXQ1LVJ6dG5qRzY5eUtYckp0b1NvZUhyQmVRaGEtNnB5QkJWdHFjQVNsQlA1cmt1SVF4YWtFbDVzaXByeHpHX3dIWmtVLWFmeDlFT2FzZThiUDR5MnJCMUZFN0JQYjNnX2hiMVRkUzBkNC1fMklwXzdvRkhGR2VDQk1pdkhMU3ozbVV3NjlIU3hUUjVrZnFsM0hfU05GQnhwNVZxMzA5YlpvWHZNREE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZGIxTnhyaTZkRUZDWXB0dVExSVdBWnpTNV9HZGhZSUNNNU9wSG5GczhiRjZCdkQ1ZHZGQXVianc1Qy1pZHJzVXBSZHRZQVdmNWJSYWJ0THNlM29pM19QUTVCdUktTXFWTkEtRjhaZHVpUXNpUkMweENGbmhPZHVjUFJNVk1qcjd4Z1NhaGVJbUkwTkxEQnNnNGdkYUJLWjNBckU3T21kNFg?oc=5",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUjNla3ZaNjViejVST05VTldvQTMxb0pkZjZEUDdUUGNuLU1ST2VMMTZScklNOC1pbm52WlRZb0ZsSVRBV0VycWE2OEMtZWg4N28wTC1xUWE1eTVCczMyZ3Y2aEZTdlhUWThHVGdnUEdKWFJESkNuQWI4NU9CeXU2TUtWeWxka0l0WlVGZmdmWWJ1WEZXcWQxSDVNblVEYVl2ckY0bmpVLXM5WHgtMElwRFVpcHBaTUxyV2QwSGJsNXgxamItUlM1bEJLUmlYU1JIUlJLcVNTeEJfeUhpWkRPZ3BIdw?oc=5",
+    "https://news.google.com/rss/articles/CBMipAJBVV95cUxOb0JlMVo4Y3ZKSjRTLURmMEh6MVhwbjA0RW5HQVlBV0JNVmE0YkRXRnNBWU1UZC1SbUdURTNIZGFpbDItbE90VkM5TDdJV2trVlR5bzVmRWgwS3hWcU1jNjhmdjN2NmYtS0oxSlo4ZXYyNUpFVWdiU0xoYkxqakRKT1JvRnUyRjI0MFFHakNvd2Y5cVlyeGw5S2haVThVSkdoNzlzLWhlTGZrRWNsRS1lb0ZMcDJORnI0RlI1VWVzOUNFekMxQUx4RHpDYlU0TDRoTnc0aHk2WGVzc2NHTVh0WTJxNWRCdWZwSHk5UlVTSWhXQWVCMU5qbFJEZGFRVnE3SzNRUC1MUnJVaVVHa2c0SVNoX1NJMWJIWk9WNFBQLWpwOVZv0gGqAkFVX3lxTE8tWGhXQVNJNnI5QlA3em5hNHR1V05BdEw4THVBSjhBc21CcVJKdnlkMElBaGFMWm1ESnpvenVZbTd3aEVMcnhjR0NfZWJSd2N2TVlIblFGaVd2cVZnZzFzaGhHSlF2UHQybGd6UDBlMHFmbFI5VDMzU0RzbV9RS2FEZmVFOUZEd2V2dHcwSExvSDZXYVo0cFl1VW9TNnljU1ZELVByZmR1a1hJTDRKRmFqRm5Ic1hTdkhGVmpCTDhYYXlLX1VxTGtvYUFVenFQVm9nMm4tbEgwZ25ja3ZpNW1FNExYdGE1Z1duWlNpSUlQbU9xYW1wa1kxci11czhVaVgyMExtNk9ueGlMeU1GalVsWmJpa29IQ1FsTUNvN0pta0lnQlY3SXJSWHc?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaU1NbnI1anBMd0xia0dvRXZtTEV6ZEdwbnlick1zcmZMNGxVUjBZclNQUE5lbG5pdXY1SVdJM2J5UUM0dWJvSUtjTkw5ajVLNVkxcGdiZXVHS0VienRuemZyM0I3OGE3Y0pUTnZydURVNWZRaTBkTGxBZkh3bGdFYVZYRFpkNjJBNGFkREp5TWxuZ0xJNmFRZWxzTGxibE82bDRLSlVENDRjbG9nSVhBekJTUlRSb0Z0R0RRTnRMWFVlZkVGaFpyazBWc1BDcmppaXRBeDVzX29IU1lJc0l3eWZ1Nm0xT2s?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWVzeTNXc1FlLWZwZkVaNzA2SEtpMmxJMnJieFAza0piMS1IcEZfWk5PLU9yUEtNaWF3ek9ZbkZkQ3RaTjFkZTQyZmJuZnRNeVlaTjZGYTA5dUpPU3NpaTN6akhRUnh2RjJ3ejBGVHNhNW1uUHF5TTlCSENQOTB4c3hvVl9aT3pLTE5oXzRxSlpzbGtTdDFFbG1WUkcwZ1Z4R0VoLUc5blk2bVpGbE5mRFpiQ0RKYUU?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanhLaGJWYnNQVE1xU3NkSnRNMTBYU1R4eU9ZVGk4d2tFWXdlVG1nLUQ0OXhOT0dmTlV2bDVNeGJUdVoyYl9LM09iR3M3dENFbnBRZVJoY01fTmkwSjlpY3FnQ2ttM0o1YjlxMHV1OE03S2Z5c080SS05RkxjeWJhazhRb1BZMEZLdU1mbklFR3VVWHJWQmhwS2EwaFJEd0k?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZnl4RkVieUpGYXB6Q2FZcDFLX1BYQVU5T1BqN3AybjFNcjZHZHF3dmFMVUQ0dXBHVGR4c010S2VMOVI5Mkh0ZU1JTXowWk9xOFJDSmgtdUFSaVR0c0k5aWlQWXAzbUhDTHM5UnI2TVBDWWJOdzgydjY1Tzk1N2M2b2ttYmpuYVFRT1EzVWN1M2NxOXZjQ3liZlluMy1uQnA3cFotSUxwUUdLTmdSNDRrdzR5Y3VKdnNtTmpnT2lob3VXMW9lTjRJRWpmTFRrVUNNN1ZiTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUFdjRUdtWkYxZEZzLVNEY3g5OU02WjZSV1lIdW9IbW0yd3o1cFRRcWdpZXpNb3g0dVFOcmJheUt4cERpVHRpMGUzT0h3Yy10czFIYzAzRVJaS0tGYXotYlpqYUNqSEZZODdXbWtTZXBGMm94Rm5OengzbzJVbWN6U3k4ZnZhRXBXOGxXd3NRRXg3SV81Tk51WVk2UnlEanNfdXVz?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeWR1X205WFVpMUd3SWJua090c1kwbVd5R29OLVd6UE4wVGxxMVRDeC1XbGZ1Rk8xQ0MwekRGeTdpQ2w3SXhqSkp6V3FDVHJEUUJUaWo5N3Z2RElYRlotd29qQVpMUGEwbkRMY1pSbjdVeFdlY2UydVhmZUxaRnNTV3p1LVg5RlJKWmRqSmkyS3ZMal9aWTJfa01la3UzYU5SUFVxWU40N1hET280UEw1dlVadzQyaHNYNWZpc3ZBYTFscW4xT1JuS0dDUDhacEwtV0JR?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbENhSjR2YlU0RXJRTDVnX1U5Zlg3cnBORW1MVHNNT0I4MG05VkVuMFp2QUZZQktaQ1EyWllJcnFQdS1OX1ptQS03d1BEV0kwMUxEVndYc2tVek1QcHRHZTlGMEVYYUhGYlQtMWtZTDYwVUlrc0hxcUY2MS1LTGJfMFpJamZCVFAxdlZHbUloWmlPLTE2djB1Vk1SaW9QNEk?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkxON21HS1VHR1Vjc1N6OUFiWGsza3k3bWF3Ql9VeWh0MEcyNHhXWnRxU292YWFmWW1POE5PVFdvMWlieVJqdnVqT0lHM3NLWks5UWVBZUpWOVZObS1YRmNvZWhaNVZxT0NwaW4tbGk5ZS1UcFVLZHlCMmpRSU95Vi1XeHNMLXU2dTZjb1hXOGMxa3IxeUlmZEhxcDgzc0lLSWxqRHNEMWo3T3R0Vy13NHhOMng1OE9rZWpZSHdR?oc=5",
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbXY1RkVoWFE4c3MzZGRISjQyM21rZFY5TldwSFhkYzhXWVgxZVJlZGhTRURDTGd4Q3lQZlMzLVJwRFhOTzE2Z1F0OWxxQkJDZE80S2NJZ25ZX3pfdk5uV3pvS28zVFVZdlFyZ0ktaGYwZkdNbGY3YWNycG1IdndFVGMyZlVlUkpvMmE1U0FrOVRhYlg5UHdVaFZYUGRRSEZJVmRyelh2OGJGVWdHMmJWWi1sWURtTmV2ZTZTaTB4cnlpUl9fc2x6cHB6U0NOZFNydkp3MjdZT2dmQTNsN1hiV2JuWlNORVhodXJFRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZNmxkbC0zQXJNNlZrRnN0NjVPOTZtT2lwcnlCVUlYSTY5ZU0yLVRhZk5MZDhMRjRKbDZMQVFTeGlhMHlMLXJPOWFsb2N6Vk5Ga0d4TG9JWFJ2M2RPRjFjTmVFVWgwNGI1TGVF?oc=5",
+    "https://news.google.com/rss/articles/CBMingJBVV95cUxPNWVzSFlVT0x6QWhWcEZJbVBMVnNZSDN6eXJsdTBsUk9OTkdJWTVqZTZIQXBHbDdiV3lqSG1VVk85VmtXMTZpdTZhRUxHZTQzZDZQZGhxUURzTlJ5bkZfRUdSZWtuR2RSWGNSTDBtZjRqRV9QSGt4STZBVUNNVU9vM2lGVW55bzJXaUdDRGUtN25QSm55Y1VLR1UzZVJtRjVMaFVLZVRWSmtheEFHUW1NN1U2UVljTUh2NDktNGtkWVRiYkFQaEhPUTVTVy1PNVFXN2ZjYUJIQzBBY09UX0dmVDYxak1ZOWt1bHpyNWdIYXZuZ2h2U0k5Umk5ODdvMTRueWtnSUljVTBiM0laTlVBdlZlTUdBeHB0RDdkUjBB?oc=5"
+   ],
+   "busca": "sc muda regras para beneficios e creditos de icms lei condiciona prorrogacao de incentivos fiscais e altera regras sobre estoque e subfaturamento no icms . leia mais em https://www.contabeis.com.br/noticias/81867/sc-muda-regras-para-beneficios-e-creditos-de-icms/ nova regra prazo icms publicada nova versao 3.2.5 do guia pratico da efd icms ipi  nova regra icms ipi obrigacao acessoria sefaz alerta emissores de nf-e para campos de ibs e cbs  ibs cbs nf-e/nfs-e receita federal e comite gestor ampliam prazo para pagar cbs e ibs de janeiro a outubro de 2027  ibs cbs reforma tributaria prazo lei garante imposto seletivo zero a partir de fevereiro de 2027, mas nao prorroga isencao de ipi para carro pcd  nova regra imposto seletivo prazo ipi beneficio fiscal nota fiscal goiana sorteia r$ 1,7 milhao em premios nesta quinta-feira (17/12) – secretaria da economia  nf-e/nfs-e sefaz-pe divulga os primeiros coeficientes provisorios da cota-parte municipal do ibs  ibs nova lei regulamenta imposto seletivo sobre veiculos com diferencas conforme motorizacao, eficiencia e fabricacao; veja o que muda para onibus e caminhoes  nova regra imposto seletivo juridico informa: minas gerais automatiza concessao de regime especial relativo ao prazo de recolhimento do icms-st  substituicao tributaria prazo icms senado aprova isencao de ibs e cbs para catadores de reciclaveis  ibs cbs beneficio fiscal reforma tributaria muda regras de ibs e cbs para pequeno e medio produtor rural a partir de 2027  ibs cbs reforma tributaria entidades do tabaco pedem revisao do imposto seletivo - jornal  imposto seletivo projeto permite que produtor rural adie ibs e cbs na venda de produtos in natura  ibs cbs refinaria da amazonia recolhe r$ 1,2 bi em icms no amazonas no ano  icms parana disponibiliza sistema para emissao da nota fiscal eletronica de bens imoveis  nf-e/nfs-e senado aprova projeto que adia cobranca de ibs e cbs sobre produtos agropecuarios; governo e contra  ibs cbs partilha do icms 2027: cariacica supera vitoria  icms indice definitivo para 2027: cariacica confirma crescimento economico e social, ultrapassa vitoria e chega em 2º lugar na arrecadacao e distribuicao do icms  icms"
+  },
+  {
    "data": "2026-12-16",
    "gerado_em": "2026-12-16T16:59-03:00",
    "n_itens": 25,
