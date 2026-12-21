@@ -1,0 +1,338 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boletim Diário Fiscal e Contábil — 21/12/2026</title>
+<link rel="icon" href="../logo-icone.png"><style>
+@page { size: A4; margin: 16mm 14mm 18mm 14mm;
+  @bottom-left { content: "Grupo Dicon · Departamento Fiscal e Tributário — uso interno"; font-size: 8pt; color: #6B7099; font-family: Inter, "DejaVu Sans", Arial, sans-serif; }
+  @bottom-right { content: "Página " counter(page) " de " counter(pages); font-size: 8pt; color: #6B7099; font-family: Inter, "DejaVu Sans", Arial, sans-serif; } }
+:root { --navy:#121854; --blue:#2737CF; --texto:#1B2050; --suave:#5B6290; --linha:#DDE1F2; --fundo:#F3F5FC; }
+* { box-sizing: border-box; }
+body { font-family: Inter, "Segoe UI", "DejaVu Sans", Arial, sans-serif; color: var(--texto); margin: 0; background: var(--fundo); font-size: 10.5pt; line-height: 1.45; }
+.folha { max-width: 920px; margin: 0 auto; background: #fff; }
+.capa { background: linear-gradient(120deg, #121854 0%, #1d2a9e 60%, #2737CF 100%); color: #fff; padding: 26px 30px 22px; }
+.capa-top { display: flex; align-items: center; gap: 18px; }
+.capa .logo { background: #fff; border-radius: 10px; padding: 6px 12px; height: 54px; display: flex; align-items: center; }
+.capa .logo img { height: 42px; }
+.capa h1 { font-size: 21pt; margin: 18px 0 4px; letter-spacing: -0.3px; line-height: 1.15; }
+.capa .sub { color: #C9CFFF; font-size: 10pt; }
+.capa .depto { margin-left: auto; text-align: right; font-size: 9pt; color: #C9CFFF; letter-spacing: .08em; text-transform: uppercase; }
+.numeros { display: flex; gap: 10px; margin-top: 16px; }
+.numeros div { flex: 1; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); border-radius: 10px; padding: 8px 10px; }
+.numeros b { display: block; font-size: 17pt; }
+.numeros span { font-size: 8.5pt; color: #DCE0FF; }
+main { padding: 22px 30px 26px; }
+h2 { color: var(--navy); font-size: 13.5pt; border-bottom: 3px solid var(--blue); padding-bottom: 5px; margin: 26px 0 12px; page-break-after: avoid; }
+h2 .ic { display: inline-block; background: var(--blue); color: #fff; border-radius: 6px; padding: 0 8px; margin-right: 8px; font-size: 11pt; }
+.destaque { display: flex; gap: 10px; padding: 9px 0; border-bottom: 1px dashed var(--linha); page-break-inside: avoid; }
+.prio { background: var(--cor); color: #fff; font-weight: 700; font-size: 7.5pt; padding: 2px 7px; border-radius: 4px; white-space: nowrap; align-self: flex-start; letter-spacing: .03em; }
+.destaque b a { color: var(--navy); text-decoration: none; }
+.destaque small { display: block; color: var(--suave); font-size: 8.5pt; margin-top: 2px; }
+.cat { margin-top: 18px; color: var(--blue); font-size: 11.5pt; text-transform: uppercase; letter-spacing: .05em; font-weight: 700; page-break-after: avoid; }
+.sem { color: var(--suave); font-style: italic; margin: 4px 0 8px; }
+.item { border: 1px solid var(--linha); border-left: 5px solid var(--cor); border-radius: 8px; padding: 10px 14px; margin: 8px 0 12px; page-break-inside: avoid; }
+.item-top { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 8pt; }
+.item .status { border: 1px solid var(--linha); color: var(--suave); padding: 1px 7px; border-radius: 4px; font-weight: 700; }
+.item .fonte { font-weight: 700; color: var(--suave); }
+.item .quando { margin-left: auto; color: var(--suave); }
+.item h3 { font-size: 11.5pt; margin: 7px 0 5px; color: var(--navy); line-height: 1.3; }
+.num { display: inline-block; min-width: 22px; height: 22px; line-height: 22px; text-align: center; background: var(--navy); color: #fff; border-radius: 50%; font-size: 9pt; margin-right: 8px; }
+.resumo { margin: 0 0 6px; color: #343a6b; }
+.porque { background: #EEF1FF; border: 1px solid #D5DBFF; border-radius: 6px; padding: 6px 9px; font-size: 9.5pt; }
+.porque b { color: var(--blue); }
+.vig { margin-top: 6px; font-size: 9.3pt; color: #8E2A1F; }
+.rel { margin-top: 6px; font-size: 8.8pt; color: var(--suave); }
+.rel ul { margin: 2px 0 0 16px; padding: 0; } .rel li { margin: 1px 0; } .rel a { color: var(--texto); }
+.rodape-item { display: flex; gap: 10px; align-items: center; justify-content: space-between; margin-top: 7px; }
+.rodape-item a { color: var(--blue); font-weight: 700; font-size: 9pt; white-space: nowrap; }
+.chips span { display: inline-block; font-size: 8pt; background: var(--fundo); border: 1px solid var(--linha); border-radius: 12px; padding: 1px 8px; margin: 2px 3px 0 0; }
+.fixo { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--linha); page-break-inside: avoid; }
+.fixo .caixa { min-width: 86px; text-align: center; border: 1px solid var(--linha); border-radius: 8px; padding: 6px; align-self: flex-start; }
+.fixo .caixa b { display: block; font-size: 15pt; color: var(--blue); }
+.fixo .caixa small { display: block; font-size: 7.5pt; color: var(--suave); text-transform: uppercase; }
+.fixo h4 { margin: 0 0 3px; color: var(--navy); font-size: 10.5pt; }
+.fixo p { margin: 0 0 3px; font-size: 9.5pt; }
+.fixo .oq { color: #343a6b; }
+.fixo a { color: var(--blue); font-weight: 700; font-size: 9pt; }
+table.cal { width: 100%; border-collapse: collapse; font-size: 9pt; }
+table.cal th { background: var(--navy); color: #fff; text-align: left; padding: 6px; }
+table.cal td { border-bottom: 1px solid var(--linha); padding: 6px; vertical-align: top; }
+table.cal tr { page-break-inside: avoid; }
+table.cal a { color: var(--blue); }
+.dias { font-weight: 700; color: var(--blue); white-space: nowrap; }
+.tabela-rolagem { overflow-x: auto; }
+.aviso-final { margin-top: 22px; font-size: 8.5pt; color: var(--suave); border-top: 1px solid var(--linha); padding-top: 10px; }
+.nav { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 30px; background: #fff; border-bottom: 1px solid var(--linha); position: sticky; top: 0; z-index: 5; }
+.nav a { text-decoration: none; font-weight: 700; font-size: 10pt; color: var(--navy); border: 1px solid var(--linha); border-radius: 8px; padding: 6px 12px; }
+.nav a.prim { background: var(--blue); color: #fff; border-color: var(--blue); }
+.nav .esp { flex: 1; }
+.item, .fixo, .porque, .destaque { overflow-wrap: anywhere; }
+@media screen { body { padding: 0 0 30px; } .folha { box-shadow: 0 10px 40px rgba(18,24,84,.12); } }
+@media (max-width: 640px) { .numeros, .capa-top { flex-direction: column; } .capa .depto { margin-left: 0; text-align: left; } main, .capa, .nav { padding-left: 16px; padding-right: 16px; } .capa h1 { font-size: 18pt; } .nav .esp { display: none; } .rodape-item { flex-direction: column; align-items: flex-start; } }
+@media print { .nav { display: none; } body { background: #fff; } .folha { box-shadow: none; } }
+</style></head><body>
+<div class="nav"><a href="../index.html">◉ Radar Tributário</a><a href="index.html">☰ Todas as edições</a><a href="2026-12-18.html">← Edição anterior</a><span class="esp"></span><a class="prim" href="2026-12-21.pdf">⬇ PDF</a><a href="2026-12-21.docx">⬇ Word</a></div><div class="folha">
+<header class="capa"><div class="capa-top"><div class="logo"><img src="../logo.png" alt="Grupo Dicon"></div>
+<div class="depto">Departamento Fiscal e Tributário<br>Grupo Dicon</div></div>
+<h1>Boletim Diário Fiscal e Contábil</h1>
+<div class="sub">Segunda-feira, 21 de dezembro de 2026 · período: 18/12/2026 a 21/12/2026</div>
+<div class="numeros"><div><b>25</b><span>atualizações</span></div><div><b>4</b><span>alto impacto</span></div>
+<div><b>1</b><span>fixados / vigências</span></div><div><b>1</b><span>datas no calendário</span></div></div></header>
+<main>
+<h2><span class="ic">★</span>Destaques do dia</h2>
+<article class="item" id="item-1" style="--cor:#D7263D">
+  <div class="item-top"><span class="prio">ALTO IMPACTO</span><span class="status">Estadual · GO</span>
+    <span class="fonte">SEFAZ-GO (+1 veículo)</span><span class="quando">19/12/2026</span></div>
+  <h3><span class="num">1</span>Publicada lei que regulamenta critérios de distribuição do IBS previstos na Reforma Tributária</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Nova regra</span><span>IBS</span><span>Reforma Tributária</span></div><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEluN3dpbG1XSGViZkZkaHJOS19DdTgzQ1h1dVRhazduVzZiREtkVmJ6ZVJ0bmtuLUpjeHkxak83eGJzTE0ydkw1X0Voalk2YzZWNVlKdE9CdEM2enpkWlNoWkNHaHA4bWUzY1JwOUk2Nk1qV0ZfUG9uZ2U0OHJmamlHZ1RobEc1ZS1wTkVERVl4V0hyVG9lX2g5eTd6SmRuejdxMThHRVdiTzRnTGpvTGVyUmQ0S0lrT3R0TS01a1FzaWs?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-2" style="--cor:#D7263D">
+  <div class="item-top"><span class="prio">ALTO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Portal Contábeis (+4 veículos)</span><span class="quando">21/12/2026</span></div>
+  <h3><span class="num">2</span>Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março</h3>
+  <p class="resumo">Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em…</p>
+  <div class="porque"><b>Por que importa:</b> Define quanto será cobrado do novo tributo. Afeta preço, margem e a simulação de carga dos clientes.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Alíquota</span><span>IBS</span><span>CBS</span><span>Imposto Seletivo</span></div><a href="https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-3" style="--cor:#D7263D">
+  <div class="item-top"><span class="prio">ALTO IMPACTO</span><span class="status">Estadual · SC</span>
+    <span class="fonte">atlaspublico.com.br</span><span class="quando">19/12/2026</span></div>
+  <h3><span class="num">3</span>Lei de SC prorroga créditos presumidos de ICMS e anistia créditos tributários de fatos até 2025</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Nova regra</span><span>Prazo</span><span>ICMS</span></div><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTFmNHk4S3ctVkJiTTQ0dFdxeVYtdWZ4ZzM2dEVLdk9DRkZHeTFKcFVFOFdXdG9DRFczN3ZvUUI2dDN6aEdQcHJ2UXl5NjVQS1RucnFZOW5kU2NTY29pQzgxSFZuTUlvcUZHNWl3X25DMUd3aWxlXzhRVzQ3ZTFWYm90d1NwWFVhNVpiTVFBZlI1OEpuRGlVQVMxaThWX0Zqd3NuU3M5Ylp0bmNGQzZSdQ?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-4" style="--cor:#D7263D">
+  <div class="item-top"><span class="prio">ALTO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Jornal Contábil (+4 veículos)</span><span class="quando">20/12/2026</span></div>
+  <h3><span class="num">4</span>Simples Nacional: empresas têm até domingo para cancelar opção para 2027</h3>
+  
+  
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Simples Nacional</span></div><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxObXFXVlgyRjduRFQxOTFiQ2o3ZXhJRUVzeDJ1TldDSGFhOV84N3J3Q1poLWtpWG5mN2NZaENlRVZQZVNkMXBSSzFGcHp1MzRiMUp0dlhJNW5xQmljc3laM1Btcmp1TTRQTFRVNnNJU1hqXzRCRWhjTFJuSTJxcFBNWHFNOFUwdkhVcWQ1eTVzTUZIckstX2tZMkVpVThCMlVVTkdJdldxVmtKUm5DU2ZxYjFlWHI?oc=5">Ler na fonte ↗</a></div>
+</article>
+<h2><span class="ic">📌</span>Fixados pela equipe e atos que entram em vigor em breve</h2><div class="fixo"><div class="caixa"><b>42</b><small>dias p/ vigorar</small></div><div><h4>Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027</h4>
+<p>Publicada em 29/10/2026. Retira diversos produtos do regime de substituição tributária do ICMS em São Paulo, com efeitos a partir de 01/02/2027.</p><p class="oq"><b>O que observar:</b> A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).</p>
+<a href="https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx">Abrir o ato ↗</a></div></div>
+<h2><span class="ic">≡</span>Demais atualizações</h2><div class="cat">Reforma Tributária</div>
+<article class="item" id="item-5" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Revista ADEGA ·</span><span class="quando">18/12/2026</span></div>
+  <h3><span class="num">5</span>Lei do Imposto Seletivo sobre o vinho é sancionada</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Pode encarecer produtos específicos a partir de 2027. Veja se algum cliente é afetado.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Nova regra</span><span>Imposto Seletivo</span></div><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEFVeUZqNlVZNXVEemQ3NGIyTkE1LXM0dlZvcVZ3eDBiamdKWG0tanlCOUpNVmJiUnp6SlhFYWJnSmFtNmRQQWNubmpCS2RoMWZHckN5Nm9mQ2xUYk5kYTVfazdFYmdkV281d0k5WFBHMnRuSW5oekQwdVBzTEtWWVRPbE9yVFJ20gGOAUFVX3lxTFBKTHM3TVRLY3hQWFhLNVhmRzhJZ2tCeDBvUEp5UUYzbHVFNENvLUJFSGxwQ0JSUnlCZFJBUUwxbmQ2MnhwbEVEckd2NXRZc0dBT1lHOG0yUXFCT24yWkVRZzk4NVgtQl9TNU9TZGhOa29VdUlKVUdSVGRqbDV0LTd2WUs1NnhYZzlmcWstdWc?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-7" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Estadual · GO</span>
+    <span class="fonte">SEFAZ-GO</span><span class="quando">18/12/2026</span></div>
+  <h3><span class="num">7</span>TJ-GO acolhe tese da PGE-GO e mantém IBS e CBS na base de cálculo do ICMS – PGE</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>IBS</span><span>CBS</span><span>ICMS</span></div><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjYwdzZuazRHZ0lvOTBEU2oxNjRGQzNnV0NfVk5fZTBsZG56V21vWGx6clJPVFdjTDZKQ2taZUNPUEloRzg1R3NTTmNmNEFLU1RpcEN3RDIySnZPUE9SS1M5N0hRZWo0UzdyTkdXcjFlY2FRN1NIUURiX2JSQVlGY3J6bXN6MHkzRU1pZV80RWVqSEYwdWRIVmNjODg4YklsNXJySUJEUVJlaGdN?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-8" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">CRC/SP</span><span class="quando">19/12/2026</span></div>
+  <h3><span class="num">8</span>CRCSP acompanha de perto os desdobramentos da Reforma Tributária e defende a prorrogação dos prazos</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Reforma Tributária</span><span>Prazo</span></div><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FU0pOM1UwbjVUU01vX2dyeEdnYnZ3SUFSdlNja1FDdEtOcGVOdkI3YjRDQXU0MVZKZHhUZ0h0UnBDZTNmdG8zbXY0ZTc0TFVTSlNyLUpYcExLRndKdVZjZ3Rxc1JqUFU?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-10" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Municipal · SP</span>
+    <span class="fonte">JOTA Info</span><span class="quando">21/12/2026</span></div>
+  <h3><span class="num">10</span>Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>IBS</span><span>CBS</span><span>ISS</span></div><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHA4NEplTlBHejFjcm9QTTdRUDUzUkNpNU1VR1BlT2FkampZYndEUWMtaU9lZ0RqWS05bEp1MDR1LXdVN1pXejEzVDVSdW5JRHZNbHZuNnluMXhCeXFrZmNILUhnOTF4QU1rMGUxbjVYeXNvdUVEYW1Pc2tfZHc3dUF2b3BqWU5nVl9vQXhkRklFVXA5NmthNkpTc3pnVFlmNkxmeXpXM0ctSFJrMFhuUjMzUWNXdmt3R3daaS12N3d1YzhzYklkTVF2OUtEXzRtQ1E?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-11" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">LegisWeb</span><span class="quando">21/12/2026</span></div>
+  <h3><span class="num">11</span>Reforma Tributária: Novas Alterações na Lei Complementar Nº 214/2025</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Novidade da Reforma Tributária. Acompanhe para planejar a adaptação dos clientes.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Nova regra</span><span>Reforma Tributária</span></div><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqSGhMcUNpU0lGZkVDMkFEUUdWaEJkYS1FRlgzdW1Za0dhUzZlbzNvSzhIRFJHYWZqTWM5R1pyV3hrUDVzdkRBVUJURjNlcElMSVNqREY4dDY?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-12" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Migalhas (+2 veículos)</span><span class="quando">18/12/2026</span></div>
+  <h3><span class="num">12</span>Reforma tributária: Toffoli mantém cobrança de IBS e CBS em janeiro</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>IBS</span><span>CBS</span><span>Reforma Tributária</span></div><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDQyM0t2MTNzM29yWXpNVC1wNGMwZWhQNjBKT0s0U3FVcDZFZC02bGdwanpRbFd0RjhRcHY1ajhHNkZHQ2x0VVRWbm1STVRwbWpMQURxVzNCRnM0SnJuWFEzcEpzV2hOcWJrbkRWTXB1R19JVDJxYUJMbS1fQ05NZWVueTEyWS1seGRFeWR0dmpkb0x3NGtqNGJhaFpmUEI4Y052cW1adk5Ed2JCN3c?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-13" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Contadores.cnt.br</span><span class="quando">21/12/2026</span></div>
+  <h3><span class="num">13</span>Tabela do Imposto Seletivo para a nota fiscal lista 117 NCMs e alíquota de até 66,7%</h3>
+  
+  <div class="porque"><b>Por que importa:</b> O código do produto (NCM) mudou ou foi ajustado. Código errado gera imposto errado e nota rejeitada.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>NCM</span><span>Imposto Seletivo</span><span>NF-e/NFS-e</span></div><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZzV0STZOMGlxQlEyOENPaXRuSWJrR2gzV0c3YXNneDQtWHZJN19ueFVienNsaEZMWENGRDdKalN6NEtqSk02OWtfT3Y5Qy1aYzVTZDBvNHl4MGowOFFXZ21wTGNPSll0VVI2WjhESlk1R1RDQmZ4MF9EeUhvZjU0MUQ1eWwxU2ZiNHFCWlNkYUpOZUhXVjMtcG9YUG53YlJfc0VoT1draG9QdXpkaTZFUnFWNXZmbkNHN2pPRm5JQU5jd1QtTUs1RGJIaU9TaUJjY0Z1TFJQMkp3TDJOcWw4Mw?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-14" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Consultor Jurídico (+2 veículos)</span><span class="quando">18/12/2026</span></div>
+  <h3><span class="num">14</span>Empresas do Simples têm direito a crédito presumido de CBS sobre estoques</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Faz parte da Reforma Tributária: a CBS substitui PIS e Cofins a partir de 2027.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>CBS</span><span>Benefício fiscal</span></div><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHhPT21qUmZQQ29IR01zTjZTWHA1V0pRV0xxbU85bjM3MFdLUVlsbUlMZWYxMVZnWlE2YjBPZzBlTko5Ykw1LTFCS1g1SVd4WGp1QmlJckR1Rnh6a2FKeDFLWEx1Nkh2SEp1VnVFRU1PcXdHRXpQeUdYWjB2ajVzUzZQQlo3b3o2a0x0aFBIbmg5MFdfVDhPV2RUXzNDb0RtUlEyWHZ1NG4?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-15" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Portal Contábeis</span><span class="quando">18/12/2026</span></div>
+  <h3><span class="num">15</span>Drawback dispensa habilitação extra para IBS e CBS até 2027</h3>
+  <p class="resumo">Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/</p>
+  <div class="porque"><b>Por que importa:</b> Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>IBS</span><span>CBS</span><span>Reforma Tributária</span></div><a href="https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-16" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Consultor Jurídico</span><span class="quando">18/12/2026</span></div>
+  <h3><span class="num">16</span>Crédito presumido de CBS e IBS para produtor rural tem percentuais definidos</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>IBS</span><span>CBS</span><span>Benefício fiscal</span></div><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlVfMzJzTVJIZ1VfWGIwaUJ3QmdUQkNBbTZxWmR5NkdfMTlUckd5NU94M012djRQM1plZ2RPVDRkMDVsZ3Bid0xhQmxpQnRpQndZU003Wnc3Qk9SSy1NQ3ZBNGNMQTVtVFl2X3ljOGhVNHBXSXU5QnBSTXJ1amVSekdHbTd1SmVJdjZlMmFCN2QxbEV5dWVUNi1EUEN0TnFXNENEV3pZbW9qdFRtMVp1TDJRNlVraHQ2Unc?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-19" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">JOTA Info</span><span class="quando">19/12/2026</span></div>
+  <h3><span class="num">19</span>Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>IBS</span><span>CBS</span><span>ICMS</span></div><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxORWdqX3RNQ2owZkNwVGNqUFk0c2pNcTA4cDFVVmZmYlFVMmowYVcwNmM1YlZiZHdZR2NaMjBtWTNZQl9jM2RPY3RhbG5OSHF1TzhsaGtQR0RSa2RmYzl1bGZNVFZZaGdNaFZPMzhtdlJ4UmI3ZC04ME00dmZTRkczMTA0ZVFsTmhER2ttc1kxZ0NmWjFQeHFwVGFKeGFTbk9yQndOMUlhMEl1Ui1KQTRTYVA4cDg2U091cnZYUXpQNnlFLWtyYkFQQ0JHYmoycjdLRlpYLVM3Um9IRUE?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-21" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Agência Brasil (+1 veículo)</span><span class="quando">20/12/2026</span></div>
+  <h3><span class="num">21</span>Setor produtivo elogia adiamento da Reforma Tributária pelo governo</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Novidade da Reforma Tributária. Acompanhe para planejar a adaptação dos clientes.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Reforma Tributária</span><span>Obrigação acessória</span></div><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc?oc=5">Ler na fonte ↗</a></div>
+</article><div class="cat">Estadual</div>
+<article class="item" id="item-17" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Estadual · MG</span>
+    <span class="fonte">Migalhas</span><span class="quando">18/12/2026</span></div>
+  <h3><span class="num">17</span>ICMS-RECALI em MG: Ilegalidade do DIFAL antecipado no Simples Nacional</h3>
+  
+  
+  
+  
+  <div class="rodape-item"><div class="chips"><span>ICMS</span><span>Simples Nacional</span></div><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWhfNm0yOEExWGQySzYtT1ZKLVR2bDV5SjcyQkdZdHpTSXRkVGZ0TWZsZF9HbDlvaV9FVEF6MWZMbmk3aEI2NXpidm9tMGdhd2pHQ0ZMREE2R0IwdkZWc3hUMzQ2RTVleEpEVHFIeERxQjBBZk1KSzlOT1ZmWW8welN6dnV5YW9uWm5xV2RJQzlCZlZDLWwtREgyOE1qbnZPbENxclhMWTVZSExwTlNNeA?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-20" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Estadual · AM</span>
+    <span class="fonte">Portal Barcelos na NET</span><span class="quando">19/12/2026</span></div>
+  <h3><span class="num">20</span>Governo do Amazonas reduz ICMS para fabricantes de motos</h3>
+  
+  
+  
+  
+  <div class="rodape-item"><div class="chips"><span>ICMS</span></div><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxORUlLWkMtSWlscy1KWlpkYnJoQlpuRE1JS0VZQ2lUd2lxaHVEcVFlTHRLTE5nSkFvM3JSczVkOWVZUi1fMTY3VmJ2TEtmdF83X0pxUzJQS3UwdXdfUGZyUTBrSjF4QXBLTmFjazVIRWFFRHBUSnZfYldtMlRjYWY5WEZ0QXE4SU1zbTRTWHp4aw?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-22" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Estadual · AL</span>
+    <span class="fonte">SEFAZ-AL (+1 veículo)</span><span class="quando">20/12/2026</span></div>
+  <h3><span class="num">22</span>Nota Fiscal de Consumidor Eletrônica - NFC-e</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Pode exigir ajuste no sistema emissor de notas fiscais.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>NF-e/NFS-e</span></div><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbnZJYzl0THhvRGd6eFhlRGZVa2pld1ZZaldCci14TS1Gczl2VWY5OVJaVzQwbWJTd3ZfUkZ6T3NqOU9oajRCNXEycTRmR08zOVdqeW55R1ZfbWw0U1VPNTY4R2pGY3A5a2I2NGZtbjRGZVZONHdNRkViSUdHc01yZTJuOUVaWDh4V0dCSVMxNG5hODVYcmpOek1DRXRMbVFHY0tHSWNneUdSekZsRVEzQWJoZlhEQmd2QnI5RmhfMWV2U3BIZjZoUkhsN25XRW0xUUVwWGc0aC16OW9UZkE3Qg?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-24" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Estadual · GO</span>
+    <span class="fonte">atlaspublico.com.br (+1 veículo)</span><span class="quando">20/12/2026</span></div>
+  <h3><span class="num">24</span>Goiás adia ICMS na compra interestadual e importação de sistemas de armazenamento de energia em bateria</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Envolve declarações entregues ao fisco. Confira se muda algo na rotina.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>ICMS</span><span>Obrigação acessória</span></div><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPTGFqY3RTSWtfXzhOMk1vdjRPQVdRY3NYYjFpUDk4ejJMcHowbzZRTFlBcWpjWTJFcHpmT3V4RExMcHBQU1BFQUgyUHg1T0NQeXFidU1CQU4zNF9nOVdRSjB6QmNEYm5qRUZpeWNhTDZIcTk2T2tENF9vSE9JMnMtM2VDNTNIbTdqeFFBSUpZOTgzU1RlcWMyZ21Wdms5OHNpOEU3TEpZVEFaT1o5aEVV?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-25" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Estadual · ES</span>
+    <span class="fonte">ES Hoje</span><span class="quando">20/12/2026</span></div>
+  <h3><span class="num">25</span>Multas sobre ICMS terão novos limites no Espírito Santo</h3>
+  
+  
+  
+  
+  <div class="rodape-item"><div class="chips"><span>ICMS</span></div><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOQkZLZERkcVpHb0g2MHE5QVNOWmdNM2pZWHFMMnB4anNOMUZHcTNjakM2QThYZW4zQU8wTDN4ajRrRTRtOVJ5a3hsTDFBZDFMcDJzSEMyTlc1dkpyM1h4b215Z2ZPdkg5YVoySFhpWE14WmpKbDJXZFdtN2xvNU1FbVNGS2RfeDlpMGNUYm1wOVJSLUxQYUpNZ0dhdEE4NjlxT3MwNUJULVVmUnZYZHc?oc=5">Ler na fonte ↗</a></div>
+</article><div class="cat">Federal</div>
+<article class="item" id="item-6" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">Portal Contábeis</span><span class="quando">18/12/2026</span></div>
+  <h3><span class="num">6</span>Bets têm até 15 de fevereiro para obrigações finais</h3>
+  <p class="resumo">Foto: Niek Doup / Unsplash · Licença Unsplash Portaria estabelece prazo para operadoras cumprirem obrigações regulatórias, contábeis e fiscais. Leia mais em https://www.contabeis.com.br/noticias/81936/bets-tem-ate-15-de-fevereiro-para-obrigacoes-finais/</p>
+  <div class="porque"><b>Por que importa:</b> Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Prazo</span></div><a href="https://www.contabeis.com.br/noticias/81936/bets-tem-ate-15-de-fevereiro-para-obrigacoes-finais/">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-9" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal</span>
+    <span class="fonte">RNA - Unimos o País</span><span class="quando">19/12/2026</span></div>
+  <h3><span class="num">9</span>Facturação electrónica passa a ser obrigatória para contribuintes dos regimes geral e simplificado do IVA em Janeiro de 2027 - RNA</h3>
+  
+  <div class="porque"><b>Por que importa:</b> Surgiu uma entrega nova para o fisco. Verifique quais clientes são obrigados e a partir de quando.</div>
+  
+  
+  <div class="rodape-item"><div class="chips"><span>Nova obrigação</span></div><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNzhoal9kT0ZyYnEzMlV3S19qb3RsVzFMSHRmVllfTnItVGlaOHVPSHp4TTFDWW9RdXNNSV93UnE5bW9VNTFuUFVEYmZ4eEt3cTVjcktFRTE5OUZrUWFQblE1RGhtY0laX0tIOFRVT3ZKZi1jNm0wenBMWF9qZFpYS2xZSi1fdW0wb21wZmtmc1Nsak5kUlpHNl9XYTctR2N0dTVDUms1OVlSSVJHajREYWR6VGh1UHB0bU0xMVI0eFJDZUY0RzVFM1VHZG02TnhYUjNIOHRCWnF3dEh3amNFbEJiMTVCazc3RUZKcUd0Yw?oc=5">Ler na fonte ↗</a></div>
+</article>
+<article class="item" id="item-18" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Federal · SP</span>
+    <span class="fonte">Notícias Agrícolas (+2 veículos)</span><span class="quando">19/12/2026</span></div>
+  <h3><span class="num">18</span>Governo de SP vai renovar incentivos fiscais de ICMS para o agro paulista em 2027</h3>
+  
+  
+  
+  
+  <div class="rodape-item"><div class="chips"><span>ICMS</span><span>Agro</span></div><a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUmNCN2dXVjRFMGlPbXFhOGd5enExbkNkamR2d0hrZ1plV2Q5dkR2QWJtSEFZT1lPal96am1SUDZnUEowWldBUU5MZEVIZzhPQ21KOUtWUk9SX044NlJFZ01DVzU3R3lCemQxZFppS2hoRTYwejhRczdxZXZsc3poQ0dld2pVOTFjdjY5REhzWUJBSHdxT2VwV1ZDMlJJSUpDSFpkYlR1QmpCT3h4S2JCSE1UbG1BYVFRNUZlYkhHS3pjLVZxU2hCRkZKMlJ3aWRQdmZNRlFsbEV5dGhoWmtRckNfb0RHUdIB6wFBVV95cUxPQjR3ejRNRUM2WERMSk9fbEJFNmVnTVMweFVtWmNidDZmSngxTllwc3NBUUFoSVdzNnc2REdJb3JZTXpldWQ5Y1hGcXBZUDY1OU04cTNtSmctOHJhMXR2d2Ztd3FxQ0s2SHJ1V2RUOThybVJCUWhUb1lKSXhiX0NRREtXUHJ0NmtxWkppZkI0ZkJ6Z1RRcks5Q0NFM19HUXNYRUlUM0dvd0xrM3E3cnZ1X3pHWWhqQUJIREN3ZVBfYUZrbWNmU1pudTRfR3JrQXZWWTZuZ0RNYUNxVVRyTFlpNk51azBvVGdSb293?oc=5">Ler na fonte ↗</a></div>
+</article><div class="cat">Municipal</div>
+<article class="item" id="item-23" style="--cor:#E8A33D">
+  <div class="item-top"><span class="prio">MÉDIO IMPACTO</span><span class="status">Municipal · RN</span>
+    <span class="fonte">atlaspublico.com.br</span><span class="quando">20/12/2026</span></div>
+  <h3><span class="num">23</span>Fazenda do RN divulga índices definitivos de repasse do ICMS aos municípios para 2027</h3>
+  
+  
+  
+  
+  <div class="rodape-item"><div class="chips"><span>ICMS</span></div><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQMFV3VFFJM3NqcktRS2N3YlRWYjBJR1hiLVpCLUdPejhCdV9DcXBPa29pdUExcnFrTW05Tm5rNzk4MFlJeFZLZTVGQl9iVm9GaW5PSDZLbkc4VEVhX3Y2bC1CejRFM0hwQmJlUll6M3BpLWRCQ3hfZlg4eXVsTXhucHd4SWFWd2pMTEt2S3N5dHdDVXQ3UExVSFNlUUxINkszOE5lVmFqaE1GSTVnb3pN?oc=5">Ler na fonte ↗</a></div>
+</article>
+<h2><span class="ic">📅</span>Calendário de vigências e prazos</h2><div class="tabela-rolagem"><table class="cal"><tr><th style="width:14%">Vigência / prazo</th><th>Mudança</th><th style="width:38%">O que observar</th><th style="width:7%"></th></tr><tr><td><b>01/02/2027</b><br><span class="dias">em 42 dias</span></td><td>Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027 (SP)</td><td>A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).</td><td><a href="https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx">ato ↗</a></td></tr></table></div>
+<div class="aviso-final">Resumos automáticos das fontes monitoradas pelo Radar Tributário (Receita Federal, PGFN, Ministério da Fazenda, CONFAZ, Diário Oficial, SEFAZ, Câmara, Senado, CFC e portais especializados). Antes de aplicar qualquer mudança em clientes ou sistemas, confira o texto oficial pelo link de cada item. Documento de uso interno do Departamento Fiscal e Tributário do Grupo Dicon.</div>
+</main></div></body></html>

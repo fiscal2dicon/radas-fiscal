@@ -1,6 +1,296 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-21",
+   "gerado_em": "2026-12-21T16:54-03:00",
+   "n_itens": 25,
+   "n_alto": 4,
+   "itens": [
+    {
+     "titulo": "Publicada lei que regulamenta critérios de distribuição do IBS previstos na Reforma Tributária",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "GO",
+     "tags": [
+      "Nova regra",
+      "IBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Alíquota",
+      "IBS",
+      "CBS",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Lei de SC prorroga créditos presumidos de ICMS e anistia créditos tributários de fatos até 2025",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SC",
+     "tags": [
+      "Nova regra",
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Simples Nacional: empresas têm até domingo para cancelar opção para 2027",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Lei do Imposto Seletivo sobre o vinho é sancionada",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Bets têm até 15 de fevereiro para obrigações finais",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Prazo"
+     ]
+    },
+    {
+     "titulo": "TJ-GO acolhe tese da PGE-GO e mantém IBS e CBS na base de cálculo do ICMS – PGE",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "GO",
+     "tags": [
+      "IBS",
+      "CBS",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "CRCSP acompanha de perto os desdobramentos da Reforma Tributária e defende a prorrogação dos prazos",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "Prazo"
+     ]
+    },
+    {
+     "titulo": "Facturação electrónica passa a ser obrigatória para contribuintes dos regimes geral e simplificado do IVA em Janeiro de 2027 - RNA",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova obrigação"
+     ]
+    },
+    {
+     "titulo": "Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "SP",
+     "tags": [
+      "IBS",
+      "CBS",
+      "ISS"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: Novas Alterações na Lei Complementar Nº 214/2025",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Reforma tributária: Toffoli mantém cobrança de IBS e CBS em janeiro",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Tabela do Imposto Seletivo para a nota fiscal lista 117 NCMs e alíquota de até 66,7%",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "NCM",
+      "Imposto Seletivo",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Empresas do Simples têm direito a crédito presumido de CBS sobre estoques",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Crédito presumido de CBS e IBS para produtor rural tem percentuais definidos",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "ICMS-RECALI em MG: Ilegalidade do DIFAL antecipado no Simples Nacional",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "ICMS",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Governo de SP vai renovar incentivos fiscais de ICMS para o agro paulista em 2027",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "SP",
+     "tags": [
+      "ICMS",
+      "Agro"
+     ]
+    },
+    {
+     "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Governo do Amazonas reduz ICMS para fabricantes de motos",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "AM",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Nota Fiscal de Consumidor Eletrônica - NFC-e",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "AL",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Fazenda do RN divulga índices definitivos de repasse do ICMS aos municípios para 2027",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "RN",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Goiás adia ICMS na compra interestadual e importação de sistemas de armazenamento de energia em bateria",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Multas sobre ICMS terão novos limites no Espírito Santo",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "ES",
+     "tags": [
+      "ICMS"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEluN3dpbG1XSGViZkZkaHJOS19DdTgzQ1h1dVRhazduVzZiREtkVmJ6ZVJ0bmtuLUpjeHkxak83eGJzTE0ydkw1X0Voalk2YzZWNVlKdE9CdEM2enpkWlNoWkNHaHA4bWUzY1JwOUk2Nk1qV0ZfUG9uZ2U0OHJmamlHZ1RobEc1ZS1wTkVERVl4V0hyVG9lX2g5eTd6SmRuejdxMThHRVdiTzRnTGpvTGVyUmQ0S0lrT3R0TS01a1FzaWs?oc=5",
+    "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTFmNHk4S3ctVkJiTTQ0dFdxeVYtdWZ4ZzM2dEVLdk9DRkZHeTFKcFVFOFdXdG9DRFczN3ZvUUI2dDN6aEdQcHJ2UXl5NjVQS1RucnFZOW5kU2NTY29pQzgxSFZuTUlvcUZHNWl3X25DMUd3aWxlXzhRVzQ3ZTFWYm90d1NwWFVhNVpiTVFBZlI1OEpuRGlVQVMxaThWX0Zqd3NuU3M5Ylp0bmNGQzZSdQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxObXFXVlgyRjduRFQxOTFiQ2o3ZXhJRUVzeDJ1TldDSGFhOV84N3J3Q1poLWtpWG5mN2NZaENlRVZQZVNkMXBSSzFGcHp1MzRiMUp0dlhJNW5xQmljc3laM1Btcmp1TTRQTFRVNnNJU1hqXzRCRWhjTFJuSTJxcFBNWHFNOFUwdkhVcWQ1eTVzTUZIckstX2tZMkVpVThCMlVVTkdJdldxVmtKUm5DU2ZxYjFlWHI?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEFVeUZqNlVZNXVEemQ3NGIyTkE1LXM0dlZvcVZ3eDBiamdKWG0tanlCOUpNVmJiUnp6SlhFYWJnSmFtNmRQQWNubmpCS2RoMWZHckN5Nm9mQ2xUYk5kYTVfazdFYmdkV281d0k5WFBHMnRuSW5oekQwdVBzTEtWWVRPbE9yVFJ20gGOAUFVX3lxTFBKTHM3TVRLY3hQWFhLNVhmRzhJZ2tCeDBvUEp5UUYzbHVFNENvLUJFSGxwQ0JSUnlCZFJBUUwxbmQ2MnhwbEVEckd2NXRZc0dBT1lHOG0yUXFCT24yWkVRZzk4NVgtQl9TNU9TZGhOa29VdUlKVUdSVGRqbDV0LTd2WUs1NnhYZzlmcWstdWc?oc=5",
+    "https://www.contabeis.com.br/noticias/81936/bets-tem-ate-15-de-fevereiro-para-obrigacoes-finais/",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjYwdzZuazRHZ0lvOTBEU2oxNjRGQzNnV0NfVk5fZTBsZG56V21vWGx6clJPVFdjTDZKQ2taZUNPUEloRzg1R3NTTmNmNEFLU1RpcEN3RDIySnZPUE9SS1M5N0hRZWo0UzdyTkdXcjFlY2FRN1NIUURiX2JSQVlGY3J6bXN6MHkzRU1pZV80RWVqSEYwdWRIVmNjODg4YklsNXJySUJEUVJlaGdN?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FU0pOM1UwbjVUU01vX2dyeEdnYnZ3SUFSdlNja1FDdEtOcGVOdkI3YjRDQXU0MVZKZHhUZ0h0UnBDZTNmdG8zbXY0ZTc0TFVTSlNyLUpYcExLRndKdVZjZ3Rxc1JqUFU?oc=5",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNzhoal9kT0ZyYnEzMlV3S19qb3RsVzFMSHRmVllfTnItVGlaOHVPSHp4TTFDWW9RdXNNSV93UnE5bW9VNTFuUFVEYmZ4eEt3cTVjcktFRTE5OUZrUWFQblE1RGhtY0laX0tIOFRVT3ZKZi1jNm0wenBMWF9qZFpYS2xZSi1fdW0wb21wZmtmc1Nsak5kUlpHNl9XYTctR2N0dTVDUms1OVlSSVJHajREYWR6VGh1UHB0bU0xMVI0eFJDZUY0RzVFM1VHZG02TnhYUjNIOHRCWnF3dEh3amNFbEJiMTVCazc3RUZKcUd0Yw?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHA4NEplTlBHejFjcm9QTTdRUDUzUkNpNU1VR1BlT2FkampZYndEUWMtaU9lZ0RqWS05bEp1MDR1LXdVN1pXejEzVDVSdW5JRHZNbHZuNnluMXhCeXFrZmNILUhnOTF4QU1rMGUxbjVYeXNvdUVEYW1Pc2tfZHc3dUF2b3BqWU5nVl9vQXhkRklFVXA5NmthNkpTc3pnVFlmNkxmeXpXM0ctSFJrMFhuUjMzUWNXdmt3R3daaS12N3d1YzhzYklkTVF2OUtEXzRtQ1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqSGhMcUNpU0lGZkVDMkFEUUdWaEJkYS1FRlgzdW1Za0dhUzZlbzNvSzhIRFJHYWZqTWM5R1pyV3hrUDVzdkRBVUJURjNlcElMSVNqREY4dDY?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDQyM0t2MTNzM29yWXpNVC1wNGMwZWhQNjBKT0s0U3FVcDZFZC02bGdwanpRbFd0RjhRcHY1ajhHNkZHQ2x0VVRWbm1STVRwbWpMQURxVzNCRnM0SnJuWFEzcEpzV2hOcWJrbkRWTXB1R19JVDJxYUJMbS1fQ05NZWVueTEyWS1seGRFeWR0dmpkb0x3NGtqNGJhaFpmUEI4Y052cW1adk5Ed2JCN3c?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZzV0STZOMGlxQlEyOENPaXRuSWJrR2gzV0c3YXNneDQtWHZJN19ueFVienNsaEZMWENGRDdKalN6NEtqSk02OWtfT3Y5Qy1aYzVTZDBvNHl4MGowOFFXZ21wTGNPSll0VVI2WjhESlk1R1RDQmZ4MF9EeUhvZjU0MUQ1eWwxU2ZiNHFCWlNkYUpOZUhXVjMtcG9YUG53YlJfc0VoT1draG9QdXpkaTZFUnFWNXZmbkNHN2pPRm5JQU5jd1QtTUs1RGJIaU9TaUJjY0Z1TFJQMkp3TDJOcWw4Mw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHhPT21qUmZQQ29IR01zTjZTWHA1V0pRV0xxbU85bjM3MFdLUVlsbUlMZWYxMVZnWlE2YjBPZzBlTko5Ykw1LTFCS1g1SVd4WGp1QmlJckR1Rnh6a2FKeDFLWEx1Nkh2SEp1VnVFRU1PcXdHRXpQeUdYWjB2ajVzUzZQQlo3b3o2a0x0aFBIbmg5MFdfVDhPV2RUXzNDb0RtUlEyWHZ1NG4?oc=5",
+    "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlVfMzJzTVJIZ1VfWGIwaUJ3QmdUQkNBbTZxWmR5NkdfMTlUckd5NU94M012djRQM1plZ2RPVDRkMDVsZ3Bid0xhQmxpQnRpQndZU003Wnc3Qk9SSy1NQ3ZBNGNMQTVtVFl2X3ljOGhVNHBXSXU5QnBSTXJ1amVSekdHbTd1SmVJdjZlMmFCN2QxbEV5dWVUNi1EUEN0TnFXNENEV3pZbW9qdFRtMVp1TDJRNlVraHQ2Unc?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWhfNm0yOEExWGQySzYtT1ZKLVR2bDV5SjcyQkdZdHpTSXRkVGZ0TWZsZF9HbDlvaV9FVEF6MWZMbmk3aEI2NXpidm9tMGdhd2pHQ0ZMREE2R0IwdkZWc3hUMzQ2RTVleEpEVHFIeERxQjBBZk1KSzlOT1ZmWW8welN6dnV5YW9uWm5xV2RJQzlCZlZDLWwtREgyOE1qbnZPbENxclhMWTVZSExwTlNNeA?oc=5",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUmNCN2dXVjRFMGlPbXFhOGd5enExbkNkamR2d0hrZ1plV2Q5dkR2QWJtSEFZT1lPal96am1SUDZnUEowWldBUU5MZEVIZzhPQ21KOUtWUk9SX044NlJFZ01DVzU3R3lCemQxZFppS2hoRTYwejhRczdxZXZsc3poQ0dld2pVOTFjdjY5REhzWUJBSHdxT2VwV1ZDMlJJSUpDSFpkYlR1QmpCT3h4S2JCSE1UbG1BYVFRNUZlYkhHS3pjLVZxU2hCRkZKMlJ3aWRQdmZNRlFsbEV5dGhoWmtRckNfb0RHUdIB6wFBVV95cUxPQjR3ejRNRUM2WERMSk9fbEJFNmVnTVMweFVtWmNidDZmSngxTllwc3NBUUFoSVdzNnc2REdJb3JZTXpldWQ5Y1hGcXBZUDY1OU04cTNtSmctOHJhMXR2d2Ztd3FxQ0s2SHJ1V2RUOThybVJCUWhUb1lKSXhiX0NRREtXUHJ0NmtxWkppZkI0ZkJ6Z1RRcks5Q0NFM19HUXNYRUlUM0dvd0xrM3E3cnZ1X3pHWWhqQUJIREN3ZVBfYUZrbWNmU1pudTRfR3JrQXZWWTZuZ0RNYUNxVVRyTFlpNk51azBvVGdSb293?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORWdqX3RNQ2owZkNwVGNqUFk0c2pNcTA4cDFVVmZmYlFVMmowYVcwNmM1YlZiZHdZR2NaMjBtWTNZQl9jM2RPY3RhbG5OSHF1TzhsaGtQR0RSa2RmYzl1bGZNVFZZaGdNaFZPMzhtdlJ4UmI3ZC04ME00dmZTRkczMTA0ZVFsTmhER2ttc1kxZ0NmWjFQeHFwVGFKeGFTbk9yQndOMUlhMEl1Ui1KQTRTYVA4cDg2U091cnZYUXpQNnlFLWtyYkFQQ0JHYmoycjdLRlpYLVM3Um9IRUE?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxORUlLWkMtSWlscy1KWlpkYnJoQlpuRE1JS0VZQ2lUd2lxaHVEcVFlTHRLTE5nSkFvM3JSczVkOWVZUi1fMTY3VmJ2TEtmdF83X0pxUzJQS3UwdXdfUGZyUTBrSjF4QXBLTmFjazVIRWFFRHBUSnZfYldtMlRjYWY5WEZ0QXE4SU1zbTRTWHp4aw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbnZJYzl0THhvRGd6eFhlRGZVa2pld1ZZaldCci14TS1Gczl2VWY5OVJaVzQwbWJTd3ZfUkZ6T3NqOU9oajRCNXEycTRmR08zOVdqeW55R1ZfbWw0U1VPNTY4R2pGY3A5a2I2NGZtbjRGZVZONHdNRkViSUdHc01yZTJuOUVaWDh4V0dCSVMxNG5hODVYcmpOek1DRXRMbVFHY0tHSWNneUdSekZsRVEzQWJoZlhEQmd2QnI5RmhfMWV2U3BIZjZoUkhsN25XRW0xUUVwWGc0aC16OW9UZkE3Qg?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMFV3VFFJM3NqcktRS2N3YlRWYjBJR1hiLVpCLUdPejhCdV9DcXBPa29pdUExcnFrTW05Tm5rNzk4MFlJeFZLZTVGQl9iVm9GaW5PSDZLbkc4VEVhX3Y2bC1CejRFM0hwQmJlUll6M3BpLWRCQ3hfZlg4eXVsTXhucHd4SWFWd2pMTEt2S3N5dHdDVXQ3UExVSFNlUUxINkszOE5lVmFqaE1GSTVnb3pN?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTGFqY3RTSWtfXzhOMk1vdjRPQVdRY3NYYjFpUDk4ejJMcHowbzZRTFlBcWpjWTJFcHpmT3V4RExMcHBQU1BFQUgyUHg1T0NQeXFidU1CQU4zNF9nOVdRSjB6QmNEYm5qRUZpeWNhTDZIcTk2T2tENF9vSE9JMnMtM2VDNTNIbTdqeFFBSUpZOTgzU1RlcWMyZ21Wdms5OHNpOEU3TEpZVEFaT1o5aEVV?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQkZLZERkcVpHb0g2MHE5QVNOWmdNM2pZWHFMMnB4anNOMUZHcTNjakM2QThYZW4zQU8wTDN4ajRrRTRtOVJ5a3hsTDFBZDFMcDJzSEMyTlc1dkpyM1h4b215Z2ZPdkg5YVoySFhpWE14WmpKbDJXZFdtN2xvNU1FbVNGS2RfeDlpMGNUYm1wOVJSLUxQYUpNZ0dhdEE4NjlxT3MwNUJULVVmUnZYZHc?oc=5"
+   ],
+   "busca": "publicada lei que regulamenta criterios de distribuicao do ibs previstos na reforma tributaria  nova regra ibs reforma tributaria toffoli homologa acordo e adia cobranca da cbs, das novas aliquotas do ibs e do imposto seletivo para 1º de marco decisao de dias toffoli fixa 1º de marco de 2027 para a nova cobranca e mantem as regras atuais em janeiro e fevereiro. o acordo segue para exame do plenario. leia mais em… aliquota ibs cbs imposto seletivo lei de sc prorroga creditos presumidos de icms e anistia creditos tributarios de fatos ate 2025  nova regra prazo icms simples nacional: empresas tem ate domingo para cancelar opcao para 2027  simples nacional lei do imposto seletivo sobre o vinho e sancionada  nova regra imposto seletivo bets tem ate 15 de fevereiro para obrigacoes finais foto: niek doup / unsplash · licenca unsplash portaria estabelece prazo para operadoras cumprirem obrigacoes regulatorias, contabeis e fiscais. leia mais em https://www.contabeis.com.br/noticias/81936/bets-tem-ate-15-de-fevereiro-para-obrigacoes-finais/ prazo tj-go acolhe tese da pge-go e mantem ibs e cbs na base de calculo do icms – pge  ibs cbs icms crcsp acompanha de perto os desdobramentos da reforma tributaria e defende a prorrogacao dos prazos  reforma tributaria prazo facturacao electronica passa a ser obrigatoria para contribuintes dos regimes geral e simplificado do iva em janeiro de 2027 - rna  nova obrigacao desembargador suspende inclusao de ibs e cbs na base de calculo do iss de sp  ibs cbs iss reforma tributaria: novas alteracoes na lei complementar nº 214/2025  nova regra reforma tributaria reforma tributaria: toffoli mantem cobranca de ibs e cbs em janeiro  ibs cbs reforma tributaria tabela do imposto seletivo para a nota fiscal lista 117 ncms e aliquota de ate 66,7%  ncm imposto seletivo nf-e/nfs-e empresas do simples tem direito a credito presumido de cbs sobre estoques  cbs beneficio fiscal drawback dispensa habilitacao extra para ibs e cbs ate 2027 ato conjunto da receita e do comite gestor do ibs permite usar ato concessorio valido para suspender os tributos ate junho de 2027. leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/ ibs cbs reforma tributaria credito presumido de cbs e ibs para produtor rural tem percentuais definidos  ibs cbs beneficio fiscal icms-recali em mg: ilegalidade do difal antecipado no simples nacional  icms simples nacional governo de sp vai renovar incentivos fiscais de icms para o agro paulista em 2027  icms agro sete unidades federativas defendem inclusao do ibs e da cbs na base do icms em 2027  ibs cbs icms governo do amazonas reduz icms para fabricantes de motos  icms setor produtivo elogia adiamento da reforma tributaria pelo governo  reforma tributaria obrigacao acessoria nota fiscal de consumidor eletronica - nfc-e  nf-e/nfs-e fazenda do rn divulga indices definitivos de repasse do icms aos municipios para 2027  icms goias adia icms na compra interestadual e importacao de sistemas de armazenamento de energia em bateria  icms obrigacao acessoria multas sobre icms terao novos limites no espirito santo  icms"
+  },
+  {
    "data": "2026-12-18",
    "gerado_em": "2026-12-18T13:17-03:00",
    "n_itens": 13,
