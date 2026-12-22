@@ -1,4 +1,4 @@
-21/12/2026 16:55
+22/12/2026 14:37
 Traceback (most recent call last):
   File "/home/runner/work/radas-fiscal/radas-fiscal/boletim.py", line 748, in <module>
     gerar(refazer=args.refazer, sem_email=args.sem_email)
@@ -18,4 +18,4 @@ Traceback (most recent call last):
                    ^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/smtplib.py", line 662, in auth
     raise SMTPAuthenticationError(code, resp)
-smtplib.SMTPAuthenticationError: (535, b'5.7.139 Authentication unsuccessful, SmtpClientAuthentication is disabled for the Tenant. Visit https://aka.ms/smtp_auth_disabled for more information. [CY5PR15CA0257.namprd15.prod.outlook.com 2026-12-21T19:55:05.703Z 08DF5AA7D685DCA7]')
+smtplib.SMTPAuthenticationError: (535, b'5.7.139 Authentication unsuccessful, SmtpClientAuthentication is disabled for the Tenant. Visit https://aka.ms/smtp_auth_disabled for more information. [SA9PR13CA0076.namprd13.prod.outlook.com 2026-12-22T17:37:35.012Z 08DF5CB618497961]')

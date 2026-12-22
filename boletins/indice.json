@@ -1,6 +1,130 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-22",
+   "gerado_em": "2026-12-22T14:37-03:00",
+   "n_itens": 10,
+   "n_alto": 0,
+   "itens": [
+    {
+     "titulo": "Nota Fiscal Mineira entrega prêmio de R$ 1 milhão a ganhador de Ibirité",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Passagem aérea em 2027: lei fixa o IBS e a CBS na data da emissão, mesmo se o voo for depois",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "TJ nega pedido da Casas Bahia e Sefaz poderá incluir IBS e CBS na base do ICMS em 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "SP",
+     "tags": [
+      "IBS",
+      "CBS",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "RN prorroga até o fim de 2027 benefício fiscal para energia solar",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "Prazo",
+      "Obrigação acessória",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Governo do RN prorroga isenções de ICMS para diversos setores; veja a lista",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Nota fiscal e apuração assistida: Quando se constitui o crédito do IBS e da CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Reporto: Receita e CGIBS regulamentam transferência de bens",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Repasse de ICMS injeta R$ 610 milhões em cidades de SP",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "SP deposita mais de R$ 610 milhões em ICMS na conta dos municípios paulistas nesta terça-feira (22)",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "SP",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Adiamento de CBS, IBS e Imposto Seletivo dá mais prazo à cadeia do café, diz Cecafé",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Imposto Seletivo",
+      "Prazo"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ0lzSmNwTF9PU3I2bkYyYlpidmNNZWRZanNIdTZmcWhZb2FKeTFyNWtSSGp5bnpsUG13aFhOR1pxTWJGc290XzVyTDJ6bWhMb25LUE10TWZrRjVKbkt6MXhuVktXLU1SMGZEVTVTcTNkT196X2JiSUJIenpWb2M3M3hUaE01QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWIwNDlCY1JwaXM0dmhmejJHbk9vTlFadUJWN3NGS2N0X3Y5c0I4eWV0cmlfalNRa0lOZzNCUEcwTUZXc1BRcXFYaVJTa0hWQS1lQWxuVVBsb0wwd0JVUGlXRy10MGp3cnRva01BVVF5RmFfZmU5U2JHMi1DTlBHcFNhREx2NnVfZThwV0ZHdC1JU3M4?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ2VGaUotSkhoQ2NSNGtqRVY5N0VPeV9Nc3d3WDFqTWpUZThlOXRIWVRpNGR4dll4elVRbThyX3ZyYlBrNnlHSWZCRUtIUmh3NmZscGI3dkN6dkRicmxMNkZjTjB1UHh3WU43T2FqcU5hUklZLXFEOTNLaGhKR1NpbjMxd3RKendfd0ZDZ3hGc21zbDBRaktFZU4yVGhTZW16Z21kd3dWTXJwZFctb0NqWTkwT3dXVTAxUkFzbTF3bTRydWxQc1F4c0REY1M2RHlmSFlnUA?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EVXJJU0Y4UDduTjAtNVg5NEF5enNfRTVTaS1rWm1sZTl1YnJVbHJrbHdRY2lEM2RnQ3AzYjNTeGNLYTFhRGdQU2toSkt2UngzWFlXcUN1X05VaEdiSUVpTXd5a0FhVTJMOTBpckNhT0F0R3M?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSF9pUi1jajcxeEswcDBfbVZLeU9lMWlvUWdnaG1ZU2hjeWhnQXBXRGtObzMtSS1MOF9YSDI3ZVRkMzVua25ZNHhNb3RMNWZmMFRlc1c2MV9VQUxDcFdOcUFmMzZiZlBRUXJ3b0c1aU5lb2dsRnNVcmhCX2U2N0tObTNfVWlwSmlMVVpmVTJFUkdSR2tYVkJNUTBUbjgzTDVxckdNMHE2eVE3OWpZcnk2Y3RGT0FlOFpxbGlRdEh1cGtWUdIBxwFBVV95cUxNdDFNSmMwZFl5SGtPdEQyVlN2T2o3V3BQTUVKUHpzcjh1dnFxd1I4amJ1eWxCdXhvZnJVclE2N1p0QW4wLVZoTW81UWRRT2o3UU5pamN3a1F1MTQ5NWpocE5uaWZBdnU1eTIweGoyeUtSaU55aUZUaHhZMVp1MkstcWkxZ2FfRDd4OWh6cnlKMk1TLXA4dklXVWlnTE1wVXFtUk85TThyeTdFSlFsbl9EeXRqVGNVdXI4WjVORndSX0lZamJUSGhz?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPamllVFdZTFRPQTc1WHlybS1mWk5BaHB6T0dpa2lzVkc5SHJ3X2hKcEtRZWRPcHNfc3p2STc0X0ZIR1EyYUFyRE1ROW5NczlkUzhjT1BURjRMeVZadE1UbmlMS09RVHN6VW5fUEpqc2x6X1BTYzdVU29fMzlHN1pxRVRGQzZaV2xTbkl1VEg5UDJtVXNQdUtTSHRoS2JQbmM?oc=5",
+    "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wSXdvR2NMbzRwTUYtd2U3TzhaOTg5RnhVZ3Ata1BoWHVnV3BtaFFHZ2JIeUVtM0VjUnNwWjNNbmtKM05ZSzE0ckpTOHRzeWdjNzVacGlRVXhkX181bGRIVjNFSEhwaGNPaUd3MjFPeENsaHkxNmM5MmF5R3hTSkE?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbUhWOHJ3UTVmMWE1eThSRDBLaFJ2dUtzRmlGWkIyYUtZQ2FjeTRva2FIT2dEcVo0dXhtOXRRY09HaFpmSnFBTmFUei1YNF9PTVlLZWFTdnRrbnNvZmIyVHpJYUZwVThCTlcwbDJ0Q29sbTY1ekhTdnVSN0hFTjJ4QlBPWGlIbjUyVWRJODJTUUd1dElnWEk3bEVNV213UHgwX08zUVIxMjlCYmZLOWw0SjRCZTllXy1zLXNPMXB3U3RPV2tVSEFmb09YZjFOSV83VlE?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVRyaDllTURIcHJSd3doZi1tYTJNTUkzZWhLQzc5YUVxN2Y4QTFlR3UwNEJTOG5BdExKNTVOSmM4NDBYdHh2cUlUeExWVlpkcll4T1lyeEFHVVZWT2J0LXBjOEx4OUUwSzE2Zm0zSEtaQ0FLMlpCWmptSGJnQWVwUXB1UUNzNF9jeUg1VzBSQmtZR0Y0OXJQS1pWTjJYLVFncU9Uc3Q0RVVkc1NQcHlRallpQV9ialJObE1jOHJ3?oc=5"
+   ],
+   "busca": "nota fiscal mineira entrega premio de r$ 1 milhao a ganhador de ibirite  nf-e/nfs-e passagem aerea em 2027: lei fixa o ibs e a cbs na data da emissao, mesmo se o voo for depois  nova regra ibs cbs tj nega pedido da casas bahia e sefaz podera incluir ibs e cbs na base do icms em 2027  ibs cbs icms rn prorroga ate o fim de 2027 beneficio fiscal para energia solar  prazo obrigacao acessoria beneficio fiscal governo do rn prorroga isencoes de icms para diversos setores; veja a lista  prazo icms nota fiscal e apuracao assistida: quando se constitui o credito do ibs e da cbs  ibs cbs nf-e/nfs-e reporto: receita e cgibs regulamentam transferencia de bens ato conjunto estabelece regras para transferir bens adquiridos com suspensao de ibs e cbs . leia mais em https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/ ibs cbs repasse de icms injeta r$ 610 milhoes em cidades de sp  icms sp deposita mais de r$ 610 milhoes em icms na conta dos municipios paulistas nesta terca-feira (22)  icms adiamento de cbs, ibs e imposto seletivo da mais prazo a cadeia do cafe, diz cecafe  ibs cbs imposto seletivo prazo"
+  },
+  {
    "data": "2026-12-21",
    "gerado_em": "2026-12-21T16:54-03:00",
    "n_itens": 25,
