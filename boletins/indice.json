@@ -1,6 +1,158 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-23",
+   "gerado_em": "2026-12-23T14:18-03:00",
+   "n_itens": 12,
+   "n_alto": 4,
+   "itens": [
+    {
+     "titulo": "Goiás atualiza benefícios de ICMS, convalida operações do PAA e fixa prazos até 2028 em decreto",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "Nova regra",
+      "Prazo",
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "ICMS/SP: Estado Prorroga o prazo de envio da EFD para contribuintes de Tupanciretã/RS domiciliados em São Paulo",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "Prazo",
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores - CGIBS",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "IBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Governo de SP retira 690 itens do regime de ICMS-ST",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "Exclusão da ST",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Áudio: CSP aprova isenção de taxas para aeronaves estaduais e municipais",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Split Payment: Fisco publica novas regras técnicas para o sistema",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: 6 controles que sua empresa precisa revisar agora",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: IBS e CBS: Receita Federal estabelece regras para revisão de tributos na venda de imóveis",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Lei de Goiás muda ICMS de combustíveis e ITCD e destina 2% a mais de alíquota ao PROTEGE GOIÁS",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Ato conjunto estabelece regras para créditos de IBS e CBS em empreendimentos imobiliários",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Simples Nacional"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSjA5a1QxcFh2aDlsdzdkeng4WnowYmRoMUtkQ2lGMHY2Q0lFTUhiamlscjNZUWtDREZlM0dOR19raFZaZW9fVjRpcGFYQWlCLTh1c0lwMkltQlQ2NE9OQ29HaEtNYURybTBSQmNTdFZTNExZS3BTUXlzZWR0M0xJWGlXanp3UUY1VlRtdzJHcDdjcWs5dUdKcGdXUU95cFpKdk9DQ2t1U1k4ZGtUTy1pWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12NFEtSmFhY0VJenFMTHFLNFZWWWhBZGlIRlVhUTc2VTlLcWI1ZzJKdkhVNFllb3ZITXQ1THBuT281OXhKQVVLbFRPVlpoTUJBLXZsa3JPcmE?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnN0X05aMnMzS0RQVExnd1dudllVZUs4cE5BSS1ETjBIYzFDU1lpbG9HVU1DTmhkN21xcUNGNU5ndjg1VUw3YmNZVWlueTJwQWRDc29vRjVWVkhLc2RRUmtWVHVkRGhRNUtCMDRlc1dxWlVNeWxUQjFJR3psNmE2WlYzVmZnTEVVSXpOQVFoei16MUNMbFBnUmhSa05ibW5VZTRjUW1YTVlLVU1Nc2NPaw?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WVWtfR1lEbnI0S29tQjlGY1NYSlYtZ2gycnpod2lycnBBdm5Sa2UtM1h6a0V0czl6S2hYNFFDTTNOX25LeWtMWnR4SFVrU3J2Nnc0ODBMRVJ6cU12MzE2RV95N3RNS0JQdV9yYzM5c3o2N0wySG5yeGxDdE42ZFU?oc=5",
+    "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-isencao-de-taxas-para-aeronaves-estaduais-e-municipais",
+    "https://jornalcontabil.com.br/noticia/split-payment-fisco-publica-novas-regras-tecnicas-para-o-sistema/",
+    "https://jornalcontabil.com.br/noticia/reforma-tributaria-6-controles-que-sua-empresa-precisa-revisar-agora/",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JUGQyRTdFc0duR2FPRlJXWElhNENMRkhTWjZZWHhkbGY0UHlHVm1iVjdvSWxwcU94LWpMelZFRjZyRjNzS1AwZnFidWprbDFwbWxuNzFrS0s?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVE9MMVd4aF9SbXVxWXZKdmkwNnBaQ3NtY2ZwN3R1cE5lTWFwR3JYMnpCMUlXd3lwNE1xc0t6dzU3azVsM1pxRzBUR0tKbkJ3b0Nhd08xX1k3RWc5YW9aQ2J2ckxCOTVrWm9aazBoenVySVZ2bjFYR1NoakRqM1NlZGpCU2dWY2puUXBVYk0ycHFxS0Y2aGVCTHNNNU1PbUM0WU1YbGw1U0YxNjhseTdV?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeGU3cFlVV2FTcXhKb3YxN09TUDlqR1hsOHhlSWh4NWh2bHdkcDdYY0FzdHpYa2JoVGdpRlM2dVRFQlp6WEdTQ0prNlBaRWNnWnUxV2tCdWIzOWdWQnVkdXBIZlI5UjVhb0xuRk5ocXFTdF9RQXk2N0dzUF8yMGlQSGt2ZFB0cHZYWlRCUGI1Smg4ZU9hSWE3MmthenhvZVJLVFk4ai1QSy1mbzJWanpDc2NHSEFISThVOEdQX0ZRVGs1UTk4eUVjcFRWT1NHQzRCZDBkU2VCbXFRZzdSVnpEZUFaY0MzYmNF?oc=5",
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcUs3TEhNMThaNk5hYm9sWDFiZ0VCM19Qb0tZbkE2cW5DME4tZ2ZXVjBRSVJVdU1GMmFLRDc1OXNPX1FKNW13OVVTd01pdTl3UWJ3ZnhIbU1IWGtHN2hTblRzUF9zclkxMmlEekNZZmFQdzdUQkt4dUpYQ1dBMVFDbTltUHJra0QwdmxsekFoWS16YUk5TzBiLTZhMW9pYkREVzlNWmZFODdYWnZhRVNtRnVYTi0xaENzMVI0SDdERmtHUEtYR2JVLW9SRkR2OGlrNTlidHVjV2VyR2NuWklOZFJqOGg5ZzhCU3VkNDloQjJkVk5PdUtySHppemNMRFE3RHBUaU1FQzFrUWJGanRUeUY0UHXSAaMCQVVfeXFMTzU3aV9uaVBCOWExMjgzQ0NzT19FdDlDRjh2SWlxUGUybnczYnhFMVdBVHBZTHBRVGsxMzByOHZyU0pSOVhQYlAtRzRBM0dfX1FaVDlKNldNLWtDS1RGOG56NE1VQnBMa1JDdXBjMndtV09nWTJSRlJqeDg0dkQtVk5LM1Z0NWlpTklVYWNDbXJ3dkRCeWE4eUZyVnVvdW04NWVuY0pJTXNxR2pKYlR6QTN1cllmaDZnbk0tZUhUVTlGVGl2R1pGUVNBak1haXI1MGpFbjNTQXQzOUR5Y2o5aDJmZU8wQ2tpV0Q0cjRmM2VlQk9nZjc3Y1ByS0FqUHBNUnRENzVSeG9tcktUSm5KY3FFZE1MSy1FRl9td3dnS2w1d3Ew?oc=5",
+    "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/"
+   ],
+   "busca": "goias atualiza beneficios de icms, convalida operacoes do paa e fixa prazos ate 2028 em decreto  nova regra prazo icms legislacao estadual icms/sp: estado prorroga o prazo de envio da efd para contribuintes de tupancireta/rs domiciliados em sao paulo  prazo icms obrigacao acessoria comite gestor do ibs publica portaria e instala comissao de etica formada por conselheiros e servidores - cgibs  nova regra ibs reforma tributaria governo de sp retira 690 itens do regime de icms-st  exclusao da st icms audio: csp aprova isencao de taxas para aeronaves estaduais e municipais a comissao de seguranca publica (csp) aprovou, na terca-feira (15), projeto de lei que isenta aeronaves civis de uso publico de taxas de pouso, decolagem e uso de infraestrutura publica em missoes oficiais de seguranca publica, saude e defesa civil. o pl… nova regra beneficio fiscal split payment: fisco publica novas regras tecnicas para o sistema documentos detalham a integracao, a seguranca e o funcionamento do mecanismo que fara o recolhimento automatico de ibs e cbs nas operacoes comerciais o post split payment: fisco publica novas regras tecnicas para o sistema apareceu primeiro em jornal contabil… ibs cbs reforma tributaria reforma tributaria: 6 controles que sua empresa precisa revisar agora entrada da cbs e do ibs exige revisao de cadastros, documentos fiscais, creditos e conciliacoes o post reforma tributaria: 6 controles que sua empresa precisa revisar agora apareceu primeiro em jornal contabil . ibs cbs reforma tributaria nf-e/nfs-e reforma tributaria: ibs e cbs: receita federal estabelece regras para revisao de tributos na venda de imoveis  ibs cbs reforma tributaria lei de goias muda icms de combustiveis e itcd e destina 2% a mais de aliquota ao protege goias  icms ato conjunto estabelece regras para creditos de ibs e cbs em empreendimentos imobiliarios  ibs cbs obrigacao acessoria reforma tributaria: governo e estados propoem adiar novo tributo federal sobre consumo e imposto do pecado para marco  imposto seletivo reforma tributaria simples nacional: resolucao cgsn nº 199 define quando ajustar a apuracao de ibs e cbs resolucao cgsn nº 199 define quando empresas do simples devem ajustar ibs e cbs e como apurar os tributos enquanto faltarem dados de receita e folha em 2027. leia mais em… ibs cbs simples nacional"
+  },
+  {
    "data": "2026-12-22",
    "gerado_em": "2026-12-22T14:37-03:00",
    "n_itens": 10,
