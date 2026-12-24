@@ -1,0 +1,495 @@
+{
+ "data": "2026-12-24",
+ "gerado_em": "2026-12-24T14:17-03:00",
+ "janela_inicio": "2026-12-23T12:18:00-03:00",
+ "itens": [
+  {
+   "titulo": "Prazo para emissão de notas fiscais é prorrogado para março de 2027",
+   "resumo": "Ato Conjunto RFB/CGIBS nº 27 altera o cronograma de obrigatoriedade dos documentos fiscais eletrônicos; mudança também alcança empresas do Simples Nacional. O post Prazo para emissão de notas fiscais é prorrogado para março de 2027 apareceu primeiro em Jornal…",
+   "link": "https://jornalcontabil.com.br/noticia/prazo-para-emissao-de-notas-fiscais-e-prorrogado-para-marco-de-2027/",
+   "fonte": "Jornal Contábil",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-24T13:02:29+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "Prazo",
+    "NF-e/NFS-e",
+    "Simples Nacional"
+   ],
+   "porque": "Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.",
+   "pontos": 6,
+   "reforma": true,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "a456f604679c",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://jornalcontabil.com.br/noticia/prazo-para-emissao-de-notas-fiscais-e-prorrogado-para-marco-de-2027/"
+   ]
+  },
+  {
+   "titulo": "Convênio ICMS 110/2007",
+   "resumo": "",
+   "link": "https://www.in.gov.br/web/dou/-/ato-cotepe/pmpf-n-33-de-23-dezembro-de-2026-752640124",
+   "fonte": "CONFAZ",
+   "tipo_fonte": "CONFAZ",
+   "data": "2026-12-24T12:00:00+00:00",
+   "vigencia": "",
+   "esfera": "Estadual",
+   "uf": "",
+   "tags": [
+    "ICMS",
+    "Legislação estadual"
+   ],
+   "porque": "Mudança na lei do estado. Verifique se algum cliente opera ali.",
+   "pontos": 5,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "SEFAZ-PB",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ud18xTVRBMjNhS3lmX0xfMEtiU0laa3paSnpQNGF0RGI2R0NwWVF1Y2NqR3k4ZkR6c3hBel9VS01xc191WVFWMFNxTTl3VDhpUzI1cmg5V3h3Mk0?oc=5"
+    },
+    {
+     "fonte": "Contadores.cnt.br",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNFJ0dGpEZXZFNWsxNXNOaEJxN0tMbEhtT052OVAtQXk0bVRjRDhMcGduaGhyYVE3SmU0b29PLXF6RFNyZk15eHJlTnZscG40UTlFQU5IZXRtT3RIOTFEdS1TM3BCR1JLajNIT1Z3cVMwajZpU1pyMzF6bnpUN2RFX3pRUGRJUlpDakE?oc=5"
+    }
+   ],
+   "id": "8e6481e3a88e",
+   "n_fontes": 3,
+   "links_grupo": [
+    "https://www.in.gov.br/web/dou/-/ato-cotepe/pmpf-n-33-de-23-dezembro-de-2026-752640124"
+   ]
+  },
+  {
+   "titulo": "Governo de Goiás facilita perdão de dívidas de ICMS a produtores rurais – Secretaria da Economia",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1pSVU1IdlJLdTJETDRIdkpWRGpCZWZVYU1qdGxmX3llVi1DbWg3UnFjNHNCclFNY1FKeEhsOHdGZnNOcHJ0OVRJb3pfSzloMjhPWGhYaXNrVldlT3JoSU1jZmlhVXVaMUFsTFRpRU4yUDJjb245WW5vTUw0U1EzT0VRVV9LVnhSNThDLVB6NVN0LVBvYmhYSFdvSFg1QkVKQ2thTQ?oc=5",
+   "fonte": "SEFAZ-GO",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-12-24T15:00:00+00:00",
+   "esfera": "Estadual",
+   "uf": "GO",
+   "tags": [
+    "ICMS"
+   ],
+   "porque": "",
+   "pontos": 5,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "Panorama da Notícia",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFBCSy1JSHkxdFo1enJYT0oxS3ZMTVR2cHFDa1FtbVF4MzNuOFlHVEhwNVNaZVFXc0plMVc5cWZ5UmZvblpXVTNRNkxHc1VER0ZsQVVOSklrTzB5dTNqSjctWTBHLURqZmxHQnJmdFNRb2FXZmtfRzBFdWRYbmhPbFAwM0ZJQnVFZTF2eDByajdrMDNxZ0txT2QwaXZ2YUhBNFN3cWpfV00?oc=5"
+    },
+    {
+     "fonte": "Diário Goianiense",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQU10VXFZOFk1Smc5X2dRSGk2TlZHRVJaOE8zS0dHcHhWNXplTGFuQmJ6NUJsQ3FLd25rXzdpX1dzenFPblBJWGxZQk5kMUJsTk9wMnB5TnltRkZjVHRHaWg2SHBJU1lzeEQzMVM2V05yaWVWYXhQV1FWU0U2WjdyWEVLYlVnTHhfZjdBLUNLVVNkbDF1d2ZHTGZKbjQyX2EwejJPQS1VVk1paEVfTGpRN1BvdlpyZlRLaUdKag?oc=5"
+    }
+   ],
+   "id": "9f05c441ddb0",
+   "n_fontes": 3,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1pSVU1IdlJLdTJETDRIdkpWRGpCZWZVYU1qdGxmX3llVi1DbWg3UnFjNHNCclFNY1FKeEhsOHdGZnNOcHJ0OVRJb3pfSzloMjhPWGhYaXNrVldlT3JoSU1jZmlhVXVaMUFsTFRpRU4yUDJjb245WW5vTUw0U1EzT0VRVV9LVnhSNThDLVB6NVN0LVBvYmhYSFdvSFg1QkVKQ2thTQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Lei de Goiás redefine devedor contumaz: dívida de ICMS de R$ 1 milhão e prazo de 30 dias para defesa",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWpQSDNzTEc5ZWR6YVdLUm9CemE0VkxIWDBHQkxUa1AwcGZjcElaTngzcndvQzFBX3pwV2ZIczdPUDktdVduNEZ2OWY3aTZIQ21DMHU1b3JPbmhzb2NQNTZpdTdMa1g3ZmN2ekdNTllXa2tTdXY0NWlGbHQ0SUs1a0lZX21wU3ZJOXFuM0lHbnJVSF95RExScmJsZzBJV00wUGMtdFcyZnVyT2llRGV6czYzelc?oc=5",
+   "fonte": "atlaspublico.com.br",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-23T17:13:09+00:00",
+   "esfera": "Estadual",
+   "uf": "GO",
+   "tags": [
+    "Prazo",
+    "ICMS"
+   ],
+   "porque": "Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "b691072108a8",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWpQSDNzTEc5ZWR6YVdLUm9CemE0VkxIWDBHQkxUa1AwcGZjcElaTngzcndvQzFBX3pwV2ZIczdPUDktdVduNEZ2OWY3aTZIQ21DMHU1b3JPbmhzb2NQNTZpdTdMa1g3ZmN2ekdNTllXa2tTdXY0NWlGbHQ0SUs1a0lZX21wU3ZJOXFuM0lHbnJVSF95RExScmJsZzBJV00wUGMtdFcyZnVyT2llRGV6czYzelc?oc=5"
+   ]
+  },
+  {
+   "titulo": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
+   "resumo": "O Congresso Nacional terá uma comissão mista para tratar de proteção de dados e inteligência artificial. A Resolução do Congresso Nacional 1/2026, que cria a comissão, foi publicada nesta quarta-feira (23) no Diário Oficial da União. A publicação também traz…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial",
+   "fonte": "Senado Federal",
+   "tipo_fonte": "Legislativo",
+   "data": "2026-12-23T18:50:20+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra"
+   ],
+   "porque": "",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "a2eff1c31923",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial"
+   ]
+  },
+  {
+   "titulo": "RESOLUÇÃO Nº 0037/2026-GSEFAZ",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDhOc1NSMXAwd1VsQVYyNkIzZU9BQlVSVzIyZ3N6ZW9iUlRoWWVNcWV1TzQ4aENhak5PZ2c0aEFwOW1tdVd3WUs2S29FOW13WHR1TEFwSkd6WlpzSGEtNVdodXBaeEZoLUZwcDIwLTV0QWVpM0lSS2FNVTFfUmpmTmZVU0c0NEtBM1oyWU9zVFltRjBuR0JHMVlmcHAwRzBGVDVMbExEdXRfSWppRm5paHJRNWk4MzZfMWc?oc=5",
+   "fonte": "SEFAZ-AM",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-12-24T09:10:58+00:00",
+   "esfera": "Estadual",
+   "uf": "AM",
+   "tags": [
+    "Legislação estadual"
+   ],
+   "porque": "Mudança na lei do estado. Verifique se algum cliente opera ali.",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "9ac905c68dcc",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDhOc1NSMXAwd1VsQVYyNkIzZU9BQlVSVzIyZ3N6ZW9iUlRoWWVNcWV1TzQ4aENhak5PZ2c0aEFwOW1tdVd3WUs2S29FOW13WHR1TEFwSkd6WlpzSGEtNVdodXBaeEZoLUZwcDIwLTV0QWVpM0lSS2FNVTFfUmpmTmZVU0c0NEtBM1oyWU9zVFltRjBuR0JHMVlmcHAwRzBGVDVMbExEdXRfSWppRm5paHJRNWk4MzZfMWc?oc=5"
+   ]
+  },
+  {
+   "titulo": "Governo do Ceará anuncia parcelamento do ICMS para comerciantes em três vezes; veja datas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0tEWDFaeE1SdTZRaW9Mclk4ZEdnTHRoLVpDV3JtdXpVd0FhUmV4YllqM28zc0hUZ2VjQ3JUZUZ1d21aSWRUWkp2UjRjNnROWGVaUTdwVzJxSVFGb1BFeUdUOEFxQzF2djJBYlNDaFIzbV9OeVJOQkhQU2l2VE8tUi1UZTNDWm91WGhHN1lIZmluRmYtaGtGSU1XSHlNblZZZzQyNV8tdVpWYTAyek1GYnhzckstMmdoQmfSAcgBQVVfeXFMTzhHcThldkt4U0Z2NHBCZHRWSzJfd0xOLVlQUGFaOHJEMDJwb2RQUGVGS0lTdEt5am5tUHNqMTUwVXJYcmlqSEZxVXgwY0NvZ0JEdjJwZHM4X25VY1MtYWtkRmNIc1JVNm9EZ012b2FvZmVjUElBTHFEOGVvSkpmaGVBcWdFd2pRSW5jSUpWTlpTT1lQZ3NsblBDMk9OUy11UjM5c3BoY0pmb3UxeTRCQlFFYVRWTi1RWEFtU1B4NkVyUmpKWENnaTE?oc=5",
+   "fonte": "G1",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-24T13:30:41+00:00",
+   "esfera": "Estadual",
+   "uf": "CE",
+   "tags": [
+    "ICMS",
+    "Parcelamento/Transação"
+   ],
+   "porque": "Oportunidade de regularizar dívidas com condições melhores. Observe o prazo de adesão.",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "OpiniãoCE",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWVlTSnFwcHlDbUN0RUQ0WjdMdnRMWFNXM2FzUm9Lc19BYUd6V1hUX1ZVS0Z4SW1DUm82ZDhQdW1FNERGUkVmMGdUa3JVVDJuam1kZ0xGcG50bGhXc0JVS21KMWVvaUJESktoT0RyNW9IUS1LaVdRbm1ZVkFndm10SDFJNjMwNllYbzl3RTg0UTY5a0NoNE54cklnbjBPZDk4dEJJUlU2T0ZXbzlMdXVpRVNhSm5tR2g0dTJfQmVvVEdzZVR2c3VuRg?oc=5"
+    },
+    {
+     "fonte": "O Estado CE",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOEFOdmFhbmlVM2N4VDRGRE9Rd3EtZ2lGRlNjYVdxUExrcFNleTR5YTI3SDRVcThXQ05LNndEOHMtakozY0U4YnhkYUt2REU3MWZVR0pWUmNuU0Y5ZEpocFFTLXduV016Vms3ZWU5Q1JVU1lxaEs0M2p1U3REVHRnYjFjUjNKZXY3bXkwSVJPM0VMUjdTaFRob2EzYk5XNjgzazRtQUF3ZTc1eGRHYXhYR3pxeXNWYloxX1kyV2RzYzF0dWFwN1ViRg?oc=5"
+    }
+   ],
+   "id": "1795aad78a16",
+   "n_fontes": 3,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0tEWDFaeE1SdTZRaW9Mclk4ZEdnTHRoLVpDV3JtdXpVd0FhUmV4YllqM28zc0hUZ2VjQ3JUZUZ1d21aSWRUWkp2UjRjNnROWGVaUTdwVzJxSVFGb1BFeUdUOEFxQzF2djJBYlNDaFIzbV9OeVJOQkhQU2l2VE8tUi1UZTNDWm91WGhHN1lIZmluRmYtaGtGSU1XSHlNblZZZzQyNV8tdVpWYTAyek1GYnhzckstMmdoQmfSAcgBQVVfeXFMTzhHcThldkt4U0Z2NHBCZHRWSzJfd0xOLVlQUGFaOHJEMDJwb2RQUGVGS0lTdEt5am5tUHNqMTUwVXJYcmlqSEZxVXgwY0NvZ0JEdjJwZHM4X25VY1MtYWtkRmNIc1JVNm9EZ012b2FvZmVjUElBTHFEOGVvSkpmaGVBcWdFd2pRSW5jSUpWTlpTT1lQZ3NsblBDMk9OUy11UjM5c3BoY0pmb3UxeTRCQlFFYVRWTi1RWEFtU1B4NkVyUmpKWENnaTE?oc=5"
+   ]
+  },
+  {
+   "titulo": "Decreto nº 13.219 fixa salário mínimo de 2027 em R$ 1.743 e define dois valores por hora",
+   "resumo": "Decreto fixa o salário mínimo de 2027 em R$ 1.743 por mês e R$ 58,10 por dia. Piso por hora muda em 16 de dezembro com a troca do divisor de 210 para 200. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
+   "fonte": "Portal Contábeis",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-24T14:30:01+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra",
+    "PIS/Cofins"
+   ],
+   "porque": "",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "2bec96bb4e19",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/"
+   ]
+  },
+  {
+   "titulo": "ICMS no RN: governo muda prazo para petróleo e gás e redefine base de cálculo de bebidas a partir de janeiro",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUxTZW01ZnJoZTZSdDJyWFlWWEh1ZEZQejZGdGlKVzA2azNsVmU2R1hpQ0UtaFNab0Z3YmMyaXJPZmNndnlyRFlvajBSd0lhVFpOMjdRZTFMMUZMYXE1SlVrTHpvdjF6WjRLaDVZZlZfWDBic095Yjlfa0F2QTc4NE5sYjl3X2dpQzdjVG52SzBJWVVldHAtYQ?oc=5",
+   "fonte": "Portal 98 FM Natal",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-24T16:36:00+00:00",
+   "esfera": "Estadual",
+   "uf": "RN",
+   "tags": [
+    "Prazo",
+    "ICMS"
+   ],
+   "porque": "Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "6c0145be7f9a",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUxTZW01ZnJoZTZSdDJyWFlWWEh1ZEZQejZGdGlKVzA2azNsVmU2R1hpQ0UtaFNab0Z3YmMyaXJPZmNndnlyRFlvajBSd0lhVFpOMjdRZTFMMUZMYXE1SlVrTHpvdjF6WjRLaDVZZlZfWDBic095Yjlfa0F2QTc4NE5sYjl3X2dpQzdjVG52SzBJWVVldHAtYQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Alagoas publica três decretos sobre ICMS: cadastro de contribuintes, charque em Pernambuco e gado em confinamento",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObktWQlVBWF9QYWVkTUZpby1wemJpM2NlMjZ0WWdBUzNUTi1TSmhnb2oyLU45Yi12NUU5a1dySnFVTHB4NjB1MzlqMnJlbkRCVnZEU2pyLWNjVDlwMUVfY3RyMnRvdzNSc0tHQ2ZqbFp4OUhUOTlHM004ek9jTHlZdDQzSG53aGx3NXJBQzdOTEFZRG1EM0RQVVVlVVN5eGZQbUEzaGUwWHNaQ2M?oc=5",
+   "fonte": "atlaspublico.com.br",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-23T17:12:13+00:00",
+   "esfera": "Estadual",
+   "uf": "PE",
+   "tags": [
+    "ICMS",
+    "Legislação estadual"
+   ],
+   "porque": "Mudança na lei do estado. Verifique se algum cliente opera ali.",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "554275e4fb89",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObktWQlVBWF9QYWVkTUZpby1wemJpM2NlMjZ0WWdBUzNUTi1TSmhnb2oyLU45Yi12NUU5a1dySnFVTHB4NjB1MzlqMnJlbkRCVnZEU2pyLWNjVDlwMUVfY3RyMnRvdzNSc0tHQ2ZqbFp4OUhUOTlHM004ek9jTHlZdDQzSG53aGx3NXJBQzdOTEFZRG1EM0RQVVVlVVN5eGZQbUEzaGUwWHNaQ2M?oc=5"
+   ]
+  },
+  {
+   "titulo": "Piauí prevê economizar R$ 5,28 bilhões até 2030 e define divisão do IBS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1R2Wm93TjF1NDhpaGpjZ05fLXd1Yno1dWFJR25UWVgyWUFzbzJkVy1tZnc5ZllrMzRxaS04OThrS1hTSXhycE9xd2QyZG9zQTUtM2t0eUkyQTJKeW9JMWpaWG5wS3NTOWtheHdmcHJRWEpneDdoWkdlaC13ZnBUN2swOTk2MWhONy1US1pOalRJTFpGeVlQbTlUeDBHY2xWYXN4Y2RHLU82SzZNdjdyT3RXcng2bW04?oc=5",
+   "fonte": "Jornal Diário do Povo",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-23T18:05:00+00:00",
+   "esfera": "Federal",
+   "uf": "PI",
+   "tags": [
+    "IBS"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "1787aec2d8ce",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1R2Wm93TjF1NDhpaGpjZ05fLXd1Yno1dWFJR25UWVgyWUFzbzJkVy1tZnc5ZllrMzRxaS04OThrS1hTSXhycE9xd2QyZG9zQTUtM2t0eUkyQTJKeW9JMWpaWG5wS3NTOWtheHdmcHJRWEpneDdoWkdlaC13ZnBUN2swOTk2MWhONy1US1pOalRJTFpGeVlQbTlUeDBHY2xWYXN4Y2RHLU82SzZNdjdyT3RXcng2bW04?oc=5"
+   ]
+  },
+  {
+   "titulo": "Governo do RN renova até o fim de 2027 regra que alivia o ICMS de consumidores que geram a própria energia",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVA0bV96Yjl0b0RZeXR0QnRFbGlGcm1MUFByNExucFJDUFBfc0pJRlZhWTV5WFJ1R3Q2cU1JTjdpeEtVeWVNWUE2Wmd5dEtLazNXd0ZsRGVjRElRWmlhbS1PZTdCTE56MXJuT21xNmliR3hScFNPQmhMb2sxREEzSnlWVQ?oc=5",
+   "fonte": "CPG Click Petróleo e Gás",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-24T12:34:00+00:00",
+   "esfera": "Estadual",
+   "uf": "RN",
+   "tags": [
+    "ICMS",
+    "Obrigação acessória"
+   ],
+   "porque": "Envolve declarações entregues ao fisco. Confira se muda algo na rotina.",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "5ead0bf3d502",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVA0bV96Yjl0b0RZeXR0QnRFbGlGcm1MUFByNExucFJDUFBfc0pJRlZhWTV5WFJ1R3Q2cU1JTjdpeEtVeWVNWUE2Wmd5dEtLazNXd0ZsRGVjRElRWmlhbS1PZTdCTE56MXJuT21xNmliR3hScFNPQmhMb2sxREEzSnlWVQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Elmano assina decreto que permite parcelar ICMS das vendas de dezembro em três vezes no Ceará",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSDBpVVVsZkYzb0tQbFBOQ19nbUJUWkxpaUJPS0RHOUpXVFFKczM0SWQ0dVFmcGJmRDBldnpnV0M2SFl4bDl0QmNUdEV2SlhmNklIblpEZXJUd2gyUFFXTzRSbENidW9kWmNrdUpCcHFRcUFUcTQzaTRpam5ETEZyb0NsOGFQajQ5ZjFoeklIZk1jU0Jpam8wTTRfQ2MwT056R2FfdHFtSkY5X1hxTk8tdFJ1S2pkdW1tNUtfY19PUl9DRTJERnNCRF9BdzgtczFON05nSnZndGQ5NndxV3RhVHJJT1NZbldYQ0gtemlENA?oc=5",
+   "fonte": "Diário do Nordeste",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-24T13:02:50+00:00",
+   "esfera": "Estadual",
+   "uf": "CE",
+   "tags": [
+    "ICMS",
+    "Legislação estadual"
+   ],
+   "porque": "Mudança na lei do estado. Verifique se algum cliente opera ali.",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "901bfd69f8ad",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSDBpVVVsZkYzb0tQbFBOQ19nbUJUWkxpaUJPS0RHOUpXVFFKczM0SWQ0dVFmcGJmRDBldnpnV0M2SFl4bDl0QmNUdEV2SlhmNklIblpEZXJUd2gyUFFXTzRSbENidW9kWmNrdUpCcHFRcUFUcTQzaTRpam5ETEZyb0NsOGFQajQ5ZjFoeklIZk1jU0Jpam8wTTRfQ2MwT056R2FfdHFtSkY5X1hxTk8tdFJ1S2pkdW1tNUtfY19PUl9DRTJERnNCRF9BdzgtczFON05nSnZndGQ5NndxV3RhVHJJT1NZbldYQ0gtemlENA?oc=5"
+   ]
+  },
+  {
+   "titulo": "Reforma tributária: CBS e IBS só começam a ser cobrados em 1º de março de 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcVQtZzM2Zm9OaWtkWWlMbkpqUzJzUlBhQk5mdlJuMmNLQXNPWGVHeGdhc2ZGUFY2NDhaM0Y4N3hmYWM1OXc0NEw0NzhZQWpJZFB5Vkh2VkFxQlNwZDZwMGFsMFhscjlqMEJQNURqS0kwY05tcTd1STEwMW5OUVgtMV9n?oc=5",
+   "fonte": "Jornal Plural",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-24T13:39:08+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Reforma Tributária"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "b255779405f4",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcVQtZzM2Zm9OaWtkWWlMbkpqUzJzUlBhQk5mdlJuMmNLQXNPWGVHeGdhc2ZGUFY2NDhaM0Y4N3hmYWM1OXc0NEw0NzhZQWpJZFB5Vkh2VkFxQlNwZDZwMGFsMFhscjlqMEJQNURqS0kwY05tcTd1STEwMW5OUVgtMV9n?oc=5"
+   ]
+  },
+  {
+   "titulo": "Reforma Tributária: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnZ6Um9adk9LV0R6TW5OQ05kVkloaC1ERkNPMlIwMXVyblFWZ3kyQ3dWdjI1U25RRDUzZ3l4OUNONU9HY00xZnA4YnpfTXRUQXBrUlNxYkZsVXcxQUtpMHZaVy1TY0UxYUpob29VclIwZTl4OGlhNXhBMl9DeEZWN2l6eFBhUld5Sk1CRTNVOUFhcmZVYmJTeTlsOEtfZ2xnSUhIZUlQVUZPVU9SS01LVVhHaDlidjRTak8yWmtmNkliMmpudkRLYldzNi12Vk93Z3FZYmhJQ29GQWdwbzVKVw?oc=5",
+   "fonte": "Sistema FENACON",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-24T13:50:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Imposto Seletivo",
+    "Reforma Tributária"
+   ],
+   "porque": "Pode encarecer produtos específicos a partir de 2027. Veja se algum cliente é afetado.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "CidadeVerde.com",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQXzZsOHJjQmdmUlFlS1l5ZDh0S0RHNXVSMG5KbUpNTTJpWDloOGdlb3JyRTI0cVpPQzRQWkpET05BODZrRER3b0hPcDJYV1daekVYTThBTk5ucmhJeV9fS3pyMlpyZk81Q3B6Y3pSRWlxV1lkYjc1V2tQQ1I4cmw1VURlemdyeVQ3R1VCQTlmaUtabG5PeURqN01nUGhWMEZxOTl0b3NKOXZTUm9xN2lTMWlJckhUM2FjbE5nMlRzcnVEdEZlU3Awdml0cUh0TWlGYUZGX0tHMV9mcVNBWERWOE5meGhuQQ?oc=5"
+    }
+   ],
+   "id": "ffb2c1df0f88",
+   "n_fontes": 2,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnZ6Um9adk9LV0R6TW5OQ05kVkloaC1ERkNPMlIwMXVyblFWZ3kyQ3dWdjI1U25RRDUzZ3l4OUNONU9HY00xZnA4YnpfTXRUQXBrUlNxYkZsVXcxQUtpMHZaVy1TY0UxYUpob29VclIwZTl4OGlhNXhBMl9DeEZWN2l6eFBhUld5Sk1CRTNVOUFhcmZVYmJTeTlsOEtfZ2xnSUhIZUlQVUZPVU9SS01LVVhHaDlidjRTak8yWmtmNkliMmpudkRLYldzNi12Vk93Z3FZYmhJQ29GQWdwbzVKVw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Governo do Ceará reedita parcelamento do ICMS de Natal para preservar caixa do varejo",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVp1aUticllHSVBsMHVqTWV2UW5UbU1SdWZKeHB1QkhNQjBZa0RrdzdNRzJDZ08tczNLSmYxemo3OE9aREJfeWp4Nzh3U2lnOG92bldQcld2dklEU2QwQ0k0YnRtcVZaYzNpbWdCN2h0MnF4RGdlcGJFTWtHdWtmZA?oc=5",
+   "fonte": "Economic News Brasil",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-24T15:07:00+00:00",
+   "esfera": "Estadual",
+   "uf": "RN",
+   "tags": [
+    "ICMS",
+    "Parcelamento/Transação"
+   ],
+   "porque": "Oportunidade de regularizar dívidas com condições melhores. Observe o prazo de adesão.",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "d430da6576fc",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVp1aUticllHSVBsMHVqTWV2UW5UbU1SdWZKeHB1QkhNQjBZa0RrdzdNRzJDZ08tczNLSmYxemo3OE9aREJfeWp4Nzh3U2lnOG92bldQcld2dklEU2QwQ0k0YnRtcVZaYzNpbWdCN2h0MnF4RGdlcGJFTWtHdWtmZA?oc=5"
+   ]
+  }
+ ],
+ "destaques": [
+  0
+ ],
+ "fixados": [
+  {
+   "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
+   "resumo": "Publicada em 29/10/2026. Retira diversos produtos do regime de substituição tributária do ICMS em São Paulo, com efeitos a partir de 01/02/2027.",
+   "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx",
+   "fonte": "SEFAZ-SP · Legislação",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-10-29T12:00:00+00:00",
+   "esfera": "Estadual",
+   "uf": "SP",
+   "tags": [
+    "Exclusão da ST",
+    "ICMS",
+    "Legislação estadual"
+   ],
+   "porque": "A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).",
+   "pontos": 13,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "fx-18c93218ee60",
+   "fixo": true,
+   "vigencia": "2027-02-01"
+  }
+ ],
+ "calendario": [
+  {
+   "data": "2027-02-01",
+   "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
+   "providencia": "A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).",
+   "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx",
+   "uf": "SP"
+  }
+ ],
+ "anterior": "2026-12-23"
+}

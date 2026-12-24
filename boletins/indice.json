@@ -1,6 +1,192 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-24",
+   "gerado_em": "2026-12-24T14:17-03:00",
+   "n_itens": 16,
+   "n_alto": 1,
+   "itens": [
+    {
+     "titulo": "Prazo para emissão de notas fiscais é prorrogado para março de 2027",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "Prazo",
+      "NF-e/NFS-e",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Convênio ICMS 110/2007",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "",
+     "tags": [
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Governo de Goiás facilita perdão de dívidas de ICMS a produtores rurais – Secretaria da Economia",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Lei de Goiás redefine devedor contumaz: dívida de ICMS de R$ 1 milhão e prazo de 30 dias para defesa",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra"
+     ]
+    },
+    {
+     "titulo": "RESOLUÇÃO Nº 0037/2026-GSEFAZ",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "AM",
+     "tags": [
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Governo do Ceará anuncia parcelamento do ICMS para comerciantes em três vezes; veja datas",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "CE",
+     "tags": [
+      "ICMS",
+      "Parcelamento/Transação"
+     ]
+    },
+    {
+     "titulo": "Decreto nº 13.219 fixa salário mínimo de 2027 em R$ 1.743 e define dois valores por hora",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "PIS/Cofins"
+     ]
+    },
+    {
+     "titulo": "ICMS no RN: governo muda prazo para petróleo e gás e redefine base de cálculo de bebidas a partir de janeiro",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Alagoas publica três decretos sobre ICMS: cadastro de contribuintes, charque em Pernambuco e gado em confinamento",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "PE",
+     "tags": [
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Piauí prevê economizar R$ 5,28 bilhões até 2030 e define divisão do IBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "PI",
+     "tags": [
+      "IBS"
+     ]
+    },
+    {
+     "titulo": "Governo do RN renova até o fim de 2027 regra que alivia o ICMS de consumidores que geram a própria energia",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "ICMS",
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Elmano assina decreto que permite parcelar ICMS das vendas de dezembro em três vezes no Ceará",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "CE",
+     "tags": [
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Reforma tributária: CBS e IBS só começam a ser cobrados em 1º de março de 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Governo do Ceará reedita parcelamento do ICMS de Natal para preservar caixa do varejo",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "ICMS",
+      "Parcelamento/Transação"
+     ]
+    }
+   ],
+   "links": [
+    "https://jornalcontabil.com.br/noticia/prazo-para-emissao-de-notas-fiscais-e-prorrogado-para-marco-de-2027/",
+    "https://www.in.gov.br/web/dou/-/ato-cotepe/pmpf-n-33-de-23-dezembro-de-2026-752640124",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1pSVU1IdlJLdTJETDRIdkpWRGpCZWZVYU1qdGxmX3llVi1DbWg3UnFjNHNCclFNY1FKeEhsOHdGZnNOcHJ0OVRJb3pfSzloMjhPWGhYaXNrVldlT3JoSU1jZmlhVXVaMUFsTFRpRU4yUDJjb245WW5vTUw0U1EzT0VRVV9LVnhSNThDLVB6NVN0LVBvYmhYSFdvSFg1QkVKQ2thTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWpQSDNzTEc5ZWR6YVdLUm9CemE0VkxIWDBHQkxUa1AwcGZjcElaTngzcndvQzFBX3pwV2ZIczdPUDktdVduNEZ2OWY3aTZIQ21DMHU1b3JPbmhzb2NQNTZpdTdMa1g3ZmN2ekdNTllXa2tTdXY0NWlGbHQ0SUs1a0lZX21wU3ZJOXFuM0lHbnJVSF95RExScmJsZzBJV00wUGMtdFcyZnVyT2llRGV6czYzelc?oc=5",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDhOc1NSMXAwd1VsQVYyNkIzZU9BQlVSVzIyZ3N6ZW9iUlRoWWVNcWV1TzQ4aENhak5PZ2c0aEFwOW1tdVd3WUs2S29FOW13WHR1TEFwSkd6WlpzSGEtNVdodXBaeEZoLUZwcDIwLTV0QWVpM0lSS2FNVTFfUmpmTmZVU0c0NEtBM1oyWU9zVFltRjBuR0JHMVlmcHAwRzBGVDVMbExEdXRfSWppRm5paHJRNWk4MzZfMWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0tEWDFaeE1SdTZRaW9Mclk4ZEdnTHRoLVpDV3JtdXpVd0FhUmV4YllqM28zc0hUZ2VjQ3JUZUZ1d21aSWRUWkp2UjRjNnROWGVaUTdwVzJxSVFGb1BFeUdUOEFxQzF2djJBYlNDaFIzbV9OeVJOQkhQU2l2VE8tUi1UZTNDWm91WGhHN1lIZmluRmYtaGtGSU1XSHlNblZZZzQyNV8tdVpWYTAyek1GYnhzckstMmdoQmfSAcgBQVVfeXFMTzhHcThldkt4U0Z2NHBCZHRWSzJfd0xOLVlQUGFaOHJEMDJwb2RQUGVGS0lTdEt5am5tUHNqMTUwVXJYcmlqSEZxVXgwY0NvZ0JEdjJwZHM4X25VY1MtYWtkRmNIc1JVNm9EZ012b2FvZmVjUElBTHFEOGVvSkpmaGVBcWdFd2pRSW5jSUpWTlpTT1lQZ3NsblBDMk9OUy11UjM5c3BoY0pmb3UxeTRCQlFFYVRWTi1RWEFtU1B4NkVyUmpKWENnaTE?oc=5",
+    "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUxTZW01ZnJoZTZSdDJyWFlWWEh1ZEZQejZGdGlKVzA2azNsVmU2R1hpQ0UtaFNab0Z3YmMyaXJPZmNndnlyRFlvajBSd0lhVFpOMjdRZTFMMUZMYXE1SlVrTHpvdjF6WjRLaDVZZlZfWDBic095Yjlfa0F2QTc4NE5sYjl3X2dpQzdjVG52SzBJWVVldHAtYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObktWQlVBWF9QYWVkTUZpby1wemJpM2NlMjZ0WWdBUzNUTi1TSmhnb2oyLU45Yi12NUU5a1dySnFVTHB4NjB1MzlqMnJlbkRCVnZEU2pyLWNjVDlwMUVfY3RyMnRvdzNSc0tHQ2ZqbFp4OUhUOTlHM004ek9jTHlZdDQzSG53aGx3NXJBQzdOTEFZRG1EM0RQVVVlVVN5eGZQbUEzaGUwWHNaQ2M?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1R2Wm93TjF1NDhpaGpjZ05fLXd1Yno1dWFJR25UWVgyWUFzbzJkVy1tZnc5ZllrMzRxaS04OThrS1hTSXhycE9xd2QyZG9zQTUtM2t0eUkyQTJKeW9JMWpaWG5wS3NTOWtheHdmcHJRWEpneDdoWkdlaC13ZnBUN2swOTk2MWhONy1US1pOalRJTFpGeVlQbTlUeDBHY2xWYXN4Y2RHLU82SzZNdjdyT3RXcng2bW04?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVA0bV96Yjl0b0RZeXR0QnRFbGlGcm1MUFByNExucFJDUFBfc0pJRlZhWTV5WFJ1R3Q2cU1JTjdpeEtVeWVNWUE2Wmd5dEtLazNXd0ZsRGVjRElRWmlhbS1PZTdCTE56MXJuT21xNmliR3hScFNPQmhMb2sxREEzSnlWVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSDBpVVVsZkYzb0tQbFBOQ19nbUJUWkxpaUJPS0RHOUpXVFFKczM0SWQ0dVFmcGJmRDBldnpnV0M2SFl4bDl0QmNUdEV2SlhmNklIblpEZXJUd2gyUFFXTzRSbENidW9kWmNrdUpCcHFRcUFUcTQzaTRpam5ETEZyb0NsOGFQajQ5ZjFoeklIZk1jU0Jpam8wTTRfQ2MwT056R2FfdHFtSkY5X1hxTk8tdFJ1S2pkdW1tNUtfY19PUl9DRTJERnNCRF9BdzgtczFON05nSnZndGQ5NndxV3RhVHJJT1NZbldYQ0gtemlENA?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcVQtZzM2Zm9OaWtkWWlMbkpqUzJzUlBhQk5mdlJuMmNLQXNPWGVHeGdhc2ZGUFY2NDhaM0Y4N3hmYWM1OXc0NEw0NzhZQWpJZFB5Vkh2VkFxQlNwZDZwMGFsMFhscjlqMEJQNURqS0kwY05tcTd1STEwMW5OUVgtMV9n?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnZ6Um9adk9LV0R6TW5OQ05kVkloaC1ERkNPMlIwMXVyblFWZ3kyQ3dWdjI1U25RRDUzZ3l4OUNONU9HY00xZnA4YnpfTXRUQXBrUlNxYkZsVXcxQUtpMHZaVy1TY0UxYUpob29VclIwZTl4OGlhNXhBMl9DeEZWN2l6eFBhUld5Sk1CRTNVOUFhcmZVYmJTeTlsOEtfZ2xnSUhIZUlQVUZPVU9SS01LVVhHaDlidjRTak8yWmtmNkliMmpudkRLYldzNi12Vk93Z3FZYmhJQ29GQWdwbzVKVw?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVp1aUticllHSVBsMHVqTWV2UW5UbU1SdWZKeHB1QkhNQjBZa0RrdzdNRzJDZ08tczNLSmYxemo3OE9aREJfeWp4Nzh3U2lnOG92bldQcld2dklEU2QwQ0k0YnRtcVZaYzNpbWdCN2h0MnF4RGdlcGJFTWtHdWtmZA?oc=5"
+   ],
+   "busca": "prazo para emissao de notas fiscais e prorrogado para marco de 2027 ato conjunto rfb/cgibs nº 27 altera o cronograma de obrigatoriedade dos documentos fiscais eletronicos; mudanca tambem alcanca empresas do simples nacional. o post prazo para emissao de notas fiscais e prorrogado para marco de 2027 apareceu primeiro em jornal… ibs prazo nf-e/nfs-e simples nacional convenio icms 110/2007  icms legislacao estadual governo de goias facilita perdao de dividas de icms a produtores rurais – secretaria da economia  icms lei de goias redefine devedor contumaz: divida de icms de r$ 1 milhao e prazo de 30 dias para defesa  prazo icms congresso tera comissao sobre protecao de dados e inteligencia artificial o congresso nacional tera uma comissao mista para tratar de protecao de dados e inteligencia artificial. a resolucao do congresso nacional 1/2026, que cria a comissao, foi publicada nesta quarta-feira (23) no diario oficial da uniao. a publicacao tambem traz… nova regra resolucao nº 0037/2026-gsefaz  legislacao estadual governo do ceara anuncia parcelamento do icms para comerciantes em tres vezes; veja datas  icms parcelamento/transacao decreto nº 13.219 fixa salario minimo de 2027 em r$ 1.743 e define dois valores por hora decreto fixa o salario minimo de 2027 em r$ 1.743 por mes e r$ 58,10 por dia. piso por hora muda em 16 de dezembro com a troca do divisor de 210 para 200. leia mais em… nova regra pis/cofins icms no rn: governo muda prazo para petroleo e gas e redefine base de calculo de bebidas a partir de janeiro  prazo icms alagoas publica tres decretos sobre icms: cadastro de contribuintes, charque em pernambuco e gado em confinamento  icms legislacao estadual piaui preve economizar r$ 5,28 bilhoes ate 2030 e define divisao do ibs  ibs governo do rn renova ate o fim de 2027 regra que alivia o icms de consumidores que geram a propria energia  icms obrigacao acessoria elmano assina decreto que permite parcelar icms das vendas de dezembro em tres vezes no ceara  icms legislacao estadual reforma tributaria: cbs e ibs so comecam a ser cobrados em 1º de marco de 2027  ibs cbs reforma tributaria reforma tributaria: cobranca dos novos tributos comeca em 1º de marco de 2027; fenacon e cfc reforcam atuacao no stf  imposto seletivo reforma tributaria governo do ceara reedita parcelamento do icms de natal para preservar caixa do varejo  icms parcelamento/transacao"
+  },
+  {
    "data": "2026-12-23",
    "gerado_em": "2026-12-23T14:18-03:00",
    "n_itens": 12,
