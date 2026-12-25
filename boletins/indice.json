@@ -1,6 +1,82 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-25",
+   "gerado_em": "2026-12-25T14:18-03:00",
+   "n_itens": 6,
+   "n_alto": 0,
+   "itens": [
+    {
+     "titulo": "RN fixa prazos de antecipação do ICMS para empresas de petróleo e gás e muda regra de vencimento em dezembro",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "Vencimento",
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "MG define valores de referência do ICMS para cervejas e chopes até junho de 2027",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Fazenda do RN manda Companhia Energética antecipar parte do complemento de ICMS até 4 de janeiro de 2027",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "PLP 342/2026: diferimento do IBS e da CBS nos produtos in natura como exigência de neutralidade",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Benefício fiscal"
+     ]
+    },
+    {
+     "titulo": "Minas Gerais amplia em 159 mil litros cota de diesel com benefício de ICMS para Coletivos São Lucas, de Belo Horizonte",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "MG",
+     "tags": [
+      "ICMS"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMWk0akJySTM3V3V3NmwyVDFkMkNoSUU2YnczRi1SRmVEdXNLdVlNWGFOUGFjdTVCNG1Jd3FUQ25XWXpubHBONFZSRjdJVGNxbDV2bmFPSzJTcVVuYkdPUHNET3pTb0gyQ0ppcVBSTEV0U1dYYXRwV0NGcXRxUnpJYkJnUHZuNmR5STd1OVNTUnFDNk1fTmEwTEI2XzVnUmNsNTJZWGtWUWIzMUdmVXc?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWjFIMFl5am01NFRyYTBENDJsaEYyQUdKNmdzR0pzWnNnMzJVVE1XdHVfNU1tSXZKYVhqeWQwd0NiU0VYX1VTZ2ZJeGJnR1pQZkRsTkpFNVYzOTQ1aTBZaGVLcXJDbm9ZWF91LVZJZ2ZfYnlyeXlfUl84Ym5UaExLQk1KMEx3bTRwdUQxcFV4b0hqeUVCSmh0Y3czRjg5ajVQNHY5eEw3bGxmcENweExz?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1RWQ251Q1dQTHo4bjRUcGhzY2dzcGVRRDhPUTFzSThzTDVIVVBOaFNJSFdIRnRfeEFxVzIyTVdJQjVMZXN2NVRqSkIxU21UQVJhVUl1aER0ZEw0RDYtM2d3bG1wdmlJb0hIcDI2TnpkbXBHTTJRTFFTOWNRRE9aT2luQ3lCTTlQbFh3TmFUYkRoNVlqYVowMVRxUUtsMmJlbm51azhqMkIzWEtvTVVwOUh3VkY?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRnEtb2NWdjlxeDJMYUNCTDdhWld5RWsteWJ5bkd4OEtac1FSOW1RTHZqaHJVWC0yTzUzRW4ybVZPc1V1UTBOQ01nWFVWUUlkb2JYOEhpYlNjQ0VqSXFtZ0FIVTFZaDFJenZXOWRjMVJuamV2a1BSWVJpWk1ZenVSRVdXNzBOc1MxTi1CWkZvWVhIWXhsa3h3S3ZhU0ozbVN6Tm9ub1hYbG40N2cyc0wwdHRnMzdBNWlGRlNyNUFtWjlOaFJEaVNBU2NmZGhkbUZ3cHpXV3lybnFhcm5BbWxxT2NGVnpJajlBbk9Tb2xMU0lxUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN2g1a3FPa2xNUXRBTVBaTkVHbUdRYnJmUzREMzMxTWhGWWk5RGpyVWJ3aEJaeVV1UTNaMVJHN2VMYklWX1YtT1RudDA0WVkxWjB3UlM0ZlNKSDVjMi1MVzVzMzlKTGdQRnZrckt5eTh0dDY2SElaVGpzOVZPd2ZJVEZ3S1c5N0lhRk1fM0JFSG10NDFRenlVVm9OZGFzb2tobUpSNWhsNXd3WUlBRnV1WDV1S0t4aHJwRXdiX1pzMXY1RUVSV2FBTnc2OA?oc=5",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQODc0Zk94Vmc4N2JYdGN1YzU0aWI0VVhCRzR5VGpiRjlRQ3RVSkk4Tng2MXdXQzk2Y25FWHU3TEQ3TEVPbEhRSHRzUXBzMXZGTWFTc0NIT2ZQVUFDanVUMjhNUkdSSzBQbGdGR0lJSnhWNy1vUjV5eW51ZjBVQXFjcXBQTFRDc2FrRFhvdmUwems1eWc4WVJ6VG44WVJQRDNwUWFhN1BXc0hXcXdWbG1ranR5Z1FPd0ZhUDZiZU9zMUJNWEt3WEF1bDlpR1pmM3ItcXhhX3d5S1VQbkR5b3BaWjRKSW8tck51bTBWWDhJN1dnZ3hKTVHSAfsBQVVfeXFMTS0tWFhBOVVEUlI0QW9tVFNPNlYyUllYdVZCUnllTWstMDdMV1dTbVZWWEJFTjZzdk96NkQwY25rbGdHWGpYQWppREk1Y3I0bEoyMUFOS09CNzZGUi1RUXFsSkZRb1VQM21feHQtTjYybldnWVRmWjl2YUJTUGZldXV1N2hRUHo3X2I1RnE3N0JNSG1GNEI5Y1FGbjk2a1BoTGhieWxaQlQ2WktQZ0xqcGNFRTFqOEpDUzkzQ2lCMzB4VE9iQVl6c1pTRVNfNHdIQS1uTV9RVFhLWENValpwcUlpLUJYcDBXZC1zT3lJUE9NTVNFNXdhUUlMRW8?oc=5"
+   ],
+   "busca": "rn fixa prazos de antecipacao do icms para empresas de petroleo e gas e muda regra de vencimento em dezembro  vencimento prazo icms mg define valores de referencia do icms para cervejas e chopes ate junho de 2027  icms fazenda do rn manda companhia energetica antecipar parte do complemento de icms ate 4 de janeiro de 2027  icms comunicado conjunto receita federal do brasil – rfb e comite gestor do ibs – cgibs  ibs reforma tributaria plp 342/2026: diferimento do ibs e da cbs nos produtos in natura como exigencia de neutralidade  ibs cbs beneficio fiscal minas gerais amplia em 159 mil litros cota de diesel com beneficio de icms para coletivos sao lucas, de belo horizonte  icms"
+  },
+  {
    "data": "2026-12-24",
    "gerado_em": "2026-12-24T14:17-03:00",
    "n_itens": 16,
