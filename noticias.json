@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T17:05:53.827601+00:00",
+ "atualizado_em": "2026-12-27T19:59:48.441423+00:00",
  "noticias": [
   {
    "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
@@ -25,6 +25,63 @@
    "id": "fx-18c93218ee60",
    "fixo": true,
    "vigencia": "2027-02-01"
+  },
+  {
+   "titulo": "Reforma tributária: Toffoli mantém cobrança de IBS e CBS em janeiro",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDQyM0t2MTNzM29yWXpNVC1wNGMwZWhQNjBKT0s0U3FVcDZFZC02bGdwanpRbFd0RjhRcHY1ajhHNkZHQ2x0VVRWbm1STVRwbWpMQURxVzNCRnM0SnJuWFEzcEpzV2hOcWJrbkRWTXB1R19JVDJxYUJMbS1fQ05NZWVueTEyWS1seGRFeWR0dmpkb0x3NGtqNGJhaFpmUEI4Y052cW1adk5Ed2JCN3c?oc=5",
+   "fonte": "Migalhas",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-27T19:04:03+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Reforma Tributária"
+   ],
+   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
+   "pontos": 5,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "Jornal Contábil",
+     "link": "https://jornalcontabil.com.br/noticia/brindes-e-doacoes-entram-na-reforma-tributaria-entenda-quando-havera-cobranca-de-ibs-e-cbs/"
+    },
+    {
+     "fonte": "Omie",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWxKa1F3WlJtaThNS0YyMEUzV1BYRFR5cWFpVWFFVVFPQmJpcHdKQ3NPLXlkdUw5aGZyalkxUTlTQWhoTEYyMjNUQnNCclptQldkbkVpeVY1UmVsOTQ3OEExaUZSdG41LXJYdHg0eFJzdVJMRGpWRV9xbTJlaHVxeVEtcjU?oc=5"
+    },
+    {
+     "fonte": "MilkPoint",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMm9HS3ZXTlZhNmR6bHVvTXR6aTlqdXVpYi1QZ2w1S05ybldTV0k0emQ2WHpVVWVWTDRhNlhubEVDQXFEN2FKRTNOTFpXSU9lekY4ckt2MGlmR3Rub0ZUMjJWMkw1X1N2dDU0OTQ3NXpIRlNEMmtqcTZ6NXhxa0FWWkM2bEpidnpYZy1Qbldub0UwclFVOGJsZkVKOW9Gc09USGQ5RnVucFh6bXVQSFhnaGswTlcxb0hkcktxQWFaRWhodjktelNpWTl2S1ZsT0JLdXRNelFWMkF0ckk?oc=5"
+    },
+    {
+     "fonte": "IOB Notícias",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03Ml9pMkFSNHY5T2tSNGtPeDNCQno4aGFZdml0TjNSa2toM3o5UC1GMnVfazJTNDRSU3VUTERHejRtcXE0WkRTN1FxSDFYX1BTczdnWF9wVzVJUUEtb29zdGl5bk1zcUxwcG9EQzBrTGF4ZGlU?oc=5"
+    },
+    {
+     "fonte": "Conselho Regional de Contabilidade do Maranhão",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkF2cnlyREc5S1VxSnh5NHR1X21nd1Vnb1dtZi1ueE13bHI3cXh5LTRkRDRuczhBZ2ZZanBUVF9jNUlpOE9kS2JFUENOelgyNUFHUmNWWXZXUTY0d0lDd0J6MEkyU2dob3poNjFUcFE3ZW1Ta1ZEODRReldLNVVxb1VaY20zdllIdjBnVW9QRkFnamhmQVZfLXpUUl9pbFNpTC1QRkQ2YnEyc0Q5NFNqOUg4dXoyRW9zeTNGTQ?oc=5"
+    },
+    {
+     "fonte": "LegisWeb",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhRlQyaHJmTmVDZzU5SkRlUzZzaVpRdGJMV2VDY3FieVlBVzIycm56Tzc2UHBJUVdZVzV3dkQ0anFIZmJDYkFsbV80MlNvVTZLUkZVd0s5MXM?oc=5"
+    },
+    {
+     "fonte": "STF",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmtWTDltWGdBUUQ5cG1RUGhfSlRhTmx4ZWRwMWMzMFdoTE9YdTVMNUd0Q2lhT3U5QXRJbm9sWWZ0R3lZOU9COUlrV29QRGV2d25CLXlwVVRvMkpfM2Y5MFBPU0NZaEdJbndxaFE1Ylgyc0xQZ2JUb2d4VjlOTmdMN3FMMU8yVW5EU3Y2X2wwdTBlbmI3YUZTZ3Y0U2lvN2JVLWMzeFBGZTBTdw?oc=5"
+    },
+    {
+     "fonte": "stf noticias",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmtWTDltWGdBUUQ5cG1RUGhfSlRhTmx4ZWRwMWMzMFdoTE9YdTVMNUd0Q2lhT3U5QXRJbm9sWWZ0R3lZOU9COUlrV29QRGV2d25CLXlwVVRvMkpfM2Y5MFBPU0NZaEdJbndxaFE1Ylgyc0xQZ2JUb2d4VjlOTmdMN3FMMU8yVW5EU3Y2X2wwdTBlbmI3YUZTZ3Y0U2lvN2JVLWMzeFBGZTBTdw?oc=5"
+    }
+   ],
+   "id": "4bf67580bab3",
+   "n_fontes": 9
   },
   {
    "titulo": "GCAP 2027 e Ganho de Capital em Imóveis: Apuração, DARF 4600, Isenções e Declaração",
@@ -250,12 +307,12 @@
    "impacto": "medio",
    "outras_fontes": [
     {
-     "fonte": "Vanguarda do Norte",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUQ4SWE4VzVvb2wyMGtIZGs3NTc3N2FvMktUZTZhdWVndjdlRXZhYzQyY3pBS1RXRmxOYXAtd2cxbDB0LTBCeGQ2dW12YmZDUWNjdENMWHhyQUdPLWx6Skl6SkVza0lwRHNncjdZVTNycnQwZlRESXAwZmdJSXRadDBCYThseWp0MVdvRjNzT0l3TG9EcDhlcndhNTJxajA4ZWtIaGFJc3haQ0d1dGFCdlVEeUc?oc=5"
-    },
-    {
      "fonte": "Am em Pauta",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLTJWekdvZXVwYkphQlZKSlVuNEtRZHU5c1RTdWNuenlUVTEwOU40azIyR2YzS3IyRmJxX0xUWmg0WEtKY3EtNWJjaXphaklnVlg3MVNLb2lmdFNocVBXYk5VdUJ1dHFTY2xNdGNmekpJUFBadnJnelhRRkcwLWkyTXRvX2RGQ1I2WEJGUGxzSkpuMlRyc3A4bFlqTXkxTHpDQ1dKaUR3RUpBLUFUNWVyX2QxdzQxdUdhZkdNSzZZQmFQSmdoZjA0LWwtR2ZqQS1HMUJTV1lxbDF4MU0?oc=5"
+    },
+    {
+     "fonte": "Vanguarda do Norte",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUQ4SWE4VzVvb2wyMGtIZGs3NTc3N2FvMktUZTZhdWVndjdlRXZhYzQyY3pBS1RXRmxOYXAtd2cxbDB0LTBCeGQ2dW12YmZDUWNjdENMWHhyQUdPLWx6Skl6SkVza0lwRHNncjdZVTNycnQwZlRESXAwZmdJSXRadDBCYThseWp0MVdvRjNzT0l3TG9EcDhlcndhNTJxajA4ZWtIaGFJc3haQ0d1dGFCdlVEeUc?oc=5"
     }
    ],
    "id": "f0b1a3e3da3f",
@@ -528,12 +585,12 @@
    "impacto": "medio",
    "outras_fontes": [
     {
-     "fonte": "NB Notícias",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVdGZW4zYzNucEhzSVFiRFJWRVJLY052TE0wa2tvVHgzVWxmRzE5UUV5VHRQZ2lBM0NJbnFxN2d3MTFDZTNQeWt1eTF5aDh3UU8yZ1VySFZXeGtTTE1JOVpPNXFXUF9NdU5Sa2lacHp5cHFkMXgzREpTX0JXcEpkVzFlVC1GQlotYjVwV3hpcG9DZU44ZkMyWk84eUJ6eHZkbGh2ZzdrNVUzQ3hGaHktaQ?oc=5"
-    },
-    {
      "fonte": "DComercio",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3IyLUVKd0RoWkpaTUM5SFEwVDJma05GcU0yXzRWSFh6ZHZuWGI1ZEM2aVFwbWk2andQblhBamk4SGNhemd4enJ6dzFWWFVWTmZoM0VnbnlnSEN4SEE1SFpJb1ljMDI5U19CRjhqZ3VOdURzT1FpXzZZajZXREt6UFFoX0xua3cxNUVGVUJNUXBkWHdnYkhtYWpXZ1RBUzFkVWlDSzVwbHcxbDkxU1ZLRFJ0ZDRnUQ?oc=5"
+    },
+    {
+     "fonte": "NB Notícias",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVdGZW4zYzNucEhzSVFiRFJWRVJLY052TE0wa2tvVHgzVWxmRzE5UUV5VHRQZ2lBM0NJbnFxN2d3MTFDZTNQeWt1eTF5aDh3UU8yZ1VySFZXeGtTTE1JOVpPNXFXUF9NdU5Sa2lacHp5cHFkMXgzREpTX0JXcEpkVzFlVC1GQlotYjVwV3hpcG9DZU44ZkMyWk84eUJ6eHZkbGh2ZzdrNVUzQ3hGaHktaQ?oc=5"
     }
    ],
    "id": "292a00dee24c",
@@ -633,6 +690,30 @@
    "n_fontes": 1
   },
   {
+   "titulo": "Simples Nacional 2027: nova resolução altera regras tributárias e estabelece procedimentos de transição para empresas e MEIs",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMmFCdzg1bU40LXRwZ3llMmd6MmlOUE05dzk5cUF1Q0RqcVJ3Nk9nMXpMeGIycG50N0J3Z1ItS0NBUWV2VlYtdUxzZG9ES1ItTmZoQ1YyUC1mcEcxc2JIeHZrcXBFSEpUN0NlbmYwanUxZWItdWdrcjJkVFFkT3NaOEJFejQ5OUJaUmJxVEhMMndKcnQySE04YzN6MG9uYUtkR0R0blZ2Q1pGZGZ0aWFqdDd6bkE1M0c3MmNwZDYxbUNDUGFiZGplMnBqS3FqRkpCTE90S2czbjYwTnRMVjV1NU1VTXJEM0JLdi01c2ZSUk5mUThZNU5SVFhEeGlka1RfRTdUSGtQS1BiWlRL?oc=5",
+   "fonte": "Click Sergipe",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-25T22:17:32+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra",
+    "Obrigação acessória",
+    "Simples Nacional"
+   ],
+   "porque": "Envolve declarações entregues ao fisco. Confira se muda algo na rotina.",
+   "pontos": 5,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "6aba5a9b9947",
+   "n_fontes": 1
+  },
+  {
    "titulo": "IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?",
    "resumo": "Empresas precisarão controlar estornos, créditos e documentos fiscais para evitar cobranças indevidas O post IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento? apareceu primeiro em Jornal Contábil .",
    "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-o-que-acontece-quando-o-cliente-cancela-uma-compra-depois-do-pagamento/",
@@ -667,14 +748,15 @@
    "uf": "",
    "tags": [
     "IBS",
-    "CBS"
+    "CBS",
+    "Imposto Seletivo"
    ],
-   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
-   "pontos": 2,
+   "porque": "Pode encarecer produtos específicos a partir de 2027. Veja se algum cliente é afetado.",
+   "pontos": 3,
    "reforma": true,
    "fiscal": false,
    "internacional": false,
-   "impacto": "baixo",
+   "impacto": "medio",
    "outras_fontes": [],
    "id": "e41baa707020",
    "n_fontes": 1
@@ -2331,59 +2413,6 @@
    "outras_fontes": [],
    "id": "f1d0985de8cc",
    "n_fontes": 1
-  },
-  {
-   "titulo": "Reforma tributária: Toffoli mantém cobrança de IBS e CBS em janeiro",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDQyM0t2MTNzM29yWXpNVC1wNGMwZWhQNjBKT0s0U3FVcDZFZC02bGdwanpRbFd0RjhRcHY1ajhHNkZHQ2x0VVRWbm1STVRwbWpMQURxVzNCRnM0SnJuWFEzcEpzV2hOcWJrbkRWTXB1R19JVDJxYUJMbS1fQ05NZWVueTEyWS1seGRFeWR0dmpkb0x3NGtqNGJhaFpmUEI4Y052cW1adk5Ed2JCN3c?oc=5",
-   "fonte": "Migalhas",
-   "tipo_fonte": "Portal de notícias",
-   "data": "2026-12-23T16:57:25+00:00",
-   "esfera": "Federal",
-   "uf": "",
-   "tags": [
-    "IBS",
-    "CBS",
-    "Reforma Tributária"
-   ],
-   "porque": "Faz parte da Reforma Tributária: muda notas fiscais, sistemas e cálculo dos impostos sobre consumo.",
-   "pontos": 5,
-   "reforma": true,
-   "fiscal": false,
-   "internacional": false,
-   "impacto": "medio",
-   "outras_fontes": [
-    {
-     "fonte": "Omie",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWxKa1F3WlJtaThNS0YyMEUzV1BYRFR5cWFpVWFFVVFPQmJpcHdKQ3NPLXlkdUw5aGZyalkxUTlTQWhoTEYyMjNUQnNCclptQldkbkVpeVY1UmVsOTQ3OEExaUZSdG41LXJYdHg0eFJzdVJMRGpWRV9xbTJlaHVxeVEtcjU?oc=5"
-    },
-    {
-     "fonte": "MilkPoint",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMm9HS3ZXTlZhNmR6bHVvTXR6aTlqdXVpYi1QZ2w1S05ybldTV0k0emQ2WHpVVWVWTDRhNlhubEVDQXFEN2FKRTNOTFpXSU9lekY4ckt2MGlmR3Rub0ZUMjJWMkw1X1N2dDU0OTQ3NXpIRlNEMmtqcTZ6NXhxa0FWWkM2bEpidnpYZy1Qbldub0UwclFVOGJsZkVKOW9Gc09USGQ5RnVucFh6bXVQSFhnaGswTlcxb0hkcktxQWFaRWhodjktelNpWTl2S1ZsT0JLdXRNelFWMkF0ckk?oc=5"
-    },
-    {
-     "fonte": "IOB Notícias",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03Ml9pMkFSNHY5T2tSNGtPeDNCQno4aGFZdml0TjNSa2toM3o5UC1GMnVfazJTNDRSU3VUTERHejRtcXE0WkRTN1FxSDFYX1BTczdnWF9wVzVJUUEtb29zdGl5bk1zcUxwcG9EQzBrTGF4ZGlU?oc=5"
-    },
-    {
-     "fonte": "Conselho Regional de Contabilidade do Maranhão",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkF2cnlyREc5S1VxSnh5NHR1X21nd1Vnb1dtZi1ueE13bHI3cXh5LTRkRDRuczhBZ2ZZanBUVF9jNUlpOE9kS2JFUENOelgyNUFHUmNWWXZXUTY0d0lDd0J6MEkyU2dob3poNjFUcFE3ZW1Ta1ZEODRReldLNVVxb1VaY20zdllIdjBnVW9QRkFnamhmQVZfLXpUUl9pbFNpTC1QRkQ2YnEyc0Q5NFNqOUg4dXoyRW9zeTNGTQ?oc=5"
-    },
-    {
-     "fonte": "LegisWeb",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhRlQyaHJmTmVDZzU5SkRlUzZzaVpRdGJMV2VDY3FieVlBVzIycm56Tzc2UHBJUVdZVzV3dkQ0anFIZmJDYkFsbV80MlNvVTZLUkZVd0s5MXM?oc=5"
-    },
-    {
-     "fonte": "STF",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmtWTDltWGdBUUQ5cG1RUGhfSlRhTmx4ZWRwMWMzMFdoTE9YdTVMNUd0Q2lhT3U5QXRJbm9sWWZ0R3lZOU9COUlrV29QRGV2d25CLXlwVVRvMkpfM2Y5MFBPU0NZaEdJbndxaFE1Ylgyc0xQZ2JUb2d4VjlOTmdMN3FMMU8yVW5EU3Y2X2wwdTBlbmI3YUZTZ3Y0U2lvN2JVLWMzeFBGZTBTdw?oc=5"
-    },
-    {
-     "fonte": "stf noticias",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmtWTDltWGdBUUQ5cG1RUGhfSlRhTmx4ZWRwMWMzMFdoTE9YdTVMNUd0Q2lhT3U5QXRJbm9sWWZ0R3lZOU9COUlrV29QRGV2d25CLXlwVVRvMkpfM2Y5MFBPU0NZaEdJbndxaFE1Ylgyc0xQZ2JUb2d4VjlOTmdMN3FMMU8yVW5EU3Y2X2wwdTBlbmI3YUZTZ3Y0U2lvN2JVLWMzeFBGZTBTdw?oc=5"
-    }
-   ],
-   "id": "4bf67580bab3",
-   "n_fontes": 8
   },
   {
    "titulo": "CBS em 2027: empresas devem se preparar para mudanças na tributação",
@@ -19116,8 +19145,8 @@
    "0": 6
   },
   "confaz_ultimo_erro": "https://confaz.fazenda.gov.br/legislacao/convenios/2026/CV003_26 -> 0 ConnectionError",
-  "dou_dias_lidos": 3,
-  "em": "2026-12-27T14:04-03:00",
+  "dou_dias_lidos": 2,
+  "em": "2026-12-27T16:58-03:00",
   "atos_no_cache": 512
  }
 }
