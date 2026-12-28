@@ -1,6 +1,272 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-28",
+   "gerado_em": "2026-12-28T17:50-03:00",
+   "n_itens": 23,
+   "n_alto": 6,
+   "itens": [
+    {
+     "titulo": "Sefaz prorroga prazo para autorregularização de contribuintes do Simples Nacional e publica manual com orientações",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "ES",
+     "tags": [
+      "Nova regra",
+      "Prazo",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Empresas terão que destacar CBS e IBS em janeiro e fevereiro mesmo com adiamento da tributária",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Alíquota",
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Prazo para aderir ao parcelamento de dívidas de ICMS é prorrogado até 29 de dezembro",
+     "impacto": "alto",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Prazo",
+      "ICMS",
+      "Parcelamento/Transação"
+     ]
+    },
+    {
+     "titulo": "Decreto do Piauí regulamenta bonificações a profissionais e estudantes da rede estadual por resultados do IDEB 2025",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "PI",
+     "tags": [
+      "Nova regra",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Reforma tributária e nota fiscal (novo episódio)",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "NF-e/NFS-e",
+      "PIS/Cofins"
+     ]
+    },
+    {
+     "titulo": "CBS aparece em 80,3% das notas fiscais, aponta Receita",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Alíquota",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Simples Nacional 2027: nova resolução altera regras tributárias e estabelece procedimentos de transição para empresas e MEIs",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Obrigação acessória",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Hoje é o último dia para garantir até 90% de desconto em multas e juros do ICMS",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "ICMS/SP – Prorrogação de benefícios fiscais, alteração de condicionantes e revogação de disposições do RICMS",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "Prazo",
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "SUPERINTENDENCIA DE ADMINISTRACAO TRIBUTARIA PAG. 1 RELACAO DE CONTRIBUINTES DE BAIXA DE INSCRICAO(OES) NO CAD-ICMS Nº",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Brasil: Goiás retira exigência de desistir de recursos para obter perdão de ICMS sobre gado",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Receita Estadual informa encerramento da substituição tributária para pneumáticos a partir de janeiro de 2027",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RS",
+     "tags": [
+      "Substituição Tributária"
+     ]
+    },
+    {
+     "titulo": "Receita Federal abre canal para tirar dúvidas sobre regras da CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Receita e CGIBS publicam 5 atos para operacionalizar reforma tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Redução do ICMS terá impacto superior a meio bilhão no Piauí",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "PI",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Justiça suspende novos índices do ICMS para 57 municípios do Amazonas",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "AM",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Goiás redefine critérios para devedores contumazes de ICMS e restringe acesso à recuperação judicial",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "GO",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "SP fixa 31 de dezembro de 2027 como fim de vários benefícios do ICMS e muda condições a partir de 2027",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Novo DANFE da Reforma Tributária entra em produção com campos de IBS, CBS e Imposto Seletivo",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Imposto Seletivo",
+      "Reforma Tributária",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "CBS e IBS na nota fiscal em janeiro: por que a regra já muda mesmo com cobrança adiada para março",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Prazo",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "Reforma Tributária"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTWZuZVNFV1pUejBXQ19uRjEzNDNnZWljVF8xY2kyckJXemQ1M3d0dE8wM00xSnBLVl94VXFQeTdPa3FQN2NtcnhIaWRNR1BZbXB1SmlWajZFb0x6djBNelJPNXdTWnktX1dnSW92QTJFUG5SOG1XTlRuVEhvNjhXbTFLLXB6RTY2akh2VzlxQkdMRUdyREkxbmpRUDhsM2Zfc0RuOVF0c1J6MTV0aC1hS0VBNTU4bWp3c1RCdmlNLWdwdFZpa3VCRlVBRnNvYWQ3ZEhXVmJDby04XzJSM3hqN2dB?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM0VDZW1saWY2c0g2ejl2WTlfakloZUFzTWxaQVE1UHk3amZDUUJIbXhvQWh4Q0Ficm5PVmg2dFJnVXBDTjZ1amgybnBvcE1FcFYxRjIwbjB4NGlWLTVwOTVIQnBHTHRyWGZwYWZIWnpPMXdkU1RNTHREYUdCQ1hMYUZfR2JIMUU2RnhUc09wQ0Z5NzF1XzBQcFlOX0FvVEZyZ2hycVV5QmdwSjN1OTgxbl81ZU5BcngtUTgya0tNZGFmaTFNbmNIVUFtMVZyeThVdm51RFN1SnNxZ3ZDUW15YldLRFoydk0x?oc=5",
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRURyRXdtTTJZM3RzaEgzVTZ3cG85Y2o1WWt5czJJN29IV0VyRmI2aTN2OWR6V3hFUzFUREhBbE5qMjJsWmtnWkRmMGVBekJDRGpfTHZBY05OUHFvZUtjeS01cmh0Z2lFWmFGRkIzVC1BVExhMk5FZzNtZWFUYl92aHliTGt0OEtLTWFHYVg0M2duQkRCOEoyYVZORkdlYUFTNFA0aW1CbjczakJRZUE1WTdHT2FVOFUxSTNmMURhcUNhWlBkUE5iTkYzNWFwZ3FMSTNnMTliTUxZanJuWlI2UzFSWm5RNWpfTE93OVNLckNfVU1ieS1CadIBhwJBVV95cUxNSUxQaXIxLUVKUlhpcWJWUmR5RHVrYUpLaUpJSUZLTEgzeFg0U29uTmUtdzBZODRBaVV3OUJZTGNiNTZZTWliSkxhQUJTLU4xWUtuS2tDUTQ3LU9hUEROd2ZFRDlUV2xURDlaQjBoTW85ZERBY0FzdkFneVlsMk04QnZFbVpkQnlrM2oyS1FQeXd3MTBjbzk5SGM2OE96a3pUaXZKbW9ZQVd5cXh5U2t1aWNHb2Vnck9EMnNTdnRLLVZPOUJub1dGOXBUVFpHQWMxcHlxeDdERmJ0MnZwMnRBZjlHV08xOG8xNlU4XzVnbS1fdkIwYkIxQmJ3WjlOM3otejBCSThpZw?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkpVc1BGSDdvLVdMTjhMSGdPSnM0SWphU0p6LVVmU0dON0FBQnltbGM2MmdZcXltUXR1eXcwMWhnb1hJb2hoR1M2WFA5bkdXd0ZLajZtd25CLVQ1VjQ1S0hRLThSZkFmVUNUTFlINEFIaDRWanNPNmJVZjNHa1J2M3Eta2lnbVhFbXJhSFFjUm9uR1hDUmxUd04taTE2TUF6Wi1BUGw4YlJuUWlpN09ubzZTYlA?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeTFsSlZiQW5oN21fMDVLTjJVRURjWndNc1hEZm0yR215MlNicV8ybVVQVkVoYWNJVWNQeTdkN0JENDV3eFFhSklEeWZ1d0ZuV2ZhNkMteGZnYXJkQzV2cTNodTdCa1MtZnZvekk2NTVtTUR5NEdyYXl1Y25mWHJadG5od0xRNHNfUGFqdFZqNTRMQ0F0LTVYTXVxZlc?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkh5T1hUZll2SmxTMmRQakJaM2NFdU5yWjBzSmlZN29tSzFEOWF0SExhUnJEZ002TEtZd0VPRFN6MEpVNlhHZzA0dEZzekNLYTFTZE40M0JSUUtHelJzaFZtd2VKSTFvN1VrcFZudkxPSElhOWNjMXZ4bVk3TlNOU1dDZHhnRXpEbGQzLTlZcnU4SFNDd2YzOVgyN0x3MTJ0TmQ3OTFHb0loeUt6YmJSZXdB?oc=5",
+    "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMmFCdzg1bU40LXRwZ3llMmd6MmlOUE05dzk5cUF1Q0RqcVJ3Nk9nMXpMeGIycG50N0J3Z1ItS0NBUWV2VlYtdUxzZG9ES1ItTmZoQ1YyUC1mcEcxc2JIeHZrcXBFSEpUN0NlbmYwanUxZWItdWdrcjJkVFFkT3NaOEJFejQ5OUJaUmJxVEhMMndKcnQySE04YzN6MG9uYUtkR0R0blZ2Q1pGZGZ0aWFqdDd6bkE1M0c3MmNwZDYxbUNDUGFiZGplMnBqS3FqRkpCTE90S2czbjYwTnRMVjV1NU1VTXJEM0JLdi01c2ZSUk5mUThZNU5SVFhEeGlka1RfRTdUSGtQS1BiWlRL?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnN1dHQ4SXFsR2gxYm5QajUxc2hoVXZFZTU2enYyd211ZE9HZ3Yxd0xWeW5BZzAwS19ka2U0WkNCQjh4MGZ3clNCZ1N6QUU5YW5tVmEzYnhianJYQUJkRWJZbzlybHZlZVlpQ1lXcW53bDZCU1BGT1VPNzBjazVCWmt3XzVVX21sZEtrcXdmRE1hS1hSRm51bnc2d05kWVpVZ0QtQkRTNUVCaUtCX3c?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPamtFakFJZjBScjd2ZDJwLXJPMS12V3J3Yk1lS2lXUHc2dW5vWkRfbzhnVnlrNEp3SkhFazUtLTlKaE9kMm1rN25tUVBKMEE1c2JsR0RpVGNqZ3RXbHk3Z0ExTDVSYVZYbUhOakpPcW84YUsyZ1JlT0M0VW1mbTkzN3gxZ2RxNjB0cXlSR3M1bFg1bC1hMmNnRHMzb1l2UW0zUWlROTU3Sl9WcTlHOXo2WVBsVm9jSm83YlNjUGdTdE5vSlgyTndiZUt4eVZ3Z00?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUC1TZEJLX0tzcWpiVDdma3lFODZOTGhpaWhTQzY4V0xCdlVDM1g3dGV5a0VpT3BTcUpKVGVhMERjcEdyNmJWZjJGRWd5MVhya0x6eml3WU9Cb2hfUFJ4aEtHbmJSVks3VkllejBGcFFuUEZnYlVzVXByY3VnWFBnY21ZUVI0X3c4U0M0VjdvQlpkQm5HUi03R3ZBQ2RBalJFVk1lSjRtZko3bGN5TFQ3N1h5cVoya1JBSTA2bDU3bDV5TTZBLUwwdUZnLTlId9IB3AFBVV95cUxQQnBEVGkxY19pMnVMUnNscUM5RVJRMlFmekJIaXJhUHQwMVZFbGtlNktjd1NfX0NaSklwMUtJbmxhMVhBX1JlNFh6RmlIaF9NaUUwMnpPTjhnMF9ndDVGb0hBbGpfYWJpcnFwUXZaa051ZmNZeVo3X0pvMnlGSFc3WG1TeFl4Y2dfb2F4UGpKSFkzeGR1TnVDRkZLeDRLeVkyZ3FHazBQTVJNNHJRSEtUa0tzUlduaUoyNjF2WTUwQ0ZRdDk4cXJ1MVRxak1UcWtYLXdzMk43cFBFT1pP?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemNJZloydDVrR1E4TDYtT2s5RzFJSUdBOEJ2MlVVV2UtaGVyN1c3dTBMS1RldHRGcWY5cURRX1BPTlpsYkRCeGhaY3VOQnVwcUNscXM0eTV0bXVyQkQ3QndCN09mY1Q5c2lvTFpZd3VKRnI1NnJzLVVWdjRlRXA4TVVyNGZHWl85UGw2VkowSUFfREJPV1llZWYxSmZCOG8?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMkk5YjFQVkVSNVY1MUhBZUJxSUNIYUM0dmRiYTBEWUpEOE1lR28tVnBMbzFiMl91Q2VzMHVqaTRKdzZ2Qm9yakprMVpQaUVjVHk5NU5YdWRPTTNJOXJzbmtsN25YZnlYYTRRcVlaSkZkaUt4VnV4Z09PeVM3aGc5dUVfb2RWUnkyOWhNZDJoNVRhM0V2b25SSExHVzRHYm55blhTcVR6eEc2a1JjazU1eUhmQXNKV2tQZ2dRX01QVzlCR0xwdXBmdQ?oc=5",
+    "https://jornalcontabil.com.br/noticia/ibs-e-cbs-o-que-acontece-quando-o-cliente-cancela-uma-compra-depois-do-pagamento/",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWxzQnFjMnRCa1FqSHV0cTlsVFFjOTZuU2JudjFGTV9TbXRmU2ZlWkRITXM0UE5jQVlKbFo4X3BhVzkyNENPdDhVbGF6RHpwRVRQNHNPSm45WGVPREtpRzk5aXhsLV9CMkQ0OEwtV0xOc3RIMlV1Vk9LOHNpSlZScHZLM2JpbWZHc25GeDhPX0xLOU84X1Y0SDlSNzliX3dQdE02a1pOeTRKVy1ETHFFT1Nvc0pLRTN1TlRodUFfdDgtSFh6aUZsVGY2ZVM3S3Fiak5qLWFB?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJlczJCRUd4d2dsUHdydF9pZXZrNWxzcnpmcDAydVJfX010d3BlYWRxUzdKV0FuWlFYVHNrNWFhQzhaU05Mcjh0VlVBX25qQ3JYNEMyd0gtMkRsX3d0dGRjTURPaHQyMWxPcEg1VndSSGM0NlUxWGRETVFkakhDVlFyUnkwNEpUUElLSllzRVA2TEVYX2N6VldGT0Zld2s?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnktM2tiMXFRcU1qLWJKdTNuSzlrVU1BdDM4VVpydTUwSmFOaTMwMld6cWxGUno4UGRmUmRQaHpwbC1jX0Z0TUZWeXliTE91MlgtT1Rpd1czNG5rdUlabFA0U3hWdU5QUy0wOGR3cGpDbmdEYThDT0JBeFN2bTVkeXFrLVNrRF9NUE1kTF9PQ0lmUlhQLVpxa3dGenJKblM4THRfWTF3?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2RLeU5KQ3I5OFpDTWlZX2o4bjJjeEtiZFduYW1WN0VBRFdka2o2UDlWX2U2TXctU2t0aHliSUJRelg3S1YyX29YM0RQSHEwcXh0Sjh2NVk0enhNM2FjdlNpLTc0b0VQdk5RRmM4UUtRMFJsanItWXdoVmRhQ2cwa05ONnRWbnh3WU8wTXY5d0NScV9UdUZQQjJ1Nms1S3M3b2c?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd0tkTXZQZUNrSEdZMXJ5RWZxbVF4aHBwb1RhYnlrUkpSQkgwd0UyclQ4V0xwdzU3RHEyZklQTGVVNkFqZVByN1d6aTJNZ2xpaXZlczFhYy1XLUR3T2NwanNxMUlDcEh2Z1RMOHp2dTFNTGVrcVdLLW1HdWs4MUQybFdKR2R4dE5yZWI2NUc1c3Vwa0lTbTgyenJjS2JPNmRaVGhYYzk4OXRVcVhaOWw2M1phOXRqMV9DRlY3UWh1enBKSHlUNnfSAdQBQVVfeXFMTTF4anJyVnJ6clk3TFZGazNYY1NRblpVVkhPNkZXSHBvNUVJc1VKcnF4UXVLdU1UZThQVkFWTDFGVEVTNXpzTHNBYlpORk9WdzRNSnhSYktOQkZGaUtQRGt5WWNVdG10akhIbVhvVjRCTHhkWU90Vk1jZ1Q5U3dZMVZLZFFVcnZyX01uSFY2S2Y1bmo2aEtXb2FvTXZ5bTNoNmZPRUlUX214OWJOdlR1N2QtdnZWdVloSy1TQm1SQWdfUFZiVXluNnpVM1RqNnNIU25HT0o?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU2ZxNGdoVWcxUW1GUDQtTm9tMWNxQVpqRS1JRkpESWFrNk5oWDlacUxlQ0dJSVllbnFkdkFoajVlMl9ZQmMtRHgySDRLSnNvamUyRXo0enBKQ1JFa3ZmakU1RC1za0M5cDl1bl8yQ1pDNEhKWlA1N2FyMXhVcTFQVUNoYzB6LU1DQmRKZjdXUmNJY1phb0Frc1k2dTBjM2dkMzBHaUlMbWFYWHA4eUpPc0wzU2ZCcU44WjQxUHNubzNFaC16UTA4dmJmNXV0QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNXM2QTI3YUduN21uSjdsMEVpaF92OUFldHhXVmtXSm80cFlnRzZ3ZE04cVltUFVidnQ0czRvZVlwYUlEQXRVVUtvdTU5cG9PVlI2RjFIRnpfQmZqNjNDZmQtMHBSY2ZwSG94cUV4TXg2MlF6WWtnR2lQQS1EOWdtRTNHYjhGX1JUY2hoVkVWT21BSElQdFYyZzJ1SXdicldmTU00U2Y0dw?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWUdPd2gtcTRlaEhEYUs4TVRWbk1vWlI1SFdZN1RyU0dzbUQyLU85bk10dExsQjRHNE5EWlktOFF6NkViQkhoM080dVdPU2hrRU90S3UtaGFySmRNX0I2akVtRjBvWUk4R0xpY3pSbXZfbnR3NlJrZl9LdzhldDVqUnFWMndVeTFIZEkwZw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNURGLVVqQzZMSDZKa1pmOWp4U3gwa1p3OVV3M2NILS11T0xlMEEwellFRi1nY2ppQVJoaTRpcVVRU1IySFJSeURSbEtNU0FlRDU5OWU3RHNjakdTb093dTFRTXNUTUxobFdSaGxwdl94cEwySWozc0g1YnVtbTJQNlptWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSW9PTjdzYUpibzVWMFRXVnU4UkdpT0ZPU0FESTB4Q0d2ZTR2cENxOVBVR2dSangtSUpIbXpsSVd2dVZrNjFHSWw1UlJINEVoOUdSUy1pZ0tOXzZsVDR1bFJrbGVmZ3ZESVR1ZmN6c1Y1aWh4MDBiSExiQWNSWmVzQnU5Tmw4N3ZHT0RybWFsZzVtLVdJbTcxR3FhaFdKT2hVQnkyWHFEeEZjdW9oYlhKSnBXWXFtV1A1R1UtSHZnNlQ?oc=5"
+   ],
+   "busca": "sefaz prorroga prazo para autorregularizacao de contribuintes do simples nacional e publica manual com orientacoes  nova regra prazo simples nacional empresas terao que destacar cbs e ibs em janeiro e fevereiro mesmo com adiamento da tributaria  aliquota ibs cbs prazo para aderir ao parcelamento de dividas de icms e prorrogado ate 29 de dezembro  prazo icms parcelamento/transacao decreto do piaui regulamenta bonificacoes a profissionais e estudantes da rede estadual por resultados do ideb 2025  nova regra legislacao estadual reforma tributaria e nota fiscal (novo episodio)  reforma tributaria nf-e/nfs-e pis/cofins cbs aparece em 80,3% das notas fiscais, aponta receita  aliquota cbs simples nacional 2027: nova resolucao altera regras tributarias e estabelece procedimentos de transicao para empresas e meis  nova regra obrigacao acessoria simples nacional hoje e o ultimo dia para garantir ate 90% de desconto em multas e juros do icms  icms icms/sp – prorrogacao de beneficios fiscais, alteracao de condicionantes e revogacao de disposicoes do ricms  prazo icms legislacao estadual 'imposto do pecado': veja quando comeca a cobranca e quais produtos serao taxados  imposto seletivo superintendencia de administracao tributaria pag. 1 relacao de contribuintes de baixa de inscricao(oes) no cad-icms nº  icms brasil: goias retira exigencia de desistir de recursos para obter perdao de icms sobre gado  icms ibs e cbs: o que acontece quando o cliente cancela uma compra depois do pagamento? empresas precisarao controlar estornos, creditos e documentos fiscais para evitar cobrancas indevidas o post ibs e cbs: o que acontece quando o cliente cancela uma compra depois do pagamento? apareceu primeiro em jornal contabil . ibs cbs nf-e/nfs-e receita estadual informa encerramento da substituicao tributaria para pneumaticos a partir de janeiro de 2027  substituicao tributaria receita federal abre canal para tirar duvidas sobre regras da cbs  cbs receita e cgibs publicam 5 atos para operacionalizar reforma tributaria  ibs reforma tributaria reducao do icms tera impacto superior a meio bilhao no piaui  icms justica suspende novos indices do icms para 57 municipios do amazonas  icms goias redefine criterios para devedores contumazes de icms e restringe acesso a recuperacao judicial  icms sp fixa 31 de dezembro de 2027 como fim de varios beneficios do icms e muda condicoes a partir de 2027  icms novo danfe da reforma tributaria entra em producao com campos de ibs, cbs e imposto seletivo  ibs cbs imposto seletivo reforma tributaria nf-e/nfs-e cbs e ibs na nota fiscal em janeiro: por que a regra ja muda mesmo com cobranca adiada para marco  ibs cbs prazo nf-e/nfs-e destaque de cbs aumenta mesmo com adiamento de reforma tributaria  cbs reforma tributaria"
+  },
+  {
    "data": "2026-12-25",
    "gerado_em": "2026-12-25T14:18-03:00",
    "n_itens": 6,
