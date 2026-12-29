@@ -1,6 +1,113 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-29",
+   "gerado_em": "2026-12-29T14:58-03:00",
+   "n_itens": 9,
+   "n_alto": 1,
+   "itens": [
+    {
+     "titulo": "Imposto do pecado define alíquotas para cigarro e bebidas",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Alíquota",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "RESOLUÇÃO SEFAZ Nº 934 DE 23 DE DEZEMBRO DE 2026",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RJ",
+     "tags": [
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "JJ: SP prorroga até fim de 2027 parte dos benefícios fiscais de ICMS",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "SP",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Simples Nacional: Sefaz dá mais 30 dias para regularização",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "ES",
+     "tags": [
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Perdão de dívidas do MEI será automático em janeiro; veja quem tem direito",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Portaria SEFAZ/SUPAR Nº 72 DE 23/12/2026 - Estadual - Rio de Janeiro",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RJ",
+     "tags": [
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Estado de SP repassa R$ 1,8 bilhão em ICMS aos municípios nesta terça",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "SP",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Anuidade CFC 2027 pode ser parcelada em até cinco vezes. Confira!",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "Parcelamento/Transação"
+     ]
+    },
+    {
+     "titulo": "Fim do PIS/COFINS e entrada da CBS em 2027: simulador calcula impacto da Reforma Tributária por setor, decisão do Simples Nacional B2B e balanço fiscal em 30 cidades",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "Reforma Tributária",
+      "PIS/Cofins",
+      "Simples Nacional"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMklYeE1TNkdpMDdESjZUNlFEOXpPNlpocmd4Wm1pUWNlNGFiWDNCajJhbUI2emMtcGVZNWdnMDg1VTlvbXVTSWNmVHh4c1hEZmdqdHp3ZnhFcEppNlNkei1fZ21kbXIzZ0tLbm83VXY0SnY0V2N0YTJQSEYyeUE1Y0M5dm9nU0FwR3FuNFdhei1pdEdxRmN4dVI4Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHVnZzhJWDJCWkdJRm4wSnJHMXF1Sk1ndkFudEJqeEh5R3V6R3FYODJONlNWaW85bzZ6Y0tGcV9LWlpxbFVPdTVOMHRCOHZEaF83c3hvWURxeW9Wb0k5Z09qTHVCSXRlVVQ5cmxVVzBXbnRNNHFRN0ZLd2NsNkQ0SkZNQW9vbUVLWEVJMnJ2cw?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV21va1J4Mlo1Z0cyc2ZKcDZNQ2duODhmYVBpN1F2akt3REZfQ0owX0czSmxYa3hmYWNxWU1LTGNSSUpFRVIxX2RGUFowZTc1QmpwZG01WnZDUURqMnNUU0RISmhDeXRBVXJRNEQ3VEhKazNaejVDWjIybEZNaXgtZHNhVnZVZzhjV1B2V3RqcUduSnY1TVc3RGZFYjFLWE0tREhsa21reWxSN083VGhUQUV6SW1yQjQwT2lYckdZa05kbVFj?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QX21ZWUpRcWpYeWt3djNDOUk2OWJvRWNZbi1lVHhvT202LTg3OWx0a0NHeG0zTmthdXJOWjhuOGMtZkNUak92RTIwQ2hBUnlzd0V4WXVCazY5ZEl1RlBOaU10TEZtZk9kMkRlMDZwcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmRqRUZGdUowVE1odzJsM1d2cEkzVWVMZ2FTZnU2aXlzZVNVYnlmR3psY3Ytd2ItTG1rbnRHZ0Q5UU1YYjcwLVo3Q2lBbEFkd1VTWVYxT0h2N3FXTUR5alJTZzBWSFZuU2dkVEl2SmxNaTVDc2s4WllMUlM0MVlReUc1ZlJra3k4ZUxwLTk1Y01RNkhSaDVzSFVUamJxUG5IRW96Wms0VjJZaUNvaE9aTDJMMjNYbXhiejhJ0gHAAUFVX3lxTE9EUDk0T0JzMFZNT1BEVUlWWWlmbHpMbWtoVndGdjJtM1FQbnNQbUVnVHlQdmRtNlBhRGRfbnhnZDRKb1hDbDExYjByR0F3Q0RNRXNqZ214ZFptT25wcXlyejIxRHVydExja0xUbzE1eGpkYjFoV1NjaXM0Z2hsQUxWNDZocmpzcGJ0RU0tT0pOQV9vQlF2SzBZR3B0RHdYWmc5cUpZT20xcGVXeUozdE9JUTBpSkd4Z2VfdXBYZTBUZQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43ZGpDWVBpNVR1dGtfeGN5SmdicUdzMnJmWEw2VmRtd3VOeWY2SnBrZE5sSFFVQWEwQlpNTTFJcHU4QWxyUjBqWUJ6TTh1VXIzR2laTnNRZDZicVV6bUE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV0d3eWhTX0ppRmhjSThuTGxQc3RJbG8xUnpQcUE0MFB0N0M5RVJrMDB5MHIzUVRyaGN0MlgtX29rVExucW40Zk1SUlZRNmNYY2hhR1VYQWJKUVNxRmR3Y2JDb3RVQjE2WGw5SXRDblc0WjEyX1F0TndhT1NaZkU?oc=5",
+    "https://jornalcontabil.com.br/noticia/anuidade-cfc-2027-pode-ser-parcelada-em-ate-cinco-vezes-confira/",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWVDd1JPMDNJaU5vVndfbndVbzJhYjAtYzg2bEh6NkJPbENNUlJQM20wRnU1N2E2MXR1cTFTb0VMQnRaNDMxc2wwdnBYN3dndng3bzAyUEU4R2NkanJHYjZET3FNVGhoX1EtaF9UbTk4bXdya3ZrdFZUV2pQeFdxZ0RPYVNNOXdXdkxJdHZndnFlQWJLUkhj?oc=5"
+   ],
+   "busca": "imposto do pecado define aliquotas para cigarro e bebidas  aliquota imposto seletivo resolucao sefaz nº 934 de 23 de dezembro de 2026  legislacao estadual jj: sp prorroga ate fim de 2027 parte dos beneficios fiscais de icms  prazo icms simples nacional: sefaz da mais 30 dias para regularizacao  simples nacional perdao de dividas do mei sera automatico em janeiro; veja quem tem direito  simples nacional portaria sefaz/supar nº 72 de 23/12/2026 - estadual - rio de janeiro  legislacao estadual estado de sp repassa r$ 1,8 bilhao em icms aos municipios nesta terca  icms anuidade cfc 2027 pode ser parcelada em ate cinco vezes. confira! resolucao estabelece condicoes para dividir o pagamento, preve juros e multa e determina quando o parcelamento pode ser cancelado o post anuidade cfc 2027 pode ser parcelada em ate cinco vezes. confira! apareceu primeiro em jornal contabil . nova regra parcelamento/transacao fim do pis/cofins e entrada da cbs em 2027: simulador calcula impacto da reforma tributaria por setor, decisao do simples nacional b2b e balanco fiscal em 30 cidades  cbs reforma tributaria pis/cofins simples nacional"
+  },
+  {
    "data": "2026-12-28",
    "gerado_em": "2026-12-28T17:50-03:00",
    "n_itens": 23,

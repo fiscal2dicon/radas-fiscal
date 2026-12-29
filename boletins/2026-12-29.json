@@ -1,0 +1,304 @@
+{
+ "data": "2026-12-29",
+ "gerado_em": "2026-12-29T14:58-03:00",
+ "janela_inicio": "2026-12-28T15:50:00-03:00",
+ "itens": [
+  {
+   "titulo": "Imposto do pecado define alíquotas para cigarro e bebidas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMklYeE1TNkdpMDdESjZUNlFEOXpPNlpocmd4Wm1pUWNlNGFiWDNCajJhbUI2emMtcGVZNWdnMDg1VTlvbXVTSWNmVHh4c1hEZmdqdHp3ZnhFcEppNlNkei1fZ21kbXIzZ0tLbm83VXY0SnY0V2N0YTJQSEYyeUE1Y0M5dm9nU0FwR3FuNFdhei1pdEdxRmN4dVI4Zw?oc=5",
+   "fonte": "Gazeta do Paraná",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-28T20:30:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Alíquota",
+    "Imposto Seletivo"
+   ],
+   "porque": "Define quanto será cobrado do novo tributo. Afeta preço, margem e a simulação de carga dos clientes.",
+   "pontos": 6,
+   "reforma": true,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "886573dd1c42",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMklYeE1TNkdpMDdESjZUNlFEOXpPNlpocmd4Wm1pUWNlNGFiWDNCajJhbUI2emMtcGVZNWdnMDg1VTlvbXVTSWNmVHh4c1hEZmdqdHp3ZnhFcEppNlNkei1fZ21kbXIzZ0tLbm83VXY0SnY0V2N0YTJQSEYyeUE1Y0M5dm9nU0FwR3FuNFdhei1pdEdxRmN4dVI4Zw?oc=5"
+   ]
+  },
+  {
+   "titulo": "RESOLUÇÃO SEFAZ Nº 934 DE 23 DE DEZEMBRO DE 2026",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHVnZzhJWDJCWkdJRm4wSnJHMXF1Sk1ndkFudEJqeEh5R3V6R3FYODJONlNWaW85bzZ6Y0tGcV9LWlpxbFVPdTVOMHRCOHZEaF83c3hvWURxeW9Wb0k5Z09qTHVCSXRlVVQ5cmxVVzBXbnRNNHFRN0ZLd2NsNkQ0SkZNQW9vbUVLWEVJMnJ2cw?oc=5",
+   "fonte": "SEFAZ-RJ",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-12-29T07:21:28+00:00",
+   "esfera": "Estadual",
+   "uf": "RJ",
+   "tags": [
+    "Legislação estadual"
+   ],
+   "porque": "Mudança na lei do estado. Verifique se algum cliente opera ali.",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "8d248a32607e",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHVnZzhJWDJCWkdJRm4wSnJHMXF1Sk1ndkFudEJqeEh5R3V6R3FYODJONlNWaW85bzZ6Y0tGcV9LWlpxbFVPdTVOMHRCOHZEaF83c3hvWURxeW9Wb0k5Z09qTHVCSXRlVVQ5cmxVVzBXbnRNNHFRN0ZLd2NsNkQ0SkZNQW9vbUVLWEVJMnJ2cw?oc=5"
+   ]
+  },
+  {
+   "titulo": "JJ: SP prorroga até fim de 2027 parte dos benefícios fiscais de ICMS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV21va1J4Mlo1Z0cyc2ZKcDZNQ2duODhmYVBpN1F2akt3REZfQ0owX0czSmxYa3hmYWNxWU1LTGNSSUpFRVIxX2RGUFowZTc1QmpwZG01WnZDUURqMnNUU0RISmhDeXRBVXJRNEQ3VEhKazNaejVDWjIybEZNaXgtZHNhVnZVZzhjV1B2V3RqcUduSnY1TVc3RGZFYjFLWE0tREhsa21reWxSN083VGhUQUV6SW1yQjQwT2lYckdZa05kbVFj?oc=5",
+   "fonte": "sampi.net.br",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-29T12:30:21+00:00",
+   "esfera": "Estadual",
+   "uf": "SP",
+   "tags": [
+    "Prazo",
+    "ICMS"
+   ],
+   "porque": "Há prazo novo ou alterado. Atualize a agenda de obrigações da equipe.",
+   "pontos": 4,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "JORNAL DA REGIÃO",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzh5bUgtZlRmSk41SzhYVW5wTVQ4YzZyaWhkRG5ZMUNORVJwU0VaTzNjWk9icGM3VC00ZnNjR0tRQjYxcDJMQWNKMWVRVzN2UGhnaV9OVk5SLWJBMnFCV1l3RmhrR2RhakZfM1J4X1ZacmU3cDlHSnppWVItZWtjYnRSX1FkRHo4VWZSdTVOYlFuSW5DRjdRVXVHaHpQQ2dydnJzWHVuaTB6WUctZ3V0WFJCUDhSQQ?oc=5"
+    }
+   ],
+   "id": "4e20dd540fd2",
+   "n_fontes": 2,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV21va1J4Mlo1Z0cyc2ZKcDZNQ2duODhmYVBpN1F2akt3REZfQ0owX0czSmxYa3hmYWNxWU1LTGNSSUpFRVIxX2RGUFowZTc1QmpwZG01WnZDUURqMnNUU0RISmhDeXRBVXJRNEQ3VEhKazNaejVDWjIybEZNaXgtZHNhVnZVZzhjV1B2V3RqcUduSnY1TVc3RGZFYjFLWE0tREhsa21reWxSN083VGhUQUV6SW1yQjQwT2lYckdZa05kbVFj?oc=5"
+   ]
+  },
+  {
+   "titulo": "Simples Nacional: Sefaz dá mais 30 dias para regularização",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QX21ZWUpRcWpYeWt3djNDOUk2OWJvRWNZbi1lVHhvT202LTg3OWx0a0NHeG0zTmthdXJOWjhuOGMtZkNUak92RTIwQ2hBUnlzd0V4WXVCazY5ZEl1RlBOaU10TEZtZk9kMkRlMDZwcw?oc=5",
+   "fonte": "ES Brasil",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-28T21:19:57+00:00",
+   "esfera": "Estadual",
+   "uf": "ES",
+   "tags": [
+    "Simples Nacional"
+   ],
+   "porque": "",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "a601f10b1455",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QX21ZWUpRcWpYeWt3djNDOUk2OWJvRWNZbi1lVHhvT202LTg3OWx0a0NHeG0zTmthdXJOWjhuOGMtZkNUak92RTIwQ2hBUnlzd0V4WXVCazY5ZEl1RlBOaU10TEZtZk9kMkRlMDZwcw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Perdão de dívidas do MEI será automático em janeiro; veja quem tem direito",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmRqRUZGdUowVE1odzJsM1d2cEkzVWVMZ2FTZnU2aXlzZVNVYnlmR3psY3Ytd2ItTG1rbnRHZ0Q5UU1YYjcwLVo3Q2lBbEFkd1VTWVYxT0h2N3FXTUR5alJTZzBWSFZuU2dkVEl2SmxNaTVDc2s4WllMUlM0MVlReUc1ZlJra3k4ZUxwLTk1Y01RNkhSaDVzSFVUamJxUG5IRW96Wms0VjJZaUNvaE9aTDJMMjNYbXhiejhJ0gHAAUFVX3lxTE9EUDk0T0JzMFZNT1BEVUlWWWlmbHpMbWtoVndGdjJtM1FQbnNQbUVnVHlQdmRtNlBhRGRfbnhnZDRKb1hDbDExYjByR0F3Q0RNRXNqZ214ZFptT25wcXlyejIxRHVydExja0xUbzE1eGpkYjFoV1NjaXM0Z2hsQUxWNDZocmpzcGJ0RU0tT0pOQV9vQlF2SzBZR3B0RHdYWmc5cUpZT20xcGVXeUozdE9JUTBpSkd4Z2VfdXBYZTBUZQ?oc=5",
+   "fonte": "InfoMoney",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-29T11:00:00+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Simples Nacional"
+   ],
+   "porque": "",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": false,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [
+    {
+     "fonte": "sentidohorario.com.br",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUYtcUpFWnJLVFA4RmROZ3djWmI4QWNxNEY3NVp2U3AyRDBVREc3OE5mR3Q1NEJHWndUUkFoZGgtZzU2LXN2aElEb2VGa2N5QXdqYldKZmtxNll0NUhYMnB0eG9USFdTTzlHM0o4a2J6QkRJd2dJOWFsZG5PN0hjUmcyeUt5d25BOEI0T3BFRFktOGI5LThYaWZjejBMemVCTVY1YUVSejhSY0Z3MFNGTHFtNnFmT1R4a1pYVkhn?oc=5"
+    },
+    {
+     "fonte": "O Fluminense",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORlNYOTkwNTN2YmZRVUYzTnNXVVRudy1KWVNrUFc5ZGhZcVU5MTJQcE42YnEweHJYTnIzX25aU1NaMHF0bTZGVjg5LVc5TVFoY0FLOG54UW5BQlRITE4tLXpUd1RqMUhCY2JfUWFWRF9yaDR2WVFXU2lOQ19vRFpUR3V3TUk?oc=5"
+    },
+    {
+     "fonte": "OpiniãoCE",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQazJkcTJYSi1PNFREWjV6ZkpYT0EwNzNBMk81eV9DQ25lVGVMbF9aUVFpU1kzWDRtT0luaGtFTVZVTEllMGVvM3JGZUtHX3JHSXR6QjhxWG11WHBNYXZoY1lLajhucWZFbDlOeU1TZlo3S25TdHFXSU9HWmhsdTdoUElxZmM3UEU1MHY4djNrR21Qdjc3cUpHckhFY0JJMjQ0eEJNbVFXOE5tTWRCTWtIMDFKaDJlQk9FaWRRRU1pa0VCa0lLTnc?oc=5"
+    },
+    {
+     "fonte": "TV Guararapes",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDdBSUJ5M1FzM1dmNmQ0X2puRVBnWGpfN2lPNWlqVkxCY1JGbnh6YmRNYWlOSHE4WlhpaXJTSl9DeHlVSkgxUE8tbXVDQl85V2ZxUlY4Umthdkp5X2xqVm5OWUw2Z1hNZ0RNNFBBRHJPcTM4c3J0TjBwZ2pWSmdjc2NHU1Z2cTItQ1RZN3BJM3dRcEQ5al9VRER6RG9jdEtTMWhvUW90SWZZSmdNemcyYnRVM0RSdw?oc=5"
+    },
+    {
+     "fonte": "Jornal Pequeno",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjNpd01Sc19VbUM4dXZxQU9ZTnZRRWFIUDlxNHh5NVNSNXU0M1JOeFdSZHNvM29uc3JfbEs1eWlkb1JMc0R5VkRnS0dwWHRnYm9UMmJ5TExxTS1qcks4eEUyUExNOURveTJ3WFdDWGRLTl9KbW02ckFWbWs5TWVwWlYyUjdaT2NJRllMeDRtd1podEZ1Q2dyU0pEQndPbXp6eEZz?oc=5"
+    }
+   ],
+   "id": "1189652602b4",
+   "n_fontes": 6,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmRqRUZGdUowVE1odzJsM1d2cEkzVWVMZ2FTZnU2aXlzZVNVYnlmR3psY3Ytd2ItTG1rbnRHZ0Q5UU1YYjcwLVo3Q2lBbEFkd1VTWVYxT0h2N3FXTUR5alJTZzBWSFZuU2dkVEl2SmxNaTVDc2s4WllMUlM0MVlReUc1ZlJra3k4ZUxwLTk1Y01RNkhSaDVzSFVUamJxUG5IRW96Wms0VjJZaUNvaE9aTDJMMjNYbXhiejhJ0gHAAUFVX3lxTE9EUDk0T0JzMFZNT1BEVUlWWWlmbHpMbWtoVndGdjJtM1FQbnNQbUVnVHlQdmRtNlBhRGRfbnhnZDRKb1hDbDExYjByR0F3Q0RNRXNqZ214ZFptT25wcXlyejIxRHVydExja0xUbzE1eGpkYjFoV1NjaXM0Z2hsQUxWNDZocmpzcGJ0RU0tT0pOQV9vQlF2SzBZR3B0RHdYWmc5cUpZT20xcGVXeUozdE9JUTBpSkd4Z2VfdXBYZTBUZQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Portaria SEFAZ/SUPAR Nº 72 DE 23/12/2026 - Estadual - Rio de Janeiro",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43ZGpDWVBpNVR1dGtfeGN5SmdicUdzMnJmWEw2VmRtd3VOeWY2SnBrZE5sSFFVQWEwQlpNTTFJcHU4QWxyUjBqWUJ6TTh1VXIzR2laTnNRZDZicVV6bUE?oc=5",
+   "fonte": "LegisWeb",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-29T12:52:25+00:00",
+   "esfera": "Estadual",
+   "uf": "RJ",
+   "tags": [
+    "Legislação estadual"
+   ],
+   "porque": "Mudança na lei do estado. Verifique se algum cliente opera ali.",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "a75c7aa54175",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43ZGpDWVBpNVR1dGtfeGN5SmdicUdzMnJmWEw2VmRtd3VOeWY2SnBrZE5sSFFVQWEwQlpNTTFJcHU4QWxyUjBqWUJ6TTh1VXIzR2laTnNRZDZicVV6bUE?oc=5"
+   ]
+  },
+  {
+   "titulo": "Estado de SP repassa R$ 1,8 bilhão em ICMS aos municípios nesta terça",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV0d3eWhTX0ppRmhjSThuTGxQc3RJbG8xUnpQcUE0MFB0N0M5RVJrMDB5MHIzUVRyaGN0MlgtX29rVExucW40Zk1SUlZRNmNYY2hhR1VYQWJKUVNxRmR3Y2JDb3RVQjE2WGw5SXRDblc0WjEyX1F0TndhT1NaZkU?oc=5",
+   "fonte": "Portal ABC do ABC",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-29T14:33:23+00:00",
+   "esfera": "Municipal",
+   "uf": "SP",
+   "tags": [
+    "ICMS"
+   ],
+   "porque": "",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "b86b8c9a02f0",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV0d3eWhTX0ppRmhjSThuTGxQc3RJbG8xUnpQcUE0MFB0N0M5RVJrMDB5MHIzUVRyaGN0MlgtX29rVExucW40Zk1SUlZRNmNYY2hhR1VYQWJKUVNxRmR3Y2JDb3RVQjE2WGw5SXRDblc0WjEyX1F0TndhT1NaZkU?oc=5"
+   ]
+  },
+  {
+   "titulo": "Anuidade CFC 2027 pode ser parcelada em até cinco vezes. Confira!",
+   "resumo": "Resolução estabelece condições para dividir o pagamento, prevê juros e multa e determina quando o parcelamento pode ser cancelado O post Anuidade CFC 2027 pode ser parcelada em até cinco vezes. Confira! apareceu primeiro em Jornal Contábil .",
+   "link": "https://jornalcontabil.com.br/noticia/anuidade-cfc-2027-pode-ser-parcelada-em-ate-cinco-vezes-confira/",
+   "fonte": "Jornal Contábil",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-29T14:40:15+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "Nova regra",
+    "Parcelamento/Transação"
+   ],
+   "porque": "Oportunidade de regularizar dívidas com condições melhores. Observe o prazo de adesão.",
+   "pontos": 3,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "0becfc2de558",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://jornalcontabil.com.br/noticia/anuidade-cfc-2027-pode-ser-parcelada-em-ate-cinco-vezes-confira/"
+   ]
+  },
+  {
+   "titulo": "Fim do PIS/COFINS e entrada da CBS em 2027: simulador calcula impacto da Reforma Tributária por setor, decisão do Simples Nacional B2B e balanço fiscal em 30 cidades",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWVDd1JPMDNJaU5vVndfbndVbzJhYjAtYzg2bEh6NkJPbENNUlJQM20wRnU1N2E2MXR1cTFTb0VMQnRaNDMxc2wwdnBYN3dndng3bzAyUEU4R2NkanJHYjZET3FNVGhoX1EtaF9UbTk4bXdya3ZrdFZUV2pQeFdxZ0RPYVNNOXdXdkxJdHZndnFlQWJLUkhj?oc=5",
+   "fonte": "PIRANOT",
+   "tipo_fonte": "Portal de notícias",
+   "data": "2026-12-29T14:54:28+00:00",
+   "esfera": "Federal",
+   "uf": "",
+   "tags": [
+    "CBS",
+    "Reforma Tributária",
+    "PIS/Cofins",
+    "Simples Nacional"
+   ],
+   "porque": "Faz parte da Reforma Tributária: a CBS substitui PIS e Cofins a partir de 2027.",
+   "pontos": 3,
+   "reforma": true,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "medio",
+   "outras_fontes": [],
+   "id": "803c083b9c45",
+   "n_fontes": 1,
+   "links_grupo": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWVDd1JPMDNJaU5vVndfbndVbzJhYjAtYzg2bEh6NkJPbENNUlJQM20wRnU1N2E2MXR1cTFTb0VMQnRaNDMxc2wwdnBYN3dndng3bzAyUEU4R2NkanJHYjZET3FNVGhoX1EtaF9UbTk4bXdya3ZrdFZUV2pQeFdxZ0RPYVNNOXdXdkxJdHZndnFlQWJLUkhj?oc=5"
+   ]
+  }
+ ],
+ "destaques": [
+  0
+ ],
+ "fixados": [
+  {
+   "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
+   "resumo": "Publicada em 29/10/2026. Retira diversos produtos do regime de substituição tributária do ICMS em São Paulo, com efeitos a partir de 01/02/2027.",
+   "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx",
+   "fonte": "SEFAZ-SP · Legislação",
+   "tipo_fonte": "SEFAZ estadual",
+   "data": "2026-10-29T12:00:00+00:00",
+   "esfera": "Estadual",
+   "uf": "SP",
+   "tags": [
+    "Exclusão da ST",
+    "ICMS",
+    "Legislação estadual"
+   ],
+   "porque": "A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).",
+   "pontos": 13,
+   "reforma": false,
+   "fiscal": true,
+   "internacional": false,
+   "impacto": "alto",
+   "outras_fontes": [],
+   "id": "fx-18c93218ee60",
+   "fixo": true,
+   "vigencia": "2027-02-01"
+  }
+ ],
+ "calendario": [
+  {
+   "data": "2027-02-01",
+   "titulo": "Portaria SRE 52/2026 (SP): diversos produtos saem da substituição tributária do ICMS a partir de 01/02/2027",
+   "providencia": "A partir de 01/02/2027 esses produtos deixam de ter o ICMS retido antecipadamente em SP. Identifique os clientes com os NCMs afetados, revise o cadastro dos produtos (CST/CSOSN e cálculo do ICMS próprio) e planeje o tratamento do estoque na virada (na SRE 34 isso seguiu a Portaria CAT 28/2020; confira o que a SRE 52 determina).",
+   "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-52-de-2026.aspx",
+   "uf": "SP"
+  }
+ ],
+ "anterior": "2026-12-28"
+}
