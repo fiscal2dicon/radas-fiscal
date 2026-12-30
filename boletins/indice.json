@@ -1,6 +1,158 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-30",
+   "gerado_em": "2026-12-30T14:41-03:00",
+   "n_itens": 13,
+   "n_alto": 2,
+   "itens": [
+    {
+     "titulo": "Prazo para regularizar dívidas de ICMS no RN com desconto em juros e multas termina nesta quarta (30)",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Bahia reajusta taxas estaduais em 4,82% e altera regras do ICMS em decreto publicado em 30 de dezembro",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "Nova regra",
+      "ICMS",
+      "Legislação estadual"
+     ]
+    },
+    {
+     "titulo": "Áudio: Novo valor do salário mínimo influenciará benefícios sociais",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Nova regra"
+     ]
+    },
+    {
+     "titulo": "Bahia mantém ICMS zerado no transporte de passageiros e prorroga incentivo à aviação",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "Prazo",
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Obrigatoriedade de nota fiscal para profissionais com CNPJ valerá a partir de março",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "MEI que passou do limite de faturamento pode voltar ao regime em janeiro?",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "IBS e CBS – Secretaria da Economia",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "CGSN suspende até 28 de fevereiro de 2027 regras do Simples Nacional ligadas ao IBS e à CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "ICMS antecipado: prefeituras da Bahia recebem na quarta (30) | PNBA",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "BA",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Novo imposto sobre o rendimento das pessoas singulares entra em vigor na sexta-feira",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Obrigação acessória"
+     ]
+    },
+    {
+     "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "CBS",
+      "Reforma Tributária",
+      "IPI",
+      "PIS/Cofins"
+     ]
+    },
+    {
+     "titulo": "ICMS: água mineral e sal têm novos valores em 2027 no RN",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "ICMS"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbGFRRVdndkJkbUV3WE5HbDdpOXBVYmg1ZGowTVJQUXAwdkJxVmJVM0NsZWxXdFdtazhWSFdpcERDWm1jaGE0blRZc3BEY3BDemFzT2hEaGt6d0hVQWZZeUoyVnZMenJaS3hoVHZud3BDOFNLb3RCV1dyQUluRHpRYXE3X2pRUS1UYXlxbzBHVld6X2c?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRU9xYkRCX2xaT3QtVkdWMTdZbkw1cHZtT1VyRTNMYjdyUnR5b2hkTUc2aXQ1d3VIdG9kaTV1YXZ1RTFGaHo2aU1IbkxsU3N4eENiZ0gzOVVuX1U3U1dHVF9PZ0tQUEpZSl9rT3U3TGRtVkNCdHZvTzJNWWtham5Jcks0TzB4M05JM1dHLUZIR2Fucm10TDBJTUZ2TExpaE1TeEN4UmpRV0U4cEd2T3lmQ3dn?oc=5",
+    "https://www12.senado.leg.br/noticias/audios/2026/12/novo-valor-do-salario-minimo-influenciara-beneficios-sociais",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcF93OXpYYXcwTWtjVkh5T25SU0w5ZXZ0cG9VSmgxYk4yWjhxZEFMTU1KalFlbXBFdHNWeGRKWWdQVnBnand4Qy10VHZnSk5tdFlydnZqbElfOWtfLWJyZ1dZRWxOdl8tS1JURUVVLTVlT3BMMkJSN2I1SDdBck5HMTBFdXo5dXJIZGtrckZKU3lkdmI1NXRYajc0UkluTTZ1bjJBQWdybmptV25SUkI1X1lzN1ItSms?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWmVIWElhRXJpSUZ2Qi10UlpwbHhoWXN6UFhMR2V3aHBadllNTnRKTVlWU3lWZm16WkdTWjdGdUlISGllZmVhV2R2VW1COEgyUUJyZVJVYU5hbnV3T3I3bW5XNXdVSzU4OVk1OUJJYUFLRE92ZVk5S3MxWGhFSm1weHVvOHZWWGZRd0Q5SloxcFJ3bVhMNll5Tk9TVGRQeHBMdC1MNDItWUtpb1ZHNTNfd2RiamJmMC1HTUg1dg?oc=5",
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTS1GSFVCUzVBbEt5N0UxeTZOek15LWNqQV9IbzdudjliMmFuMmw1UkZBR0I5bTQ3YUdmRFI0RVkxYkxoVkNLekdTQlN6NVVDU2VDRWZZZTdubzRPbW9pRTFMNkpPbDQ3d2VIR1dQX2RXSzJ6VG5NQ0ZQZW1jalF1VjJKbkhROXY0Unk1YzNnOXBUeXhxVDg2aW1idWEtT0MwRVA2QURxWFRPMzJfQmdFTi1ObkYxSTdNNDllaG1nOG5fclZRZnQ5Q1NmX25DZGpsYTFaU1hVTExUcC1FQUJqU2l1Wk9Jdi1HZHdXWFpuZ09LLUlKMkxjX3FR?oc=5",
+    "https://jornalcontabil.com.br/noticia/mei-que-passou-do-limite-de-faturamento-pode-voltar-ao-regime-em-janeiro/",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14NjBSZUl4QWpnR2NlM0NMR0gwWmxrSC1JZ0JiX3pPT3J6WVJBNmRkRnRfS05RbTJuS09CSkRHQ2xUcHB3dlRlMHFyNl9iTGZCS1RFaVFNMEk?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdXVsTFd3Zlo0TVhfRk1DR3Q4dXEyeTloSU1fYjh6WWhaUng5d2s2d3BmOE9YSHhpN3F1QlV2cWJzMUdDSVdkUUNjbG84Zk12TXIxbTQ1eDFwX2JHclpiVzhjcFdIR0dUVG9pbW1Wbl80VU9WZnBmTnpEblVVelZjSGVsRlNLNTNVenZRcUoyMDZnUEQzbFdUcHlCTWpGclR3cHZrUVh3?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pORjdwOTBwZzNPcTVQaF9PWXlYdGl2QU1ma0E0Q0s5WUh6bmJFZTMzTEkxSmtLNF84R205bE9KOTZ5VGVUVzh6U1FST0F3WVZiVUx4TldpTkEwYmp1QXJQeTJmdC1jYXhpNG9RMEVXd1c1ZFJjQklWdWZDN2JxV0pYbkhOT2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU2xmQmxlNjl3U3FlNTZoZzJSXzR5bkkxdTJTdVh6U1RBUGFOQUI2VkJoYVR3VWxfYm9qNWV4RHZFREVqcUtmLXBYWE9uUnhjVHRDTDItY2hWaFJuXzFRalpWYS1aVGh3OG1WM0l2cnQxRk5xYzBRZDF5aXJwbHAzOG16bjdZRFE1R3Q0V3R3TXMwWXJoRllxVVRsWXVWV1F5aTlkbkRPSmlkRDg?oc=5",
+    "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0RZeWtTVGZZZjZjbHVxTHNrVk5OVnUtZ1VjUHRHd2F2V2lRcDRpLW9RQTFFbFdHdnctaUo5VUl5VTA1ZE5iTWUxSnVSWEhhSkRiSkJ6bmMwUXFxdE10UW1jRFVFeExxeGZFc3g0bEIzcXl4eGxkT2JodEVnSUZfWXh0UjRJNTRvT1p4c0ZKTUxqV2JC?oc=5"
+   ],
+   "busca": "prazo para regularizar dividas de icms no rn com desconto em juros e multas termina nesta quarta (30)  prazo icms bahia reajusta taxas estaduais em 4,82% e altera regras do icms em decreto publicado em 30 de dezembro  nova regra icms legislacao estadual audio: novo valor do salario minimo influenciara beneficios sociais o salario minimo de 2027 sobe para r$ 1.743, com ganho real de 2,5%, o maior permitido pelo arcabouco fiscal. alem de elevar o valor da diaria para r$ 58,10 e o da hora trabalhada para r$ 8,30, o decreto altera regras para acesso ao beneficio de prestacao… nova regra bahia mantem icms zerado no transporte de passageiros e prorroga incentivo a aviacao  prazo icms obrigatoriedade de nota fiscal para profissionais com cnpj valera a partir de marco  nf-e/nfs-e receita federal orienta empresas exportadoras sobre habilitacao para suspensao do ibs e da cbs  ibs cbs mei que passou do limite de faturamento pode voltar ao regime em janeiro? prazo para solicitar o reenquadramento termina em janeiro o post mei que passou do limite de faturamento pode voltar ao regime em janeiro? apareceu primeiro em jornal contabil . simples nacional ibs e cbs – secretaria da economia  ibs cbs cgsn suspende ate 28 de fevereiro de 2027 regras do simples nacional ligadas ao ibs e a cbs  ibs cbs simples nacional icms antecipado: prefeituras da bahia recebem na quarta (30) | pnba  icms novo imposto sobre o rendimento das pessoas singulares entra em vigor na sexta-feira  obrigacao acessoria ajuste fiscal deve dominar o debate economico em 2027 outro desafio do ano sera a entrada em vigor da reforma tributaria com a nova contribuicao sobre bens e servicos federal, que vai substituir pis, cofins e parte do ipi cbs reforma tributaria ipi pis/cofins icms: agua mineral e sal tem novos valores em 2027 no rn  icms"
+  },
+  {
    "data": "2026-12-29",
    "gerado_em": "2026-12-29T14:58-03:00",
    "n_itens": 9,
