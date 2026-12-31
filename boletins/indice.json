@@ -1,6 +1,178 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-31",
+   "gerado_em": "2026-12-31T14:55-03:00",
+   "n_itens": 14,
+   "n_alto": 3,
+   "itens": [
+    {
+     "titulo": "Receita e Comitê Gestor do IBS fixam alíquotas de CBS e IBS para 2027, com redutor de 39,7% para compras públicas",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Alíquota",
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "CNM publica Nota Técnica sobre o local da operação do IBS e da CBS",
+     "impacto": "alto",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Nova regra",
+      "IBS",
+      "CBS",
+      "NF-e/NFS-e"
+     ]
+    },
+    {
+     "titulo": "Lei do RJ limita multas do ICMS, cria reduções para pagamento e parcelamento e institui programas de conformidade",
+     "impacto": "alto",
+     "categoria": "Estadual",
+     "uf": "RJ",
+     "tags": [
+      "Nova regra",
+      "ICMS",
+      "Parcelamento/Transação"
+     ]
+    },
+    {
+     "titulo": "Coíndice aprova índices de participação dos municípios no IBS para 2027 – Secretaria da Economia",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "GO",
+     "tags": [
+      "IBS"
+     ]
+    },
+    {
+     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "Reforma Tributária",
+      "Prazo"
+     ]
+    },
+    {
+     "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "Reforma Tributária",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Estado antecipa R$ 387,7 milhões do ICMS e do Fundeb para os 417 municípios baianos nesta quarta (30)",
+     "impacto": "medio",
+     "categoria": "Municipal",
+     "uf": "BA",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Resolução CGSN nº 200 mantém tabelas do Simples até fevereiro e confirma fim do regime de caixa em janeiro",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "Reforma Tributária: Receita Federal esclarece regras para suspensão de IBS e CBS nas operações destinadas à exportação",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "O início da cobrança da CBS e do IBS em 2027 enfrenta riscos de contencioso e indefinições regulatórias",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "titulo": "Simples Nacional: cobrança de IBS e CBS fica para 1º de março de 2027 - Campos 24 Horas | Seu Jornal Online",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Split payment de CBS e IBS começa em 2027, opcional e restrito a operações entre empresas",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS",
+      "Reforma Tributária"
+     ]
+    },
+    {
+     "titulo": "Fim de 2026: confira as obrigações empresariais de dezembro",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Vencimento"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEdDcWZxd2YwRDN6aFVsVy1qQjVUZDJWQ1lmRlNsbzdtbngtNFJpNmNJU1hfVG9mU3Z4R0FhRnJEcUpnRzBmX25QN096bUJzLWE5dEk1ZFpwS2FhVGdNZFR1SDNCU0hkWUlicW05UWlHWlRzemZ3aS1WZFlYR3QycWIwNVdvX1YyejAzYmJ2dFpCTjhWcUp6RWdlRzhzZVdQNGlHNjBn?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWFBd3dqYzlVeUJCYkEzVU94VUVDcVNrbW9pall3SEExVXhPX3pURThiYmV1RW9ZRkFxUkZWQ1Itb190MUJpWExJRzNTemE1TzdwN0t1WVBpT01FNTdYcmY5N1NWN0xPV1ZpU0hsTEw3ZlpEY1d2U0YzZnpuX3gzaXlrSmpNVDk3eTlKaW9wRjJrQ1JjQ2UzM2FmVHBwSFBhb1FOOWFFQ2I4QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUnRKZzFxYldDNEJYMVJkRVJESk5nQWJQSGJGZmNXRmxxM2R0eDZ0aDVtUDVkQ0x5STQxTnlzbzhwZzBXU0hsVXNYdHRHUHd0Sk1VeDJraXk2eXZtTllUMzZsRTJ6NlplZkZ3RnBHZHNkRFZaR3hwYy0xMFd1NG1uNFhjZ3VIdHdwblNYNEROaUswanViTXB4UE5IX04wZW50alpPVGpLd3o?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLTZIS1l1Y3g5VDRwczNleDA2NWpTeXNKWXpSZnc3a21xanpCbmp6bDhPV3NScW1RV3BzUzUwY2JFTVR2QzM1WWJMTWZQNHc5b3E4aU1aVkljSE00OVE5YVREWENwakxOU2s1M1doRk9XNWJkdWhDUjk5T0p5T2JOaS1pN2lqQm16bG5XVC1ra1VCNzB1b1pfaXZxOUhIUVFWSm00bQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgJBVV95cUxNUDBZSzh5SkZ6ZHlQSV9EZjdHNUZnek9TZ0tja0JmcXA4N2h4OUl5Y0owQUgwNmM5eTg1dDBYSndYQVhuQk45Z3A5TGFLRXk0eG5UdXRBamxZWU9RWS1sNDZUeHB1WUJCbV9hZ1U5UzM4NjFTc2RlYWJiWElfTE9YQmJZZ3gxRXFqdlZEN2dnNFdUVW9OdXEwd0p3ZDdyOVZORUhhM3ZnQi1iVk5uT3FJLUlrR0ozYjFnTWcwTjNUdVl0azNDaDdyb210RmsxU2ItWTQ4Z1hHSXlRc2lVbjZDVlkwTmU4eDZpYkkwUlZiN3Z5T0RibWwtRWQtRXhzdmhFbllGVng0OTZJZjR2N0hIUktnNkFidENxU2pFY3lWdVZOTnZhakE?oc=5",
+    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPb3pKT0xtSjBuNlVZUjI3R2ZHMjlPOFAyMWdTdFpaR2hUSklvUTRka3NhT1ZqcHVGNlJ4aW81ZGNBTDI4SUFrdjg0bm1rV2V5TWVENGViUjRxdzh4WnJiNXhoV3BlZXZLdFR4SHlKUm5jVlBlc18wTzlpX0J1dG9udzZJYmZ4dVFaRHN3bjFCNDJYUVFJaGVnNzQwWWJPRW5GN1hlQzNJdW5MVGZXWGYxajAwNGozVGJiMnNtaVNLTHluZXB1RjRKc1FOSDZlUnpza09yc1NwMEFfMGNheTBWOERfd2RzQXFLaHBjWDRORzlfWEx3bXFwcmo0UjhOSjA?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSXByX2xGSHdnSHk4Z3VHUlFhVllldmdjS05ZQUlCQ0EwV2ZheHJfTmx6cFcwbElqLXdFNjBha01GNkFtRTRUWXZHNWZKZnBwWF9qZXh0ajRGWjRrWXdCRFJQeUlqMTY3U3h1VUdEU2xObmxVLWNTYWFucWhWZTZWdHl4bHpNa3hhT1lnNm9lXzliTDIyQTJTNDFiVjRPdVpmc2tQdGZOcloyOXdkenl3azF6ZWY0ZktYOTBjYjZBS3F0TjFvXy1uMjFZZE40LVlq?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTU9uMkxXaTJQSnhER1dHZUpEMjVWSUFyTlZMMnFjbW81bE5taWF5a1FZMnVnd0hZZXRMRjBHRUl2cFFETGVzaC1IYkdTZmtESU5GR3pIX01qeEVEZ19rN3VBOFVTQ3RZQldHckRvdTFsMEpnMWRQbEJHWnd0WWJxR1FqU3gyczZKZlR4ZVNVZjRGVE04d2VoSzRXUDh5dXpkcjVyN18wbmFOSk1QRmNycjJNbmx4SkVXZXVtZ0Vsc0hpVlQ1Qkk4?oc=5",
+    "https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NYTVTNjJkTkFKSVVnSzVhSDBHM1pWY0Z1bmlIWGlQTXVsOWtHTC0zd1FzbnNLaVJqODc2X0hwSC1OSk5HQUlHV2ZtWmlab2wzQmxvS3VKRUo?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTmlFY0dPVnZ6amNBTVRMWTl1RDlLd1p3cWlpNmowR3NZX19QUExPQ2I3M1FtTVBJSDVsd1RIbEttNFNuaGtTX25wUGtlTkdramxMaHE3d2EtWm15aUdUYm0zRUZZTEJPS25SQkJoUkhrRnRDR01GXzNUckN1OHM2c2ZncEE5ZDNIc2FiWDc3dk4yMDU3Nnl1S2tTZ1lucS1NRENSRW8tS2JveDBMcDdxVlFEV0NTeHNaMGcybWpXaGFObllJeklLVm1qZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSXJTeE9wWnFVZkxQSFgzU3lPVm5ZdFVmUUx0Q0o3REJIbTBWaFVRN2RJRjNYSEQzQmZka25kUUpJYVVNMmhIb1haSk1ZVml5MkMxWFBJTEE0WUhqWURfczN6TlRVOTRGU2h0QlZTTXJuQnRZeDV3Rlc5dFRUdG0tSlROOWk4RldOQUI2c2lESzZ2cjNoWEJXclE2b3UyNXZnYXFQc2wxbFg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BR0tPUHJxM3kxU25ZcHRiSGgyemswSHUzNnZJWkxXdDVPQ3NVZVFvOUw2bjVRYkNlRng5YnhIY01kZGZMeUQ4ZG9CYUlWLUs1VHo2Q2VIOXNQSVlGMmVDeXgzMDFidw?oc=5",
+    "https://www.contabeis.com.br/noticias/81560/fim-de-2026-confira-as-obrigacoes-empresariais-de-dezembro/"
+   ],
+   "busca": "receita e comite gestor do ibs fixam aliquotas de cbs e ibs para 2027, com redutor de 39,7% para compras publicas  aliquota ibs cbs reforma tributaria cnm publica nota tecnica sobre o local da operacao do ibs e da cbs  nova regra ibs cbs nf-e/nfs-e lei do rj limita multas do icms, cria reducoes para pagamento e parcelamento e institui programas de conformidade  nova regra icms parcelamento/transacao coindice aprova indices de participacao dos municipios no ibs para 2027 – secretaria da economia  ibs receita federal e comite gestor do ibs prorrogam programa que protege e orienta contribuintes na adaptacao a reforma tributaria  ibs reforma tributaria prazo simples nacional: mudancas na tributacao decorrentes da reforma tributaria ficam para marco de 2027  reforma tributaria simples nacional estado antecipa r$ 387,7 milhoes do icms e do fundeb para os 417 municipios baianos nesta quarta (30)  icms receita federal e comite gestor do ibs anunciam implementacao gradual do split payment a partir de 2027  ibs reforma tributaria resolucao cgsn nº 200 mantem tabelas do simples ate fevereiro e confirma fim do regime de caixa em janeiro resolucao cgsn nº 200 mantem as tabelas do simples em janeiro e fevereiro de 2027. confira quando termina o regime de caixa e o que muda para o ibs e a cbs . leia mais em… ibs cbs reforma tributaria: receita federal esclarece regras para suspensao de ibs e cbs nas operacoes destinadas a exportacao  ibs cbs reforma tributaria o inicio da cobranca da cbs e do ibs em 2027 enfrenta riscos de contencioso e indefinicoes regulatorias  ibs cbs imposto seletivo simples nacional: cobranca de ibs e cbs fica para 1º de marco de 2027 - campos 24 horas | seu jornal online  ibs cbs simples nacional split payment de cbs e ibs comeca em 2027, opcional e restrito a operacoes entre empresas  ibs cbs reforma tributaria fim de 2026: confira as obrigacoes empresariais de dezembro empresas precisam observar vencimentos ate 31 de dezembro, incluindo declaracoes, tributos, folha e ajustes para o fechamento do exercicio. leia mais em https://www.contabeis.com.br/noticias/81560/fim-de-2026-confira-as-obrigacoes-empresariais-de-dezembro/ vencimento"
+  },
+  {
    "data": "2026-12-30",
    "gerado_em": "2026-12-30T14:41-03:00",
    "n_itens": 13,
