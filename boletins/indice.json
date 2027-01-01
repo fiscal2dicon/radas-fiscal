@@ -1,6 +1,71 @@
 {
  "edicoes": [
   {
+   "data": "2027-01-01",
+   "gerado_em": "2027-01-01T15:18-03:00",
+   "n_itens": 5,
+   "n_alto": 0,
+   "itens": [
+    {
+     "titulo": "BAHIA ARRECADOU R$ 6,5 BILHÕES COM ICMS DAS ATIVIDADES TURÍSTICAS; VEJA DETALHES",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "BA",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Governo do RN muda regras do ICMS do leite e inicia revisão de incentivos fiscais",
+     "impacto": "medio",
+     "categoria": "Estadual",
+     "uf": "RN",
+     "tags": [
+      "ICMS"
+     ]
+    },
+    {
+     "titulo": "Resolução instala comitê para harmonizar regras do IBS e da CBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    },
+    {
+     "titulo": "RFB libera agenda tributária de janeiro de 2027; organize o começo de ano",
+     "impacto": "medio",
+     "categoria": "Federal",
+     "uf": "",
+     "tags": [
+      "Vencimento",
+      "Prazo",
+      "Simples Nacional"
+     ]
+    },
+    {
+     "titulo": "Portaria lista medicamentos com alíquota zero de CBS e IBS",
+     "impacto": "medio",
+     "categoria": "Reforma Tributária",
+     "uf": "",
+     "tags": [
+      "IBS",
+      "CBS"
+     ]
+    }
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjh4Qk1vaDluVWVZYlktLUgtNlpxYjR4OWY4TE5oa3lsZFFybWxTOHJDSGp6czVEb0dUaklKcU03TU5RSzFjTnM2OU5NbGNrSnpJekFzTHJvUzFLa3hSUlRRb3RQUlc4VnRiZzIzOHNqcDJVV29FTTM2S1p6anZPSDNSbERtaUhDcnBXRGJTZE0zMmtuRnU3WHpPV241OERZS3pfMVhTa25pclgtNWRRLTVpWFNSMDVQUVgwTlY4REFjVnVUOGlFMUxn?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbHJ3VmNueWJNcjJBR0dwbXNuT2RXTW1DcWxMTDFCT3ZhTUk3eVBUQk1hMGVJVXNoT196ZVNMZVhZZ19RVW0xcUFuWXcxNnZYS1hhNEVWdDFDT3l2WG5jTlpHbnRqZnNxVFNIT1hQdlJickc1OWV3YkZqNlZCc2hpMDFJOXlDSDBHc0d0aFJ6LW5mcUgwTXNrd0Y5c0tlX2ZpQlFLa3JrRDJFcHhqV2E0dGctR1RyQjZxZmhhUFlsTUdZVXZHa1VRWW530gHPAUFVX3lxTE1RYUNiMk1fZUphZmJ1Zmdma1VuZTM3Y0N1WWNpLWY2SmZLWTYtbndNT1Fvbl9FUE5WbkU1N1BSOFBxT1ZLaUdwbmdoRnNvSjhJVC1DQ1FzbTRCY2cxd3Q5Q2h2dFpvTXVycTMtRzNTRjdLUC1YVGFkaW0wX0ZUOEJFVU5OVHNvRjF3OWJzeE1UUE1mUE9SWWJoejd6SUJieHA1cXBLZ1ZCRFpURDBjTlY5NGJjUEE2Z0JiWWJqSTN4RVlvVHpGbUVmd1gxSjJjNA?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxONnZoVGFVMGNUaTRNMlpUMFZaQ3hhb01Ra2R4a242WnhCWkRBc1BVS010eUtOSWRUTGs4Q0RiUkhHeG05TEtCazY0TVo3Y3lVVnBrQUE3SUxmYVpOdC1SOS02cDhFOVBMemFWUFI2UGlPY2J3ZWJmOE82UWNEaWFObDJn?oc=5",
+    "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGJPYTB4NU4zdVBlVDk5dTVKS2NLdThaVVJhb1RkTk5HUTRVbGN0bnozWlFob2I4WE8xcXA5LTNwOURLXy01SmhCU0pTRzk5b0F5dG5FaFpTckEyNjh5ZzZoQko3dkFncHFqQ0JDdDJ4MnVWWU9tT19VajJyYmJWVG93?oc=5"
+   ],
+   "busca": "bahia arrecadou r$ 6,5 bilhoes com icms das atividades turisticas; veja detalhes  icms governo do rn muda regras do icms do leite e inicia revisao de incentivos fiscais  icms resolucao instala comite para harmonizar regras do ibs e da cbs  ibs cbs rfb libera agenda tributaria de janeiro de 2027; organize o comeco de ano confira os prazos da agenda tributaria de janeiro de 2027 para pessoas juridicas, incluindo declaracoes, vencimentos e opcoes pelo simples nacional . leia mais em… vencimento prazo simples nacional portaria lista medicamentos com aliquota zero de cbs e ibs  ibs cbs"
+  },
+  {
    "data": "2026-12-31",
    "gerado_em": "2026-12-31T14:55-03:00",
    "n_itens": 14,
